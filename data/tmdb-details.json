@@ -100394,5 +100394,112 @@
 			"Family"
 		],
 		"overview": "The Hogan Family is an American television situation comedy that aired on NBC from March 1, 1986 to May 7, 1990, and on CBS from September 15, 1990 until July 20, 1991. It was produced by Miller-Boyett Productions, along with Tal Productions, Inc., and in association with Lorimar Productions, Lorimar-Telepictures and Lorimar Television.\n\nThe show was originally titled Valerie and starred Valerie Harper as a mother trying to juggle her career with raising her three sons by her often-absent airline-pilot husband. Harper was written out of the series after the second season because of a dispute with the show's producers. Sandy Duncan joined the cast as the boys' aunt, who moved in and became their surrogate mom. During the show's third season, the series was known as Valerie's Family: The Hogans, then simply as The Hogan Family."
+	},
+	"movie:1440050": {
+		"directors": [
+			{
+				"id": 1113994,
+				"name": "Eric Appel"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "After his wife Katie lands a once-in-a-lifetime deal on Shark Tank that takes her on a prolonged business trip - lifelong breadwinner Nate Wilcox now has to fend for his family as a first-time stay-at-home dad."
+	},
+	"movie:1234731": {
+		"directors": [
+			{
+				"id": 1211000,
+				"name": "Tom Gormican"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Adventure",
+			"Comedy",
+			"Horror"
+		],
+		"overview": "A group of friends facing mid-life crises head to the rainforest with the intention of remaking their favorite movie from their youth, only to find themselves in a fight for their lives against natural disasters, giant snakes and violent criminals."
+	},
+	"movie:1422166": {
+		"directors": [
+			{
+				"id": 1002398,
+				"name": "Dan Farah"
+			}
+		],
+		"runtime": 109,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Director Dan Farah got 34 senior members of the U.S. Government, military, and intelligence community to come on camera. He says they reveal an 80 year cover-up of the existence of non-human intelligent life and a secret war amongst major nations to reverse engineer technology of non-human origin. The film explores the profound impact the situation has on the future of humanity, while providing a look behind-the-scenes with those at the forefront of the bi-partisan disclosure effort."
+	},
+	"movie:1226863": {
+		"directors": [
+			{
+				"id": 113901,
+				"name": "Michael Jelenic"
+			},
+			{
+				"id": 1719706,
+				"name": "Aaron Horvath"
+			}
+		],
+		"runtime": 98,
+		"genres": [
+			"Family",
+			"Comedy",
+			"Adventure",
+			"Fantasy",
+			"Animation"
+		],
+		"overview": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade."
+	},
+	"movie:1281331": {
+		"directors": [
+			{
+				"id": 13520,
+				"name": "Aaron Sorkin"
+			}
+		],
+		"runtime": 113,
+		"genres": [
+			"Drama",
+			"Thriller"
+		],
+		"overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets."
+	},
+	"movie:1301421": {
+		"directors": [
+			{
+				"id": 8023,
+				"name": "Kyle Balda"
+			}
+		],
+		"runtime": 109,
+		"genres": [
+			"Comedy",
+			"Mystery",
+			"Family"
+		],
+		"overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers."
+	},
+	"movie:9651": {
+		"directors": [
+			{
+				"id": 16187,
+				"name": "Jeannot Szwarc"
+			}
+		],
+		"runtime": 124,
+		"genres": [
+			"Adventure",
+			"Fantasy",
+			"Action",
+			"Science Fiction"
+		],
+		"overview": "After losing a powerful orb, Kara, Superman's cousin, comes to Earth to retrieve it and instead finds herself up against a wicked witch."
 	}
 }

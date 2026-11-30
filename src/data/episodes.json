@@ -32,7 +32,23 @@
 			{
 				"title": "The Color of Money",
 				"year": 1986,
-				"ratings": [],
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 5,
+						"outOf": 5
+					},
+					{
+						"host": "Jay",
+						"score": 4,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
 				"film": "the-color-of-money"
 			}
 		],
@@ -49,7 +65,8 @@
 		"links": {
 			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1073-176099730",
 			"spotify": "https://open.spotify.com/episode/3wJq0o6D1xXVyfLD0joLh6"
-		}
+		},
+		"hero": "Biting You in the Eye"
 	},
 	{
 		"id": "1072",
@@ -104,49 +121,14 @@
 		"description": "00:00 - Intro\n01:05 - Ebenezer\n09:30 - Watchers\n14:44 - Godzilla Minus Zero\n18:31 - Wild Horse Nine\n22:42 - The Uninvited\n26:11 - Ali G: Who Iz I?\n33:54 - SCTV: The Greatest Show You’ve Never Heard Of\n41:55 - Jackass: Best and Last \n51:49 - The End of Oak St. \n54:22 - Love is Blind\n56:06 - The Hogan Family \n1:07:28 - Musk\n1:18:57 - The King of Queens\n1:20:36 - Misty Green",
 		"mentioned": [
 			{
-				"title": "Ebenezer",
-				"year": null,
-				"film": "ebenezer"
-			},
-			{
 				"title": "Watchers",
 				"year": null,
 				"film": "watchers"
 			},
 			{
-				"title": "Godzilla Minus Zero",
-				"year": null,
-				"film": "godzilla-minus-zero"
-			},
-			{
-				"title": "Wild Horse Nine",
-				"year": null,
-				"film": "wild-horse-nine"
-			},
-			{
 				"title": "The Uninvited",
 				"year": null,
 				"film": "the-uninvited"
-			},
-			{
-				"title": "Ali G: Who Iz I?",
-				"year": null,
-				"film": "ali-g-who-iz-i"
-			},
-			{
-				"title": "SCTV: The Greatest Show You’ve Never Heard Of",
-				"year": null,
-				"film": "sctv-the-greatest-show-youve-never-heard-of"
-			},
-			{
-				"title": "Jackass: Best and Last",
-				"year": null,
-				"film": "jackass-best-and-last"
-			},
-			{
-				"title": "The End of Oak St",
-				"year": null,
-				"film": "the-end-of-oak-st"
 			},
 			{
 				"title": "Love is Blind",
@@ -159,24 +141,143 @@
 				"film": "the-hogan-family"
 			},
 			{
-				"title": "Musk",
-				"year": null,
-				"film": "musk"
-			},
-			{
 				"title": "The King of Queens",
 				"year": null,
 				"film": "the-king-of-queens"
-			},
-			{
-				"title": "Misty Green",
-				"year": null,
-				"film": "misty-green"
 			}
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Ebenezer",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "ebenezer"
+			},
+			{
+				"title": "Wild Horse Nine",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "wild-horse-nine"
+			},
+			{
+				"title": "Ali G: Who Iz I?",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "ali-g-who-iz-i"
+			},
+			{
+				"title": "SCTV: The Greatest Show You’ve Never Heard Of",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 2.5,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "sctv-the-greatest-show-youve-never-heard-of"
+			},
+			{
+				"title": "Jackass: Best and Last",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "jackass-best-and-last"
+			},
+			{
+				"title": "The End of Oak St",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "the-end-of-oak-st"
+			},
+			{
+				"title": "Musk",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "musk"
+			},
+			{
+				"title": "Godzilla Minus Zero",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "godzilla-minus-zero"
+			},
+			{
+				"title": "Misty Green",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "misty-green"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -406,34 +507,9 @@
 				"film": "microwave-massacre"
 			},
 			{
-				"title": "Digger",
+				"title": "The Social Network",
 				"year": null,
-				"film": "digger"
-			},
-			{
-				"title": "Evil Dead Burn",
-				"year": null,
-				"film": "evil-dead-burn"
-			},
-			{
-				"title": "The Social Network, The Social Reckoning",
-				"year": null,
-				"film": "the-social-network-the-social-reckoning"
-			},
-			{
-				"title": "Onslaught",
-				"year": null,
-				"film": "onslaught"
-			},
-			{
-				"title": "Norm: The Tale of Norm MacDonald",
-				"year": null,
-				"film": "norm-the-tale-of-norm-macdonald"
-			},
-			{
-				"title": "Animals",
-				"year": null,
-				"film": "animals"
+				"film": "the-social-network"
 			},
 			{
 				"title": "Sleepaway Camp",
@@ -448,7 +524,85 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Digger",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "digger"
+			},
+			{
+				"title": "Evil Dead Burn",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "evil-dead-burn"
+			},
+			{
+				"title": "Onslaught",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "onslaught"
+			},
+			{
+				"title": "Norm: The Tale of Norm MacDonald",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "norm-the-tale-of-norm-macdonald"
+			},
+			{
+				"title": "Animals",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "animals"
+			},
+			{
+				"title": "The Social Reckoning",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "the-social-reckoning"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -720,11 +874,6 @@
 		"description": "00:00 - Intro\n01:35 - Resident Evil \n37:00 - Primetime\n1:03:55 - Ren Faire, Spermworld, Some Kind of Heaven\n1:11:06 - Death of Cheerleader\n1:14:44 - Everest: The Other Side\n1:16:05 - Rogue Trooper\n1:18:40 - The Weight\n1:26:30 - Of Unknown Origin\n1:29:03 - Life Hack\n1:31:40 - The Python Hunt\n1:42:15 - Teenage Wasteland\n1:46:05 - The Inventor: Out for Blood in Silicon Valley\n1:51:30 - Tony\n1:53:00 - Jackie Brown, Little Nicky\n1:57:47 - Supergirl\n2:00:05 - Executive Decision\n2:02:30 - Back to School, Easy Money",
 		"mentioned": [
 			{
-				"title": "Primetime",
-				"year": null,
-				"film": "primetime"
-			},
-			{
 				"title": "Ren Faire",
 				"year": null,
 				"film": "ren-faire"
@@ -745,49 +894,14 @@
 				"film": "death-of-cheerleader"
 			},
 			{
-				"title": "Everest: The Other Side",
-				"year": null,
-				"film": "everest-the-other-side"
-			},
-			{
-				"title": "Rogue Trooper",
-				"year": null,
-				"film": "rogue-trooper"
-			},
-			{
-				"title": "The Weight",
-				"year": null,
-				"film": "the-weight"
-			},
-			{
 				"title": "Of Unknown Origin",
 				"year": null,
 				"film": "of-unknown-origin"
 			},
 			{
-				"title": "Life Hack",
-				"year": null,
-				"film": "life-hack"
-			},
-			{
-				"title": "The Python Hunt",
-				"year": null,
-				"film": "the-python-hunt"
-			},
-			{
-				"title": "Teenage Wasteland",
-				"year": null,
-				"film": "teenage-wasteland"
-			},
-			{
 				"title": "The Inventor: Out for Blood in Silicon Valley",
 				"year": null,
 				"film": "the-inventor-out-for-blood-in-silicon-valley"
-			},
-			{
-				"title": "Tony",
-				"year": null,
-				"film": "tony"
 			},
 			{
 				"title": "Jackie Brown",
@@ -798,11 +912,6 @@
 				"title": "Little Nicky",
 				"year": null,
 				"film": "little-nicky"
-			},
-			{
-				"title": "Supergirl",
-				"year": null,
-				"film": "supergirl"
 			},
 			{
 				"title": "Executive Decision",
@@ -836,9 +945,132 @@
 						"host": "Jay",
 						"score": 5,
 						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
 					}
 				],
 				"film": "resident-evil"
+			},
+			{
+				"title": "Primetime",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 4,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "primetime"
+			},
+			{
+				"title": "Everest: The Other Side",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "everest-the-other-side"
+			},
+			{
+				"title": "Rogue Trooper",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "rogue-trooper"
+			},
+			{
+				"title": "The Weight",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-weight"
+			},
+			{
+				"title": "Life Hack",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "life-hack"
+			},
+			{
+				"title": "The Python Hunt",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 5,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-python-hunt"
+			},
+			{
+				"title": "Teenage Wasteland",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "teenage-wasteland"
+			},
+			{
+				"title": "Tony",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "tony"
+			},
+			{
+				"title": "Supergirl",
+				"year": 2026,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "supergirl"
 			}
 		],
 		"music": {},
@@ -1234,29 +1466,9 @@
 				"film": "bebes-kids"
 			},
 			{
-				"title": "Tony",
-				"year": null,
-				"film": "tony"
-			},
-			{
-				"title": "Teenage Sex and Death at Camp Miasma",
-				"year": null,
-				"film": "teenage-sex-and-death-at-camp-miasma"
-			},
-			{
 				"title": "Perfect Blue",
 				"year": null,
 				"film": "perfect-blue"
-			},
-			{
-				"title": "Coyote vs Acme",
-				"year": null,
-				"film": "coyote-vs-acme"
-			},
-			{
-				"title": "Is God Is",
-				"year": null,
-				"film": "is-god-is"
 			},
 			{
 				"title": "Frankenhooker",
@@ -1264,24 +1476,9 @@
 				"film": "frankenhooker"
 			},
 			{
-				"title": "The Dog Stars",
-				"year": null,
-				"film": "the-dog-stars"
-			},
-			{
-				"title": "It Ends",
-				"year": null,
-				"film": "it-ends"
-			},
-			{
 				"title": "Suddenly Susan",
 				"year": null,
 				"film": "suddenly-susan"
-			},
-			{
-				"title": "2 Big To Rig",
-				"year": null,
-				"film": "2-big-to-rig"
 			},
 			{
 				"title": "Gold & Greed: The Hunt for Fenn's Treasure",
@@ -1291,7 +1488,97 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Teenage Sex and Death at Camp Miasma",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "teenage-sex-and-death-at-camp-miasma"
+			},
+			{
+				"title": "The Dog Stars",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-dog-stars"
+			},
+			{
+				"title": "It Ends",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "it-ends"
+			},
+			{
+				"title": "2 Big To Rig",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "2-big-to-rig"
+			},
+			{
+				"title": "Is God Is",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "is-god-is"
+			},
+			{
+				"title": "Coyote vs Acme",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "coyote-vs-acme"
+			},
+			{
+				"title": "Tony",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "tony"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -1433,49 +1720,14 @@
 		"description": "00:00 - Intro\n07:00 - Spider-Man: Brand New Day\n16:28 - Chairman of the Board\n24:32 - The Wrong Girls\n29:50 - The End of Oak Street\n34:05 - The Invite\n39:00 - The Last House\n43:51 - One Night Only\n47:45 - Last Summer\n55:02 - Cookie Queens\n56:54 - Super Troopers 1, 2, and 3\n1:02:33 - Hunter's Blood\n1:06:35 - Resident Evil and Resident Evil: Apocalypse\n1:09:10 - Neighbors",
 		"mentioned": [
 			{
-				"title": "Spider-Man: Brand New Day",
-				"year": null,
-				"film": "spider-man-brand-new-day"
-			},
-			{
 				"title": "Chairman of the Board",
 				"year": null,
 				"film": "chairman-of-the-board"
 			},
 			{
-				"title": "The Wrong Girls",
-				"year": null,
-				"film": "the-wrong-girls"
-			},
-			{
-				"title": "The End of Oak Street",
-				"year": null,
-				"film": "the-end-of-oak-street"
-			},
-			{
-				"title": "The Invite",
-				"year": null,
-				"film": "the-invite"
-			},
-			{
-				"title": "The Last House",
-				"year": null,
-				"film": "the-last-house"
-			},
-			{
-				"title": "One Night Only",
-				"year": null,
-				"film": "one-night-only"
-			},
-			{
 				"title": "Last Summer",
 				"year": null,
 				"film": "last-summer"
-			},
-			{
-				"title": "Cookie Queens",
-				"year": null,
-				"film": "cookie-queens"
 			},
 			{
 				"title": "Super Troopers",
@@ -1510,7 +1762,102 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "The Invite",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "the-invite"
+			},
+			{
+				"title": "The Last House",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 1.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-last-house"
+			},
+			{
+				"title": "The Wrong Girls",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 1.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-wrong-girls"
+			},
+			{
+				"title": "Cookie Queens",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "cookie-queens"
+			},
+			{
+				"title": "Spider-Man: Brand New Day",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "spider-man-brand-new-day"
+			},
+			{
+				"title": "The End of Oak Street",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "the-end-of-oak-st"
+			},
+			{
+				"title": "One Night Only",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 1.5,
+						"outOf": 5
+					}
+				],
+				"film": "one-night-only"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -1652,24 +1999,9 @@
 		"description": "0:00 - Intro\n01:15 - The Invite\n05:40 - Iceman\n15:10 - Her Private Hell\n21:18 - The Dink\n26:12 - Backrooms\n31:35 - Tuner\n40:13 - The Breadwinner\n45:20 - The Christophers\n48:25 - Masters of the Universe\n58:46 - Dead Man’s Wire\n1:00:59 - Lee\n1:03:53 - Sorry, Baby\n1:05:28 - The Hawk\n1:08:55 - Widow’s Bay",
 		"mentioned": [
 			{
-				"title": "The Invite",
-				"year": null,
-				"film": "the-invite"
-			},
-			{
 				"title": "Iceman",
 				"year": null,
 				"film": "iceman"
-			},
-			{
-				"title": "Her Private Hell",
-				"year": null,
-				"film": "her-private-hell"
-			},
-			{
-				"title": "The Dink",
-				"year": null,
-				"film": "the-dink"
 			},
 			{
 				"title": "Backrooms",
@@ -1677,39 +2009,9 @@
 				"film": "backrooms"
 			},
 			{
-				"title": "Tuner",
-				"year": null,
-				"film": "tuner"
-			},
-			{
-				"title": "The Breadwinner",
-				"year": null,
-				"film": "the-breadwinner"
-			},
-			{
-				"title": "The Christophers",
-				"year": null,
-				"film": "the-christophers"
-			},
-			{
-				"title": "Masters of the Universe",
-				"year": null,
-				"film": "masters-of-the-universe"
-			},
-			{
-				"title": "Dead Man’s Wire",
-				"year": null,
-				"film": "dead-mans-wire"
-			},
-			{
 				"title": "Lee",
 				"year": null,
 				"film": "lee"
-			},
-			{
-				"title": "Sorry, Baby",
-				"year": null,
-				"film": "sorry-baby"
 			},
 			{
 				"title": "The Hawk",
@@ -1724,7 +2026,116 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Her Private Hell",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 1.5,
+						"outOf": 5
+					}
+				],
+				"film": "her-private-hell"
+			},
+			{
+				"title": "Tuner",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "tuner"
+			},
+			{
+				"title": "The Christophers",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-christophers"
+			},
+			{
+				"title": "Sorry, Baby",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "sorry-baby"
+			},
+			{
+				"title": "Dead Man’s Wire",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "dead-mans-wire"
+			},
+			{
+				"title": "Masters of the Universe",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "masters-of-the-universe"
+			},
+			{
+				"title": "The Breadwinner",
+				"year": 2026,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "the-breadwinner"
+			},
+			{
+				"title": "The Dink",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-dink"
+			},
+			{
+				"title": "The Invite",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-invite"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -2040,64 +2451,155 @@
 		"description": "0:00 - Intro/Tea Time\n02:11 - Obsession\n30:35 - The Drama\n50:20 - Jackass Best and Last\n1:00:15 - Rumble in the Bronx (Hong Kong Cut)\n1:06:58 - Toy Story 5\n1:16:00 - Hoppers\n1:17:30 - Supergirl\n1:22:00 - I Love Boosters\n1:23:25 - Driver's Ed\n1:27:05 - Over Your Dead Body\n1:29:55 - Little Brother",
 		"mentioned": [
 			{
-				"title": "Obsession",
-				"year": null,
-				"film": "obsession"
-			},
-			{
-				"title": "The Drama",
-				"year": null,
-				"film": "the-drama"
-			},
-			{
-				"title": "Jackass Best and Last",
-				"year": null,
-				"film": "jackass-best-and-last"
-			},
-			{
 				"title": "Rumble in the Bronx",
 				"year": null,
 				"film": "rumble-in-the-bronx"
+			}
+		],
+		"segments": [],
+		"watched": [],
+		"reviews": [
+			{
+				"title": "The Drama",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "the-drama"
 			},
 			{
 				"title": "Toy Story 5",
 				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 4,
+						"outOf": 5
+					}
+				],
 				"film": "toy-story-5"
 			},
 			{
-				"title": "Hoppers",
+				"title": "Obsession",
 				"year": null,
-				"film": "hoppers"
-			},
-			{
-				"title": "Supergirl",
-				"year": null,
-				"film": "supergirl"
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "obsession"
 			},
 			{
 				"title": "I Love Boosters",
 				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 5,
+						"outOf": 5
+					}
+				],
 				"film": "i-love-boosters"
+			},
+			{
+				"title": "Jackass Best and Last",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "jackass-best-and-last"
+			},
+			{
+				"title": "Hoppers",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "hoppers"
 			},
 			{
 				"title": "Driver's Ed",
 				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
 				"film": "drivers-ed"
 			},
 			{
 				"title": "Over Your Dead Body",
 				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
 				"film": "over-your-dead-body"
+			},
+			{
+				"title": "Supergirl",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "supergirl"
 			},
 			{
 				"title": "Little Brother",
 				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
 				"film": "little-brother"
 			}
 		],
-		"segments": [],
-		"watched": [],
-		"reviews": [],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -2215,11 +2717,6 @@
 		"description": "0:00 - Intro\n4:55 - Hokum\n22:22 - Widow's Bay\n32:36 - Hairspray\n37:52 - Masters of the Universe\n47:25 - Leviticus\n54:01 - Sirat\n58:09 - Age of Disclosure\n1:06:02 - Something Evil",
 		"mentioned": [
 			{
-				"title": "Hokum",
-				"year": null,
-				"film": "hokum"
-			},
-			{
 				"title": "Widow's Bay",
 				"year": null,
 				"film": "widows-bay"
@@ -2230,26 +2727,6 @@
 				"film": "hairspray"
 			},
 			{
-				"title": "Masters of the Universe",
-				"year": null,
-				"film": "masters-of-the-universe"
-			},
-			{
-				"title": "Leviticus",
-				"year": null,
-				"film": "leviticus"
-			},
-			{
-				"title": "Sirat",
-				"year": null,
-				"film": "sirat"
-			},
-			{
-				"title": "Age of Disclosure",
-				"year": null,
-				"film": "age-of-disclosure"
-			},
-			{
 				"title": "Something Evil",
 				"year": null,
 				"film": "something-evil"
@@ -2257,7 +2734,78 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Hokum",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "hokum"
+			},
+			{
+				"title": "Sirat",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "sirat"
+			},
+			{
+				"title": "Leviticus",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "leviticus"
+			},
+			{
+				"title": "The Age of Disclosure",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "the-age-of-disclosure"
+			},
+			{
+				"title": "Masters of the Universe",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "masters-of-the-universe"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -2547,11 +3095,6 @@
 		"description": "0:00 - Intro\n6:02 - Backrooms\n30:00 - Flowers in the Attic\n34:35 - Euphoria Season 3\n48:28 - The AI Doc: Or How I Became an Apocaloptimist\n53:32 - La Bamba\n57:39 - The Sheep Detective\n1:01:55 - Super Mario Galaxy Movie\n1:09:44 - Singles\n1:12:35 - The Crash\n1:19:40 - Anaconda\n1:22:43 - Domestic Disturbance\n1:25:33 - Narc\n1:27:15 - Widow's Bay\n1:29:28 - Blue Thunder\n1:30:51 - The Mangler",
 		"mentioned": [
 			{
-				"title": "Backrooms",
-				"year": null,
-				"film": "backrooms"
-			},
-			{
 				"title": "Flowers in the Attic",
 				"year": null,
 				"film": "flowers-in-the-attic"
@@ -2562,39 +3105,14 @@
 				"film": "euphoria"
 			},
 			{
-				"title": "The AI Doc: Or How I Became an Apocaloptimist",
-				"year": null,
-				"film": "the-ai-doc-or-how-i-became-an-apocaloptimist"
-			},
-			{
 				"title": "La Bamba",
 				"year": null,
 				"film": "la-bamba"
 			},
 			{
-				"title": "The Sheep Detective",
-				"year": null,
-				"film": "the-sheep-detective"
-			},
-			{
-				"title": "Super Mario Galaxy Movie",
-				"year": null,
-				"film": "super-mario-galaxy-movie"
-			},
-			{
 				"title": "Singles",
 				"year": null,
 				"film": "singles"
-			},
-			{
-				"title": "The Crash",
-				"year": null,
-				"film": "the-crash"
-			},
-			{
-				"title": "Anaconda",
-				"year": null,
-				"film": "anaconda"
 			},
 			{
 				"title": "Domestic Disturbance",
@@ -2620,16 +3138,94 @@
 				"title": "The Mangler",
 				"year": null,
 				"film": "the-mangler"
-			},
-			{
-				"title": "Mario Galaxy or Whatever It's Called",
-				"year": null,
-				"film": "mario-galaxy-or-whatever-its-called"
 			}
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Backrooms",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "backrooms"
+			},
+			{
+				"title": "The Super Mario Galaxy Movie",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-super-mario-galaxy-movie"
+			},
+			{
+				"title": "Anaconda",
+				"year": 2025,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "anaconda"
+			},
+			{
+				"title": "The AI Doc: Or How I Became an Apocaloptimist",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "the-ai-doc-or-how-i-became-an-apocaloptimist"
+			},
+			{
+				"title": "The Crash",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "the-crash"
+			},
+			{
+				"title": "The Sheep Detectives",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "the-sheep-detectives"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -2955,24 +3551,9 @@
 		"description": "0:00 - Intro\n18:35 - Scream 7\nBusboys - 48:00\nInnerspace - 52:55\nApex - 54:40\nThe Devil Wears Prada - 59:06\nMel Brooks: The 99 Year Old Man - 1:07:50\nLove on the Spectrum Season 4 - 1:11:23\nBullet Train Explosion - 1:13:10\nThe Pitt Season 2 - 1:17:35\nBeef Season 2 - 1:25:22",
 		"mentioned": [
 			{
-				"title": "Scream 7",
-				"year": null,
-				"film": "scream-7"
-			},
-			{
-				"title": "Busboys",
-				"year": null,
-				"film": "busboys"
-			},
-			{
 				"title": "Innerspace",
 				"year": null,
 				"film": "innerspace"
-			},
-			{
-				"title": "Apex",
-				"year": null,
-				"film": "apex"
 			},
 			{
 				"title": "Bullet Train",
@@ -2982,7 +3563,49 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Scream 7",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "scream-7"
+			},
+			{
+				"title": "Apex",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "apex"
+			},
+			{
+				"title": "Busboys",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "busboys"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -3051,44 +3674,14 @@
 		"description": "0:00 - Intro\n10:50 - Balls Up \n18:00 - Throw Momma From the Train\n22:55 - Thrash\n30:32 - Roommates \n35:50 - Outbreak\n41:25 - OBEX\n45:00 - Outcome \n52:00 - The Alabama Solution\n55:38 - The Fear of 13\n59:22 - Becky Shaw\n1:07:09 - Crime 101\n1:14:20 - Ella McCay\n1:21:15 - Trust Me The False Prophet",
 		"mentioned": [
 			{
-				"title": "Balls Up",
-				"year": null,
-				"film": "balls-up"
-			},
-			{
 				"title": "Throw Momma from the Train",
 				"year": null,
 				"film": "throw-momma-from-the-train"
 			},
 			{
-				"title": "Thrash",
-				"year": null,
-				"film": "thrash"
-			},
-			{
-				"title": "Roommates",
-				"year": null,
-				"film": "roommates"
-			},
-			{
 				"title": "Outbreak",
 				"year": null,
 				"film": "outbreak"
-			},
-			{
-				"title": "OBEX",
-				"year": null,
-				"film": "obex"
-			},
-			{
-				"title": "Outcome",
-				"year": null,
-				"film": "outcome"
-			},
-			{
-				"title": "The Alabama Solution",
-				"year": null,
-				"film": "the-alabama-solution"
 			},
 			{
 				"title": "The Fear of 13",
@@ -3101,16 +3694,6 @@
 				"film": "becky-shaw"
 			},
 			{
-				"title": "Crime 101",
-				"year": null,
-				"film": "crime-101"
-			},
-			{
-				"title": "Ella McCay",
-				"year": null,
-				"film": "ella-mccay"
-			},
-			{
 				"title": "Trust Me The False Prophet",
 				"year": null,
 				"film": "trust-me-the-false-prophet"
@@ -3118,7 +3701,114 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Crime 101",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "crime-101"
+			},
+			{
+				"title": "The Alabama Solution",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-alabama-solution"
+			},
+			{
+				"title": "OBEX",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "obex"
+			},
+			{
+				"title": "Thrash",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 2.5,
+						"outOf": 5
+					}
+				],
+				"film": "thrash"
+			},
+			{
+				"title": "Roommates",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "roommates"
+			},
+			{
+				"title": "Balls Up",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "balls-up"
+			},
+			{
+				"title": "Ella McCay",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "ella-mccay"
+			},
+			{
+				"title": "Outcome",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 1,
+						"outOf": 5
+					}
+				],
+				"film": "outcome"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -3309,29 +3999,9 @@
 		"description": "0:00 - Intro\n17:30 - Exit 8\n37:00 - Mercy\n50:10 - Blue City\n57:23 - Videoheaven\n1:03:40 - Mike & Nick & Nick & Alice\n1:15:00 - Office Killer\n1:17:48 - Remote Control\n1:22:20 - The Super Mario Bros. Movie\n1:24:05 - Coach\n1:34:00 - The Chronology of 9/11\n1:36:30 - A Knight of the Seven Kingdoms\n1:38:35 - Brody Stevens: Enjoy It!\n1:40:00 - On Cinema at the Cinema Live",
 		"mentioned": [
 			{
-				"title": "Exit 8",
-				"year": null,
-				"film": "exit-8"
-			},
-			{
-				"title": "Mercy",
-				"year": null,
-				"film": "mercy"
-			},
-			{
 				"title": "Blue City",
 				"year": null,
 				"film": "blue-city"
-			},
-			{
-				"title": "Videoheaven",
-				"year": null,
-				"film": "videoheaven"
-			},
-			{
-				"title": "Mike & Nick & Nick & Alice",
-				"year": null,
-				"film": "mike-and-nick-and-nick-and-alice"
 			},
 			{
 				"title": "Office Killer",
@@ -3376,7 +4046,71 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Exit 8",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "exit-8"
+			},
+			{
+				"title": "Mike & Nick & Nick & Alice",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "mike-and-nick-and-nick-and-alice"
+			},
+			{
+				"title": "Mercy",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 1.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 1,
+						"outOf": 5
+					}
+				],
+				"film": "mercy"
+			},
+			{
+				"title": "Videoheaven",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "videoheaven"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -3498,19 +4232,9 @@
 		"description": "0:00 - Intro\n1:20 - Oscars Discussion\n8:51 - Louis Theroux: Inside the Manosphere\n31:45 - Starfleet Academy\n43:42 - Train Dreams\n46:05 - A Night in the Life of Jimmy Reardon\n54:05 - Hoppers\n1:04:10 - Send Help\n1:07:20 - Hamnet\n1:11:20 - The Secret Agent\n1:16:30 - Dust Bunny",
 		"mentioned": [
 			{
-				"title": "Louis Theroux: Inside the Manosphere",
-				"year": null,
-				"film": "louis-theroux-inside-the-manosphere"
-			},
-			{
 				"title": "Starfleet Academy",
 				"year": null,
 				"film": "starfleet-academy"
-			},
-			{
-				"title": "Train Dreams",
-				"year": null,
-				"film": "train-dreams"
 			},
 			{
 				"title": "A Night in the Life of Jimmy Reardon",
@@ -3518,24 +4242,9 @@
 				"film": "a-night-in-the-life-of-jimmy-reardon"
 			},
 			{
-				"title": "Hoppers",
-				"year": null,
-				"film": "hoppers"
-			},
-			{
 				"title": "Send Help",
 				"year": null,
 				"film": "send-help"
-			},
-			{
-				"title": "Hamnet",
-				"year": null,
-				"film": "hamnet"
-			},
-			{
-				"title": "The Secret Agent",
-				"year": null,
-				"film": "the-secret-agent"
 			},
 			{
 				"title": "Dust Bunny",
@@ -3545,7 +4254,78 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Hamnet",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					}
+				],
+				"film": "hamnet"
+			},
+			{
+				"title": "Louis Theroux: Inside the Manosphere",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "louis-theroux-inside-the-manosphere"
+			},
+			{
+				"title": "The Secret Agent",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "the-secret-agent"
+			},
+			{
+				"title": "Train Dreams",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 5
+					}
+				],
+				"film": "train-dreams"
+			},
+			{
+				"title": "Hoppers",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "hoppers"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -3734,29 +4514,9 @@
 		"description": "0:00 - Intro\n18:00 - Primate\n47:15 - The Bride!\n1:00:53 - House Party\n1:04:36 - In the Blink of an Eye\n1:11:25 - Wuthering Heights\n1:16:10 - Tau Zero (book)\n1:18:05 - So Unreal\n1:20:18 - Limitless\n1:23:50 - Shelby Oaks\n1:29:20 - Love is Blind",
 		"mentioned": [
 			{
-				"title": "Primate",
-				"year": null,
-				"film": "primate"
-			},
-			{
-				"title": "The Bride!",
-				"year": null,
-				"film": "the-bride"
-			},
-			{
 				"title": "House Party",
 				"year": null,
 				"film": "house-party"
-			},
-			{
-				"title": "In the Blink of an Eye",
-				"year": null,
-				"film": "in-the-blink-of-an-eye"
-			},
-			{
-				"title": "Wuthering Heights",
-				"year": null,
-				"film": "wuthering-heights"
 			},
 			{
 				"title": "So Unreal",
@@ -3781,7 +4541,61 @@
 		],
 		"segments": [],
 		"watched": [],
-		"reviews": [],
+		"reviews": [
+			{
+				"title": "Primate",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3,
+						"outOf": 5
+					},
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "primate"
+			},
+			{
+				"title": "In the Blink of an Eye",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 2,
+						"outOf": 5
+					}
+				],
+				"film": "in-the-blink-of-an-eye"
+			},
+			{
+				"title": "The Bride!",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 1,
+						"outOf": 5
+					}
+				],
+				"film": "the-bride"
+			},
+			{
+				"title": "Wuthering Heights",
+				"year": null,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 3,
+						"outOf": 5
+					}
+				],
+				"film": "wuthering-heights"
+			}
+		],
 		"music": {},
 		"show": "Film Junk",
 		"part": null,
@@ -72652,8 +73466,8 @@
 				"film": "superman-returns"
 			},
 			{
-				"title": "Supergirl",
-				"film": "supergirl"
+				"title": "Supergirl (1984)",
+				"film": "supergirl-1984"
 			}
 		],
 		"notes": "",
@@ -76319,7 +77133,90 @@
 		"art": "https://f4.bcbits.com/img/a1434390505_16.jpg",
 		"links": {
 			"bandcamp": "https://filmjunk.bandcamp.com/album/the-lord-of-the-rings-trilogy"
-		}
+		},
+		"reviews": [
+			{
+				"title": "The Lord of the Rings: The Fellowship of the Ring",
+				"year": 2001,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 4
+					},
+					{
+						"host": "Frank",
+						"score": 4,
+						"outOf": 4
+					},
+					{
+						"host": "Jay",
+						"score": 4,
+						"outOf": 4
+					},
+					{
+						"host": "Greg",
+						"score": 4,
+						"outOf": 4
+					}
+				],
+				"film": "the-lord-of-the-rings-the-fellowship-of-the-ring"
+			},
+			{
+				"title": "The Lord of the Rings: The Two Towers",
+				"year": 2002,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 4,
+						"outOf": 4
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 4
+					},
+					{
+						"host": "Jay",
+						"score": 3.5,
+						"outOf": 4
+					},
+					{
+						"host": "Greg",
+						"score": 3.5,
+						"outOf": 4
+					}
+				],
+				"film": "the-lord-of-the-rings-the-two-towers"
+			},
+			{
+				"title": "The Lord of the Rings: The Return of the King",
+				"year": 2003,
+				"ratings": [
+					{
+						"host": "Sean",
+						"score": 3.5,
+						"outOf": 4
+					},
+					{
+						"host": "Frank",
+						"score": 3.5,
+						"outOf": 4
+					},
+					{
+						"host": "Jay",
+						"score": 4,
+						"outOf": 4
+					},
+					{
+						"host": "Greg",
+						"score": 4,
+						"outOf": 4
+					}
+				],
+				"film": "the-lord-of-the-rings-the-return-of-the-king"
+			}
+		]
 	},
 	{
 		"id": "397",

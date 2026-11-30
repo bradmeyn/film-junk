@@ -68,6 +68,297 @@
 		"overview": "A research scientist explores the boundaries and frontiers of human consciousness. Using sensory deprivation and hallucinogenic mixtures from Native American shamans, he explores these altered states of cognizance and finds that memory, time, and reality itself are states of mind."
 	},
 	{
+		"slug": "ebenezer",
+		"title": "Ebenezer",
+		"year": 2026,
+		"poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+		"votes": 225,
+		"tmdb": {
+			"type": "movie",
+			"id": 1567605
+		},
+		"imdb": "tt38773219",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			},
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Ti West",
+				"slug": "ti-west"
+			}
+		],
+		"runtime": 115,
+		"genres": [
+			"Fantasy",
+			"Comedy"
+		],
+		"overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness."
+	},
+	{
+		"slug": "wild-horse-nine",
+		"title": "Wild Horse Nine",
+		"year": 2026,
+		"poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+		"votes": 346,
+		"tmdb": {
+			"type": "movie",
+			"id": 891621
+		},
+		"imdb": "tt15799564",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Martin McDonagh",
+				"slug": "martin-mcdonagh"
+			}
+		],
+		"runtime": 117,
+		"genres": [
+			"Comedy",
+			"Crime",
+			"Thriller"
+		],
+		"overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways."
+	},
+	{
+		"slug": "ali-g-who-iz-i",
+		"title": "Ali G: Who Iz I?",
+		"year": 2026,
+		"poster": "/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
+		"votes": 226,
+		"tmdb": {
+			"type": "movie",
+			"id": 1727734
+		},
+		"imdb": "tt43655467",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			},
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Sacha Baron Cohen",
+				"slug": "sacha-baron-cohen"
+			}
+		],
+		"runtime": 89,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory… but soon encounters adversaries who will ultimately threaten his and his child's very existence."
+	},
+	{
+		"slug": "sctv-the-greatest-show-youve-never-heard-of",
+		"title": "SCTV: The Greatest Show You've Never Heard Of",
+		"year": 2026,
+		"poster": "/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg",
+		"votes": 10,
+		"tmdb": {
+			"type": "movie",
+			"id": 1756307
+		},
+		"imdb": "tt44825373",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jason Hehir",
+				"slug": "jason-hehir"
+			}
+		],
+		"runtime": 88,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Second City Television cast members reunite in this documentary for a funny and heartfelt celebration of how a scrappy Canadian sketch show made comedy history."
+	},
+	{
+		"slug": "jackass-best-and-last",
+		"title": "Jackass: Best and Last",
+		"year": 2026,
+		"poster": "/tfgccePxnswMqhmtxafliLlcCVR.jpg",
+		"votes": 307,
+		"tmdb": {
+			"type": "movie",
+			"id": 1612018
+		},
+		"imdb": "tt39316472",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			},
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jeff Tremaine",
+				"slug": "jeff-tremaine"
+			}
+		],
+		"runtime": 92,
+		"genres": [
+			"Action",
+			"Comedy",
+			"Documentary"
+		],
+		"overview": "The fifth and final installment to Jackass franchise where the crew go on one last insane crusade."
+	},
+	{
+		"slug": "the-end-of-oak-st",
+		"title": "The End of Oak Street",
+		"year": 2026,
+		"poster": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+		"votes": 2621,
+		"tmdb": {
+			"type": "movie",
+			"id": 1101383
+		},
+		"imdb": "tt27165187",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			},
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "David Robert Mitchell",
+				"slug": "david-robert-mitchell"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Science Fiction",
+			"Mystery",
+			"Thriller"
+		],
+		"overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
+	},
+	{
+		"slug": "musk",
+		"title": "Musk",
+		"year": 2026,
+		"poster": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+		"votes": 46,
+		"tmdb": {
+			"type": "movie",
+			"id": 1096228
+		},
+		"imdb": "tt27041231",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Alex Gibney",
+				"slug": "alex-gibney"
+			}
+		],
+		"runtime": 238,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live."
+	},
+	{
+		"slug": "godzilla-minus-zero",
+		"title": "Godzilla Minus Zero",
+		"year": 2026,
+		"poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+		"votes": 323,
+		"tmdb": {
+			"type": "movie",
+			"id": 1381071
+		},
+		"imdb": "tt34384661",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			},
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Takashi Yamazaki",
+				"slug": "takashi-yamazaki"
+			}
+		],
+		"runtime": 135,
+		"genres": [
+			"Science Fiction",
+			"Horror",
+			"Action"
+		],
+		"overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
+	},
+	{
+		"slug": "misty-green",
+		"title": "Misty Green",
+		"year": 2026,
+		"poster": "/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
+		"votes": 12,
+		"tmdb": {
+			"type": "movie",
+			"id": 1381221
+		},
+		"imdb": "tt34385184",
+		"appearances": [
+			{
+				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Chris Rock",
+				"slug": "chris-rock"
+			}
+		],
+		"runtime": 103,
+		"genres": [
+			"Drama",
+			"Comedy"
+		],
+		"overview": "Years after her Hollywood breakthrough, a talented actress whose career has stalled fights for her second act."
+	},
+	{
 		"slug": "election",
 		"title": "Election",
 		"year": 1999,
@@ -182,6 +473,195 @@
 			"Documentary"
 		],
 		"overview": "Thirty-four days before she's sent to prison, notorious Silicon Valley founder Elizabeth Holmes invites a skeptical film crew to document her every move. What begins as an intimate portrait of an enigmatic felon becomes a mind-bending three-year journey into the abyss."
+	},
+	{
+		"slug": "digger",
+		"title": "Digger",
+		"year": 2026,
+		"poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+		"votes": 542,
+		"tmdb": {
+			"type": "movie",
+			"id": 1248832
+		},
+		"imdb": "tt31450459",
+		"appearances": [
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "review"
+			},
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Alejandro G. Iñárritu",
+				"slug": "alejandro-g-inarritu"
+			}
+		],
+		"runtime": 129,
+		"genres": [
+			"Comedy",
+			"Drama"
+		],
+		"overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
+	},
+	{
+		"slug": "evil-dead-burn",
+		"title": "Evil Dead Burn",
+		"year": 2026,
+		"poster": "/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
+		"votes": 1992,
+		"tmdb": {
+			"type": "movie",
+			"id": 1212763
+		},
+		"imdb": "tt31170389",
+		"appearances": [
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "review"
+			},
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Sébastien Vaniček",
+				"slug": "sebastien-vanicek"
+			}
+		],
+		"runtime": 110,
+		"genres": [
+			"Horror"
+		],
+		"overview": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death."
+	},
+	{
+		"slug": "onslaught",
+		"title": "Onslaught",
+		"year": 2026,
+		"poster": "/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+		"votes": 176,
+		"tmdb": {
+			"type": "movie",
+			"id": 1284046
+		},
+		"imdb": "tt32268691",
+		"appearances": [
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Adam Wingard",
+				"slug": "adam-wingard"
+			}
+		],
+		"runtime": 92,
+		"genres": [
+			"Action",
+			"Horror",
+			"Thriller"
+		],
+		"overview": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
+	},
+	{
+		"slug": "norm-the-tale-of-norm-macdonald",
+		"title": "Norm: The Tale of Norm Macdonald",
+		"year": 2026,
+		"poster": "/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
+		"votes": 18,
+		"tmdb": {
+			"type": "movie",
+			"id": 1620918
+		},
+		"imdb": "tt44822485",
+		"appearances": [
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Judd Apatow",
+				"slug": "judd-apatow"
+			}
+		],
+		"runtime": 127,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Go down a wormhole in this documentary on master of deadpan humor Norm Macdonald, whose life and career were uncompromising yet full of contradictions."
+	},
+	{
+		"slug": "animals",
+		"title": "Animals",
+		"year": 2026,
+		"poster": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+		"votes": 793,
+		"tmdb": {
+			"type": "movie",
+			"id": 1236045
+		},
+		"imdb": "tt31049299",
+		"appearances": [
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Ben Affleck",
+				"slug": "ben-affleck"
+			}
+		],
+		"runtime": 106,
+		"genres": [
+			"Thriller",
+			"Drama",
+			"Action",
+			"Crime"
+		],
+		"overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day."
+	},
+	{
+		"slug": "the-social-reckoning",
+		"title": "The Social Reckoning",
+		"year": 2026,
+		"poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+		"votes": 219,
+		"tmdb": {
+			"type": "movie",
+			"id": 1281331
+		},
+		"imdb": "tt37510326",
+		"appearances": [
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Aaron Sorkin",
+				"slug": "aaron-sorkin"
+			}
+		],
+		"runtime": 113,
+		"genres": [
+			"Drama",
+			"Thriller"
+		],
+		"overview": "Frances Haugen, a young Facebook engineer, enlists the help of Jeff Horwitz, a Wall Street Journal reporter, to go on a dangerous journey that ends up blowing the whistle on the social network's most guarded secrets."
 	},
 	{
 		"slug": "the-blair-witch-project",
@@ -371,6 +851,300 @@
 			"Adventure"
 		],
 		"overview": "Medical courier Bryan unwittingly finds himself fighting for survival as one fateful, horrifying night collapses around him in chaos."
+	},
+	{
+		"slug": "primetime",
+		"title": "Primetime",
+		"year": 2026,
+		"poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+		"votes": 518,
+		"tmdb": {
+			"type": "movie",
+			"id": 1375441
+		},
+		"imdb": "tt34206385",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			},
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Lance Oppenheim",
+				"slug": "lance-oppenheim"
+			}
+		],
+		"runtime": 110,
+		"genres": [
+			"Drama",
+			"Thriller"
+		],
+		"overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice."
+	},
+	{
+		"slug": "everest-the-other-side",
+		"title": "Everest: The Other Side",
+		"year": 2026,
+		"poster": "/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+		"votes": 5,
+		"tmdb": {
+			"type": "movie",
+			"id": 1603262
+		},
+		"imdb": "tt38691481",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jimmy Chin",
+				"slug": "jimmy-chin"
+			},
+			{
+				"name": "Elizabeth Chai Vasarhelyi",
+				"slug": "elizabeth-chai-vasarhelyi"
+			}
+		],
+		"runtime": 115,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down."
+	},
+	{
+		"slug": "rogue-trooper",
+		"title": "Rogue Trooper",
+		"year": 2026,
+		"poster": "/dckqO4JsRUCDEwUU5syW6v67WEc.jpg",
+		"votes": 1,
+		"tmdb": {
+			"type": "movie",
+			"id": 536097
+		},
+		"imdb": "tt8707622",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Duncan Jones",
+				"slug": "duncan-jones"
+			}
+		],
+		"runtime": 123,
+		"genres": [
+			"Science Fiction",
+			"Action",
+			"Animation",
+			"Adventure"
+		],
+		"overview": "Rogue is a \"Genetic Infantryman\", a genetically-engineered, blue-skinned, manufactured super soldier who, alongside his three comrades, is searching for the Traitor General. His comrades are with him in the form of biochips—onto which a G.I.'s entire personality is downloaded at the time of death for later retrieval—and are named Gunnar (mounted on Rogue's rifle), Bagman (on his backpack) and Helm (on his helmet). Rogue is designed to be immune to almost all known toxins, can submerge in strong acid unaffected, and is able to withstand a vacuum on his bare skin."
+	},
+	{
+		"slug": "the-weight",
+		"title": "The Weight",
+		"year": 2026,
+		"poster": "/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+		"votes": 139,
+		"tmdb": {
+			"type": "movie",
+			"id": 1433583
+		},
+		"imdb": "tt10794054",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Padraic McKinley",
+				"slug": "padraic-mckinley"
+			}
+		],
+		"runtime": 112,
+		"genres": [
+			"Drama",
+			"Thriller"
+		],
+		"overview": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom."
+	},
+	{
+		"slug": "life-hack",
+		"title": "LifeHack",
+		"year": 2026,
+		"poster": "/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg",
+		"votes": 32,
+		"tmdb": {
+			"type": "movie",
+			"id": 1285669
+		},
+		"imdb": "tt32135632",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Ronan Corrigan",
+				"slug": "ronan-corrigan"
+			}
+		],
+		"runtime": 97,
+		"genres": [
+			"Crime",
+			"Thriller"
+		],
+		"overview": "A thrill-seeking gang of teen hackers must pull off their riskiest heist yet when a woman blackmails them into targeting her crypto-billionaire father."
+	},
+	{
+		"slug": "the-python-hunt",
+		"title": "The Python Hunt",
+		"year": 2026,
+		"poster": "/vDk4hXklfneXGazpyW1RXTnyG4h.jpg",
+		"votes": 5,
+		"tmdb": {
+			"type": "movie",
+			"id": 1421979
+		},
+		"imdb": "tt35514288",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			},
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Xander Robin",
+				"slug": "xander-robin"
+			}
+		],
+		"runtime": 91,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Every year, the Florida government invites the general public to compete in an invasive python removal contest in the Everglades. For ten nights, an eclectic group of hunters confront the dangerous terrain, nocturnal creatures and their own desires."
+	},
+	{
+		"slug": "teenage-wasteland",
+		"title": "Teenage Wasteland",
+		"year": 2025,
+		"poster": "/vRZ9gMr02HJFn3EOKNcXzP2vD54.jpg",
+		"votes": 7,
+		"tmdb": {
+			"type": "movie",
+			"id": 1400383
+		},
+		"imdb": "tt34966955",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Amanda McBaine",
+				"slug": "amanda-mcbaine"
+			},
+			{
+				"name": "Jesse Moss",
+				"slug": "jesse-moss"
+			}
+		],
+		"runtime": 110,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Inspired by an unconventional teacher, a group of teenagers in upstate New York in the early 1990s make a student film and uncover a vast conspiracy that is poisoning their community. Thirty years later, they revisit their film and confront the legacy of this transformative experience."
+	},
+	{
+		"slug": "tony",
+		"title": "Tony",
+		"year": 2026,
+		"poster": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+		"votes": 244,
+		"tmdb": {
+			"type": "movie",
+			"id": 1329016
+		},
+		"imdb": "tt33095251",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			},
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Matt Johnson",
+				"slug": "matt-johnson"
+			}
+		],
+		"runtime": 107,
+		"genres": [
+			"Drama",
+			"Comedy"
+		],
+		"overview": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
+	},
+	{
+		"slug": "supergirl",
+		"title": "Supergirl",
+		"year": 2026,
+		"poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+		"votes": 2773,
+		"tmdb": {
+			"type": "movie",
+			"id": 1081003
+		},
+		"imdb": "tt8814476",
+		"appearances": [
+			{
+				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
+				"role": "review"
+			},
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Craig Gillespie",
+				"slug": "craig-gillespie"
+			}
+		],
+		"runtime": 108,
+		"genres": [
+			"Action",
+			"Adventure",
+			"Science Fiction"
+		],
+		"overview": "When an unexpected and ruthless adversary strikes too close to home, Kara Zor-El, aka Supergirl, reluctantly joins forces with an unlikely companion on an epic, interstellar journey of vengeance and justice."
 	},
 	{
 		"slug": "shermans-march",
@@ -593,6 +1367,197 @@
 		"overview": "In 1927 Hollywood, a silent film star falls for a chorus girl just as he and his paranoid screen partner struggle to make the difficult transition to talking pictures."
 	},
 	{
+		"slug": "teenage-sex-and-death-at-camp-miasma",
+		"title": "Teenage Sex and Death at Camp Miasma",
+		"year": 2026,
+		"poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+		"votes": 416,
+		"tmdb": {
+			"type": "movie",
+			"id": 1240889
+		},
+		"imdb": "tt35298123",
+		"appearances": [
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "review"
+			},
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jane Schoenbrun",
+				"slug": "jane-schoenbrun"
+			}
+		],
+		"runtime": 112,
+		"genres": [
+			"Comedy",
+			"Horror",
+			"Romance"
+		],
+		"overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion."
+	},
+	{
+		"slug": "the-dog-stars",
+		"title": "The Dog Stars",
+		"year": 2026,
+		"poster": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+		"votes": 1088,
+		"tmdb": {
+			"type": "movie",
+			"id": 1384216
+		},
+		"imdb": "tt21285562",
+		"appearances": [
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Ridley Scott",
+				"slug": "ridley-scott"
+			}
+		],
+		"runtime": 119,
+		"genres": [
+			"Drama",
+			"Thriller",
+			"Adventure"
+		],
+		"overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound."
+	},
+	{
+		"slug": "it-ends",
+		"title": "It Ends",
+		"year": 2026,
+		"poster": "/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
+		"votes": 137,
+		"tmdb": {
+			"type": "movie",
+			"id": 1422011
+		},
+		"imdb": "tt35519455",
+		"appearances": [
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Alexander Ullom",
+				"slug": "alexander-ullom"
+			}
+		],
+		"runtime": 89,
+		"genres": [
+			"Horror",
+			"Mystery"
+		],
+		"overview": "A group of recent grads head out on a late night drive for grub, hoping to enjoy one final hangout before their paths diverge. Instead, they accidentally turn onto a never-ending, two-lane hellscape surrounded by untold horrors and cosmic forces beyond their understanding. Cramped together inside a Jeep Cherokee and with the miles stretching infinitely ahead, they face a choice: embrace their new existence or fight to escape it."
+	},
+	{
+		"slug": "2-big-to-rig",
+		"title": "2 Big to Rig",
+		"year": 2026,
+		"poster": "/6h8iogSv0SUnFWa89Q2IGH4cEaB.jpg",
+		"votes": 7,
+		"tmdb": {
+			"type": "movie",
+			"id": 1693400
+		},
+		"imdb": "tt43683692",
+		"appearances": [
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jim Parsons",
+				"slug": "jim-parsons"
+			},
+			{
+				"name": "Amir Chamdin",
+				"slug": "amir-chamdin"
+			}
+		],
+		"runtime": 115,
+		"genres": [
+			"Music",
+			"Documentary"
+		],
+		"overview": "Captured live over the course of GHOST’s two sold-out shows in Mexico City last year, 2 BIG TO RIG is the definitive document of the band's unforgettable SKELETOUR WORLD TOUR, presented in IMAX® in select locations.  Featuring the only pro-shot footage of Papa V Perpetua and his band of Nameless Ghouls from the phone-free SKELETOUR, 2 BIG TO RIG immerses the audience in the GHOST live ritual, including exclusive behind-the-scenes and backstage access."
+	},
+	{
+		"slug": "is-god-is",
+		"title": "Is God Is",
+		"year": 2026,
+		"poster": "/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
+		"votes": 161,
+		"tmdb": {
+			"type": "movie",
+			"id": 1380316
+		},
+		"imdb": "tt34379307",
+		"appearances": [
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Aleshea Harris",
+				"slug": "aleshea-harris"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Drama",
+			"Thriller"
+		],
+		"overview": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths."
+	},
+	{
+		"slug": "coyote-vs-acme",
+		"title": "Coyote vs. Acme",
+		"year": 2026,
+		"poster": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+		"votes": 1590,
+		"tmdb": {
+			"type": "movie",
+			"id": 1204680
+		},
+		"imdb": "tt1756855",
+		"appearances": [
+			{
+				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Dave Green",
+				"slug": "dave-green"
+			}
+		],
+		"runtime": 103,
+		"genres": [
+			"Comedy",
+			"Adventure",
+			"Family"
+		],
+		"overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation."
+	},
+	{
 		"slug": "unlawful-entry",
 		"title": "Unlawful Entry",
 		"year": 1992,
@@ -656,6 +1621,204 @@
 			"Thriller"
 		],
 		"overview": "An ordinary man frustrated with the various flaws he sees in society begins to psychotically and violently lash out against them."
+	},
+	{
+		"slug": "the-invite",
+		"title": "The Invite",
+		"year": 2026,
+		"poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+		"votes": 1022,
+		"tmdb": {
+			"type": "movie",
+			"id": 950028
+		},
+		"imdb": "tt14173636",
+		"appearances": [
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "review"
+			},
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "watched"
+			},
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			},
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Olivia Wilde",
+				"slug": "olivia-wilde"
+			}
+		],
+		"runtime": 107,
+		"genres": [
+			"Comedy",
+			"Drama",
+			"Romance"
+		],
+		"overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?"
+	},
+	{
+		"slug": "the-last-house",
+		"title": "The Last House",
+		"year": 2026,
+		"poster": "/wVvLthGKtnBVq1Cov86h8iB1SeQ.jpg",
+		"votes": 1614,
+		"tmdb": {
+			"type": "movie",
+			"id": 1284041
+		},
+		"imdb": "tt32268156",
+		"appearances": [
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Louis Leterrier",
+				"slug": "louis-leterrier"
+			}
+		],
+		"runtime": 110,
+		"genres": [
+			"Horror",
+			"Science Fiction"
+		],
+		"overview": "A family suddenly sealed inside their home must work together to survive against dwindling resources and the ominous threat keeping them trapped."
+	},
+	{
+		"slug": "the-wrong-girls",
+		"title": "The Wrong Girls",
+		"year": 2026,
+		"poster": "/iEJshwO6g4WKTP4HJgCHRTJMWEd.jpg",
+		"votes": 39,
+		"tmdb": {
+			"type": "movie",
+			"id": 1226699
+		},
+		"imdb": "tt35060353",
+		"appearances": [
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Dylan Meyer",
+				"slug": "dylan-meyer"
+			}
+		],
+		"runtime": 99,
+		"genres": [
+			"Comedy",
+			"Crime",
+			"Science Fiction"
+		],
+		"overview": "Two codependent best friends living paycheck to paycheck and bong rip to bong rip get caught in a case of mistaken identity that throws their lives into chaos."
+	},
+	{
+		"slug": "cookie-queens",
+		"title": "Cookie Queens",
+		"year": 2026,
+		"poster": "/3OgOZ7TAV2sbn6J0yDAR4itAY6r.jpg",
+		"votes": 2,
+		"tmdb": {
+			"type": "movie",
+			"id": 1596318
+		},
+		"imdb": "tt38503564",
+		"appearances": [
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Alysa Nahmias",
+				"slug": "alysa-nahmias"
+			}
+		],
+		"runtime": 91,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "A celebration of girlhood and the complexities that come with it, Cookie Queens is a coming-of-age story about the joys, pressures, and tensions woven into one of America’s most cherished rituals: Girl Scout Cookie season."
+	},
+	{
+		"slug": "spider-man-brand-new-day",
+		"title": "Spider-Man: Brand New Day",
+		"year": 2026,
+		"poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+		"votes": 7205,
+		"tmdb": {
+			"type": "movie",
+			"id": 969681
+		},
+		"imdb": "tt22084616",
+		"appearances": [
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "review"
+			},
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Destin Daniel Cretton",
+				"slug": "destin-daniel-cretton"
+			}
+		],
+		"runtime": 145,
+		"genres": [
+			"Science Fiction",
+			"Action",
+			"Adventure"
+		],
+		"overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see."
+	},
+	{
+		"slug": "one-night-only",
+		"title": "One Night Only",
+		"year": 2026,
+		"poster": "/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
+		"votes": 288,
+		"tmdb": {
+			"type": "movie",
+			"id": 1433367
+		},
+		"imdb": "tt37853455",
+		"appearances": [
+			{
+				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Will Gluck",
+				"slug": "will-gluck"
+			}
+		],
+		"runtime": 103,
+		"genres": [
+			"Romance",
+			"Comedy"
+		],
+		"overview": "Two love-starved strangers crash into each other on the one night of the year when single people are allowed to have sex."
 	},
 	{
 		"slug": "the-fan",
@@ -723,6 +1886,280 @@
 			"Thriller"
 		],
 		"overview": "A young schoolteacher descends into personal moral degradation after finding himself stranded in a brutal, menacing town in outback Australia."
+	},
+	{
+		"slug": "her-private-hell",
+		"title": "Her Private Hell",
+		"year": 2026,
+		"poster": "/aD2z0Q6OXOibLDZTYG13joyKd4a.jpg",
+		"votes": 124,
+		"tmdb": {
+			"type": "movie",
+			"id": 1469342
+		},
+		"imdb": "tt36629665",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			},
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Nicolas Winding Refn",
+				"slug": "nicolas-winding-refn"
+			}
+		],
+		"runtime": 110,
+		"genres": [
+			"Thriller",
+			"Horror"
+		],
+		"overview": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
+	},
+	{
+		"slug": "tuner",
+		"title": "Tuner",
+		"year": 2026,
+		"poster": "/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+		"votes": 715,
+		"tmdb": {
+			"type": "movie",
+			"id": 1340206
+		},
+		"imdb": "tt33296751",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			},
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Daniel Roher",
+				"slug": "daniel-roher"
+			}
+		],
+		"runtime": 108,
+		"genres": [
+			"Crime",
+			"Drama",
+			"Thriller"
+		],
+		"overview": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down."
+	},
+	{
+		"slug": "the-christophers",
+		"title": "The Christophers",
+		"year": 2026,
+		"poster": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
+		"votes": 91,
+		"tmdb": {
+			"type": "movie",
+			"id": 1400357
+		},
+		"imdb": "tt34966562",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Steven Soderbergh",
+				"slug": "steven-soderbergh"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Comedy",
+			"Drama",
+			"Crime"
+		],
+		"overview": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death."
+	},
+	{
+		"slug": "sorry-baby",
+		"title": "Sorry, Baby",
+		"year": 2025,
+		"poster": "/n8wZEQen5hDNRGzm4fY4sxWe5xe.jpg",
+		"votes": 395,
+		"tmdb": {
+			"type": "movie",
+			"id": 1205515
+		},
+		"imdb": "tt32843349",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			},
+			{
+				"id": "1020",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Eva Victor",
+				"slug": "eva-victor"
+			}
+		],
+		"runtime": 103,
+		"genres": [
+			"Drama",
+			"Comedy"
+		],
+		"overview": "Agnes feels stuck. Unlike her best friend, Lydie, who’s moved to New York and is now expecting a baby, Agnes still lives in the New England house they once shared as graduate students, now working as a professor at her alma mater. A ‘bad thing’ happened to Agnes a few years ago and, since then, despite her best efforts, life hasn’t gotten back on track."
+	},
+	{
+		"slug": "dead-mans-wire",
+		"title": "Dead Man's Wire",
+		"year": 2026,
+		"poster": "/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
+		"votes": 277,
+		"tmdb": {
+			"type": "movie",
+			"id": 1263012
+		},
+		"imdb": "tt15181326",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			},
+			{
+				"id": "1026",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Gus Van Sant",
+				"slug": "gus-van-sant"
+			}
+		],
+		"runtime": 106,
+		"genres": [
+			"Crime",
+			"Drama",
+			"Thriller"
+		],
+		"overview": "In 1977, former real estate developer Tony Kiritsis puts a dead man's switch on himself and the mortgage banker who did him wrong, demanding $5 million and a personal apology."
+	},
+	{
+		"slug": "masters-of-the-universe",
+		"title": "Masters of the Universe",
+		"year": 2026,
+		"poster": "/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
+		"votes": 2390,
+		"tmdb": {
+			"type": "movie",
+			"id": 454639
+		},
+		"imdb": "tt0427340",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			},
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "review"
+			},
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "watched"
+			},
+			{
+				"id": "premium-80s-toys-franchise-films",
+				"role": "premium"
+			},
+			{
+				"id": "223",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Travis Knight",
+				"slug": "travis-knight"
+			}
+		],
+		"runtime": 141,
+		"genres": [
+			"Action",
+			"Fantasy",
+			"Science Fiction"
+		],
+		"overview": "After being separated for 15 years, the Sword of Power leads Prince Adam back to Eternia, where he discovers his home shattered under the fiendish rule of Skeletor. To save his family and his world, Adam must join forces with his closest allies, Teela and Duncan/Man-At-Arms, and embrace his true destiny as He-Man — the most powerful man in the universe."
+	},
+	{
+		"slug": "the-breadwinner",
+		"title": "The Breadwinner",
+		"year": 2026,
+		"poster": "/4apG9Xk6HQvV48JKEjSUeiebju7.jpg",
+		"votes": 143,
+		"tmdb": {
+			"type": "movie",
+			"id": 1440050
+		},
+		"imdb": "tt34459219",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Eric Appel",
+				"slug": "eric-appel"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "After his wife Katie lands a once-in-a-lifetime deal on Shark Tank that takes her on a prolonged business trip - lifelong breadwinner Nate Wilcox now has to fend for his family as a first-time stay-at-home dad."
+	},
+	{
+		"slug": "the-dink",
+		"title": "The Dink",
+		"year": 2026,
+		"poster": "/8dq7vaUkXPqwqKxBFW4qJNBWeop.jpg",
+		"votes": 174,
+		"tmdb": {
+			"type": "movie",
+			"id": 1361774
+		},
+		"imdb": "tt33499146",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Josh Greenbaum",
+				"slug": "josh-greenbaum"
+			}
+		],
+		"runtime": 103,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "Desperate to save a struggling country club and earn his father's respect, a washed-up tennis pro is compelled to break a sacred vow and do the unthinkable: play pickleball."
 	},
 	{
 		"slug": "pleasantville",
@@ -910,6 +2347,272 @@
 		"overview": "In the deep south during the 1930s, three escaped convicts search for hidden treasure while a relentless lawman pursues them."
 	},
 	{
+		"slug": "the-drama",
+		"title": "The Drama",
+		"year": 2026,
+		"poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+		"votes": 2138,
+		"tmdb": {
+			"type": "movie",
+			"id": 1325734
+		},
+		"imdb": "tt33071426",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			},
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Kristoffer Borgli",
+				"slug": "kristoffer-borgli"
+			}
+		],
+		"runtime": 105,
+		"genres": [
+			"Romance",
+			"Comedy",
+			"Drama"
+		],
+		"overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails."
+	},
+	{
+		"slug": "toy-story-5",
+		"title": "Toy Story 5",
+		"year": 2026,
+		"poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+		"votes": 2937,
+		"tmdb": {
+			"type": "movie",
+			"id": 1084244
+		},
+		"imdb": "tt29355505",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			},
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Andrew Stanton",
+				"slug": "andrew-stanton"
+			}
+		],
+		"runtime": 102,
+		"genres": [
+			"Animation",
+			"Family",
+			"Comedy",
+			"Adventure"
+		],
+		"overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
+	},
+	{
+		"slug": "obsession",
+		"title": "Obsession",
+		"year": 2026,
+		"poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+		"votes": 6798,
+		"tmdb": {
+			"type": "movie",
+			"id": 1339713
+		},
+		"imdb": "tt37287335",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			},
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Curry Barker",
+				"slug": "curry-barker"
+			}
+		],
+		"runtime": 109,
+		"genres": [
+			"Horror",
+			"Thriller"
+		],
+		"overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price."
+	},
+	{
+		"slug": "i-love-boosters",
+		"title": "I Love Boosters",
+		"year": 2026,
+		"poster": "/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+		"votes": 139,
+		"tmdb": {
+			"type": "movie",
+			"id": 1227877
+		},
+		"imdb": "tt30827810",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Boots Riley",
+				"slug": "boots-riley"
+			}
+		],
+		"runtime": 113,
+		"genres": [
+			"Comedy",
+			"Science Fiction",
+			"Crime"
+		],
+		"overview": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'."
+	},
+	{
+		"slug": "hoppers",
+		"title": "Hoppers",
+		"year": 2026,
+		"poster": "/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+		"votes": 2559,
+		"tmdb": {
+			"type": "movie",
+			"id": 1327819
+		},
+		"imdb": "tt26443616",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			},
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "review"
+			},
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Daniel Chong",
+				"slug": "daniel-chong"
+			}
+		],
+		"runtime": 104,
+		"genres": [
+			"Animation",
+			"Adventure",
+			"Comedy",
+			"Family",
+			"Science Fiction"
+		],
+		"overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
+	},
+	{
+		"slug": "drivers-ed",
+		"title": "Driver's Ed",
+		"year": 2026,
+		"poster": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+		"votes": 107,
+		"tmdb": {
+			"type": "movie",
+			"id": 1398050
+		},
+		"imdb": "tt9308022",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Bobby Farrelly",
+				"slug": "bobby-farrelly"
+			}
+		],
+		"runtime": 102,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "A group of teens hit the road in a stolen driver's ed car, racing against time to help a lovesick high school senior track down his college-freshman girlfriend and win her back."
+	},
+	{
+		"slug": "over-your-dead-body",
+		"title": "Over Your Dead Body",
+		"year": 2026,
+		"poster": "/kZCauMzAt9eMAhLMopCqnFw1Q5k.jpg",
+		"votes": 711,
+		"tmdb": {
+			"type": "movie",
+			"id": 1390300
+		},
+		"imdb": "tt34685692",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jorma Taccone",
+				"slug": "jorma-taccone"
+			}
+		],
+		"runtime": 105,
+		"genres": [
+			"Action",
+			"Comedy",
+			"Thriller"
+		],
+		"overview": "A dysfunctional couple head to a remote cabin to \"reconnect\", but each has secret intentions to kill the other."
+	},
+	{
+		"slug": "little-brother",
+		"title": "Little Brother",
+		"year": 2026,
+		"poster": "/hIJpXb7Xaje2mebN9ylsS7blQzP.jpg",
+		"votes": 403,
+		"tmdb": {
+			"type": "movie",
+			"id": 1397385
+		},
+		"imdb": "tt34888871",
+		"appearances": [
+			{
+				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Matt Spicer",
+				"slug": "matt-spicer"
+			}
+		],
+		"runtime": 102,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "A tightly wound realtor's picture-perfect life gets an extreme makeover when his lovably chaotic \"little brother\" suddenly reappears."
+	},
+	{
 		"slug": "hercules",
 		"title": "Hercules",
 		"year": 1983,
@@ -986,6 +2689,133 @@
 			"Comedy"
 		],
 		"overview": "Tough Brooklyn street cop Sam Makin is unwillingly recruited as an assassin for a secret United States organization known as CURE, who fake his death and give him a new identity: Remo Williams. With his appearance surgically altered, Williams is trained to be a human killing machine by his aged, derisive and impassive Korean martial arts master Chiun."
+	},
+	{
+		"slug": "hokum",
+		"title": "Hokum",
+		"year": 2026,
+		"poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
+		"votes": 1104,
+		"tmdb": {
+			"type": "movie",
+			"id": 1430077
+		},
+		"imdb": "tt35672862",
+		"appearances": [
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "review"
+			},
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Damian McCarthy",
+				"slug": "damian-mccarthy"
+			}
+		],
+		"runtime": 108,
+		"genres": [
+			"Horror",
+			"Thriller"
+		],
+		"overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past."
+	},
+	{
+		"slug": "sirat",
+		"title": "Sirāt",
+		"year": 2025,
+		"poster": "/bzBtsLi17rK4G6kDvOXfUZfAhca.jpg",
+		"votes": 824,
+		"tmdb": {
+			"type": "movie",
+			"id": 1151272
+		},
+		"imdb": "tt32298285",
+		"appearances": [
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Óliver Laxe",
+				"slug": "oliver-laxe"
+			}
+		],
+		"runtime": 115,
+		"genres": [
+			"Drama",
+			"Thriller"
+		],
+		"overview": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there."
+	},
+	{
+		"slug": "leviticus",
+		"title": "Leviticus",
+		"year": 2026,
+		"poster": "/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+		"votes": 676,
+		"tmdb": {
+			"type": "movie",
+			"id": 1564614
+		},
+		"imdb": "tt39143902",
+		"appearances": [
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "review"
+			},
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Adrian Chiarella",
+				"slug": "adrian-chiarella"
+			}
+		],
+		"runtime": 88,
+		"genres": [
+			"Horror",
+			"Romance"
+		],
+		"overview": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other."
+	},
+	{
+		"slug": "the-age-of-disclosure",
+		"title": "The Age of Disclosure",
+		"year": 2025,
+		"poster": "/rVTGlKuJUeqgmznxhlpKDKClili.jpg",
+		"votes": 80,
+		"tmdb": {
+			"type": "movie",
+			"id": 1422166
+		},
+		"imdb": "tt35520315",
+		"appearances": [
+			{
+				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Dan Farah",
+				"slug": "dan-farah"
+			}
+		],
+		"runtime": 109,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Director Dan Farah got 34 senior members of the U.S. Government, military, and intelligence community to come on camera. He says they reveal an 80 year cover-up of the existence of non-human intelligent life and a secret war amongst major nations to reverse engineer technology of non-human origin. The film explores the profound impact the situation has on the future of humanity, while providing a look behind-the-scenes with those at the forefront of the bi-partisan disclosure effort."
 	},
 	{
 		"slug": "disclosure-day",
@@ -1139,6 +2969,215 @@
 			"Thriller"
 		],
 		"overview": "Sam Bowden is a small-town corporate attorney. Max Cady is a tattooed, cigar-smoking, Bible-quoting, psychotic rapist. What do they have in common? 14 years ago, Sam was a public defender assigned to Max Cady's rape trial, and he made a serious error: he hid a document from his illiterate client that could have gotten him acquitted. Now, the cagey Cady has been released, and he intends to teach Sam Bowden and his family a thing or two about loss."
+	},
+	{
+		"slug": "backrooms",
+		"title": "Backrooms",
+		"year": 2026,
+		"poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+		"votes": 4215,
+		"tmdb": {
+			"type": "movie",
+			"id": 1083381
+		},
+		"imdb": "tt26657236",
+		"appearances": [
+			{
+				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
+				"role": "watched"
+			},
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "review"
+			},
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Kane Parsons",
+				"slug": "kane-parsons"
+			}
+		],
+		"runtime": 111,
+		"genres": [
+			"Horror",
+			"Mystery",
+			"Science Fiction"
+		],
+		"overview": "A strange doorway appears in the basement of a furniture showroom."
+	},
+	{
+		"slug": "the-super-mario-galaxy-movie",
+		"title": "The Super Mario Galaxy Movie",
+		"year": 2026,
+		"poster": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+		"votes": 4015,
+		"tmdb": {
+			"type": "movie",
+			"id": 1226863
+		},
+		"imdb": "tt28650488",
+		"appearances": [
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "review"
+			},
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Michael Jelenic",
+				"slug": "michael-jelenic"
+			},
+			{
+				"name": "Aaron Horvath",
+				"slug": "aaron-horvath"
+			}
+		],
+		"runtime": 98,
+		"genres": [
+			"Family",
+			"Comedy",
+			"Adventure",
+			"Fantasy",
+			"Animation"
+		],
+		"overview": "Having thwarted Bowser's previous plot to marry Princess Peach, Mario and Luigi now face a fresh threat in Bowser Jr., who is determined to liberate his father from captivity and restore the family legacy. Alongside companions new and old, the brothers travel across the stars to stop the young heir's crusade."
+	},
+	{
+		"slug": "anaconda",
+		"title": "Anaconda",
+		"year": 2025,
+		"poster": "/hBxN6dwrANN1ic3a4G9x6JZcR3C.jpg",
+		"votes": 1564,
+		"tmdb": {
+			"type": "movie",
+			"id": 1234731
+		},
+		"imdb": "tt33244668",
+		"appearances": [
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "review"
+			},
+			{
+				"id": "1022",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Tom Gormican",
+				"slug": "tom-gormican"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Adventure",
+			"Comedy",
+			"Horror"
+		],
+		"overview": "A group of friends facing mid-life crises head to the rainforest with the intention of remaking their favorite movie from their youth, only to find themselves in a fight for their lives against natural disasters, giant snakes and violent criminals."
+	},
+	{
+		"slug": "the-ai-doc-or-how-i-became-an-apocaloptimist",
+		"title": "The AI Doc: Or How I Became an Apocaloptimist",
+		"year": 2026,
+		"poster": "/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
+		"votes": 45,
+		"tmdb": {
+			"type": "movie",
+			"id": 1596335
+		},
+		"imdb": "tt39150120",
+		"appearances": [
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Daniel Roher",
+				"slug": "daniel-roher"
+			},
+			{
+				"name": "Charlie Tyrell",
+				"slug": "charlie-tyrell"
+			}
+		],
+		"runtime": 105,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "A father-to-be tries to figure out what is happening with all this AI insanity, and explores the most powerful technology humanity has ever created... and what's at stake if we get it wrong."
+	},
+	{
+		"slug": "the-crash",
+		"title": "The Crash",
+		"year": 2026,
+		"poster": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+		"votes": 203,
+		"tmdb": {
+			"type": "movie",
+			"id": 1662317
+		},
+		"imdb": "tt40792117",
+		"appearances": [
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Gareth Johnson",
+				"slug": "gareth-johnson"
+			}
+		],
+		"runtime": 95,
+		"genres": [
+			"Documentary",
+			"Crime"
+		],
+		"overview": "A teen slams her car into a building, killing her boyfriend and his friend. What seems like a tragic accident becomes a murder case."
+	},
+	{
+		"slug": "the-sheep-detectives",
+		"title": "The Sheep Detectives",
+		"year": 2026,
+		"poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+		"votes": 1968,
+		"tmdb": {
+			"type": "movie",
+			"id": 1301421
+		},
+		"imdb": "tt32565993",
+		"appearances": [
+			{
+				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Kyle Balda",
+				"slug": "kyle-balda"
+			}
+		],
+		"runtime": 109,
+		"genres": [
+			"Comedy",
+			"Mystery",
+			"Family"
+		],
+		"overview": "George Hardy is a shepherd who reads detective novels to his beloved sheep every night, assuming they can't possibly understand. But when a mysterious incident disrupts life on the farm, the sheep realize they must become the detectives. As they follow the clues and investigate human suspects, they prove that even sheep can be brilliant crime-solvers."
 	},
 	{
 		"slug": "the-mandalorian-and-grogu",
@@ -1307,6 +3346,108 @@
 		"overview": "In feudal Japan, during a bloody war between clans, two cowardly and greedy peasants, soldiers of a defeated army, stumble upon a mysterious man who guides them to a fortress hidden in the mountains."
 	},
 	{
+		"slug": "scream-7",
+		"title": "Scream 7",
+		"year": 2026,
+		"poster": "/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
+		"votes": 1460,
+		"tmdb": {
+			"type": "movie",
+			"id": 1159559
+		},
+		"imdb": "tt27047903",
+		"appearances": [
+			{
+				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
+				"role": "review"
+			},
+			{
+				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Kevin Williamson",
+				"slug": "kevin-williamson"
+			}
+		],
+		"runtime": 114,
+		"genres": [
+			"Horror",
+			"Mystery",
+			"Crime"
+		],
+		"overview": "When a new Ghostface killer emerges in the quiet town where Sidney Prescott has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, Sidney must face the horrors of her past to put an end to the bloodshed once and for all."
+	},
+	{
+		"slug": "apex",
+		"title": "Apex",
+		"year": 2026,
+		"poster": "/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
+		"votes": 2090,
+		"tmdb": {
+			"type": "movie",
+			"id": 1318447
+		},
+		"imdb": "tt16431404",
+		"appearances": [
+			{
+				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
+				"role": "review"
+			},
+			{
+				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Baltasar Kormákur",
+				"slug": "baltasar-kormakur"
+			}
+		],
+		"runtime": 96,
+		"genres": [
+			"Action",
+			"Thriller"
+		],
+		"overview": "A grieving woman pushing her limits on a solo adventure in the Australian wild is ensnared in a twisted game with a cunning killer who thinks she's prey."
+	},
+	{
+		"slug": "busboys",
+		"title": "Busboys",
+		"year": 2026,
+		"poster": "/1mwbQcpjKQfJGBdtEXVgtWENUnH.jpg",
+		"votes": 26,
+		"tmdb": {
+			"type": "movie",
+			"id": 1391074
+		},
+		"imdb": "tt34705112",
+		"appearances": [
+			{
+				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
+				"role": "review"
+			},
+			{
+				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jonah Feingold",
+				"slug": "jonah-feingold"
+			}
+		],
+		"runtime": 93,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "A pair of idiot friends believe that if they become waiters, all of their problems will be solved. They aren't entirely wrong, but they aren't entirely right."
+	},
+	{
 		"slug": "spaceballs",
 		"title": "Spaceballs",
 		"year": 1987,
@@ -1339,6 +3480,258 @@
 			"Science Fiction"
 		],
 		"overview": "When the nefarious Dark Helmet hatches a plan to snatch Princess Vespa and steal her planet's air, space-bum-for-hire Lone Starr and his clueless sidekick fly to the rescue. Along the way, they meet Yogurt, who puts Lone Starr wise to the power of \"The Schwartz.\" Can he master it in time to save the day?"
+	},
+	{
+		"slug": "crime-101",
+		"title": "Crime 101",
+		"year": 2026,
+		"poster": "/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+		"votes": 1511,
+		"tmdb": {
+			"type": "movie",
+			"id": 1171145
+		},
+		"imdb": "tt32430579",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			},
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Bart Layton",
+				"slug": "bart-layton"
+			}
+		],
+		"runtime": 141,
+		"genres": [
+			"Crime",
+			"Thriller"
+		],
+		"overview": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher."
+	},
+	{
+		"slug": "the-alabama-solution",
+		"title": "The Alabama Solution",
+		"year": 2025,
+		"poster": "/gultnK0rYs4xLLYhxQ9ZnvPfVAn.jpg",
+		"votes": 85,
+		"tmdb": {
+			"type": "movie",
+			"id": 1413805
+		},
+		"imdb": "tt35307139",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Andrew Jarecki",
+				"slug": "andrew-jarecki"
+			},
+			{
+				"name": "Charlotte Kaufman",
+				"slug": "charlotte-kaufman"
+			}
+		],
+		"runtime": 117,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Incarcerated men defy the odds to expose a cover-up in one of America’s deadliest prison systems."
+	},
+	{
+		"slug": "obex",
+		"title": "Obex",
+		"year": 2026,
+		"poster": "/989voQxc9qAJKuBaoBHngqnpLsD.jpg",
+		"votes": 24,
+		"tmdb": {
+			"type": "movie",
+			"id": 1212461
+		},
+		"imdb": "tt29544916",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Albert Birney",
+				"slug": "albert-birney"
+			}
+		],
+		"runtime": 91,
+		"genres": [
+			"Fantasy",
+			"Adventure",
+			"Horror"
+		],
+		"overview": "Conor Marsh lives a secluded life with his dog, Sandy, until one day he begins playing OBEX, a new, state-of-the-art computer game. When Sandy goes missing, the line between reality and game blurs and Conor must venture into the strange world of OBEX to bring her home."
+	},
+	{
+		"slug": "thrash",
+		"title": "Thrash",
+		"year": 2026,
+		"poster": "/adk8weka3O5648g3de4z3y4aE7G.jpg",
+		"votes": 888,
+		"tmdb": {
+			"type": "movie",
+			"id": 1290417
+		},
+		"imdb": "tt32362890",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			},
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Tommy Wirkola",
+				"slug": "tommy-wirkola"
+			}
+		],
+		"runtime": 84,
+		"genres": [
+			"Thriller",
+			"Horror"
+		],
+		"overview": "When a catastrophic hurricane slams a coastal town, stranded residents must survive rapidly rising waters swarming with ravenous sharks."
+	},
+	{
+		"slug": "roommates",
+		"title": "Roommates",
+		"year": 2026,
+		"poster": "/eW1s6omXIfVkTlmKVe9y9Dwwt4u.jpg",
+		"votes": 188,
+		"tmdb": {
+			"type": "movie",
+			"id": 1511057
+		},
+		"imdb": "tt37540875",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Chandler Levack",
+				"slug": "chandler-levack"
+			}
+		],
+		"runtime": 108,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "When shy college freshman Devon asks cool-girl Celeste to be her roommate, a blossoming friendship quickly spirals into a war of passive aggression."
+	},
+	{
+		"slug": "balls-up",
+		"title": "Balls Up",
+		"year": 2026,
+		"poster": "/xwvJ3WzdJ1OCuDoY8LAxBUlQyig.jpg",
+		"votes": 369,
+		"tmdb": {
+			"type": "movie",
+			"id": 1084577
+		},
+		"imdb": "tt26735622",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Peter Farrelly",
+				"slug": "peter-farrelly"
+			}
+		],
+		"runtime": 104,
+		"genres": [
+			"Comedy",
+			"Action",
+			"Adventure"
+		],
+		"overview": "Two marketing executives go \"balls out\" and pitch a bold full‑coverage condom sponsorship with the World Cup. After their drunken celebration in Brazil sparks a global scandal, they must outrun furious fans, criminals, and power-hungry officials to salvage their careers and make it home alive."
+	},
+	{
+		"slug": "ella-mccay",
+		"title": "Ella McCay",
+		"year": 2025,
+		"poster": "/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
+		"votes": 157,
+		"tmdb": {
+			"type": "movie",
+			"id": 1206008
+		},
+		"imdb": "tt30096221",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "James L. Brooks",
+				"slug": "james-l-brooks"
+			}
+		],
+		"runtime": 115,
+		"genres": [
+			"Comedy",
+			"Drama"
+		],
+		"overview": "An idealistic young politician juggles familial issues and a challenging work life while preparing to take over the job of her mentor, the state’s longtime incumbent governor."
+	},
+	{
+		"slug": "outcome",
+		"title": "Outcome",
+		"year": 2026,
+		"poster": "/kSzcpfbTy2pXHGvrVU2WhQTo6oU.jpg",
+		"votes": 279,
+		"tmdb": {
+			"type": "movie",
+			"id": 1049471
+		},
+		"imdb": "tt23724682",
+		"appearances": [
+			{
+				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jonah Hill",
+				"slug": "jonah-hill"
+			}
+		],
+		"runtime": 84,
+		"genres": [
+			"Comedy",
+			"Drama"
+		],
+		"overview": "Reef Hawk, Hollywood's poster child since age six, is not okay. When he learns about an extortion plot tied to a mysterious video, Reef preemptively sets out on a redemption tour to make amends, confront his demons, and avoid getting canceled."
 	},
 	{
 		"slug": "lost-in-translation",
@@ -1461,6 +3854,141 @@
 		"overview": "Two melancholic Hong Kong policemen fall in love: one with a mysterious underworld figure, the other with a beautiful and ethereal server at a late-night restaurant."
 	},
 	{
+		"slug": "exit-8",
+		"title": "Exit 8",
+		"year": 2025,
+		"poster": "/nQXYTvm6AY4WmtcPskroqC7Skh.jpg",
+		"votes": 942,
+		"tmdb": {
+			"type": "movie",
+			"id": 1408208
+		},
+		"imdb": "tt35222590",
+		"appearances": [
+			{
+				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
+				"role": "review"
+			},
+			{
+				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Genki Kawamura",
+				"slug": "genki-kawamura"
+			}
+		],
+		"runtime": 95,
+		"genres": [
+			"Mystery",
+			"Thriller",
+			"Horror"
+		],
+		"overview": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don’t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?"
+	},
+	{
+		"slug": "mike-and-nick-and-nick-and-alice",
+		"title": "Mike & Nick & Nick & Alice",
+		"year": 2026,
+		"poster": "/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
+		"votes": 512,
+		"tmdb": {
+			"type": "movie",
+			"id": 1115544
+		},
+		"imdb": "tt27552099",
+		"appearances": [
+			{
+				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
+				"role": "review"
+			},
+			{
+				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "BenDavid Grabinski",
+				"slug": "bendavid-grabinski"
+			}
+		],
+		"runtime": 107,
+		"genres": [
+			"Comedy",
+			"Science Fiction",
+			"Action"
+		],
+		"overview": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine."
+	},
+	{
+		"slug": "mercy",
+		"title": "Mercy",
+		"year": 2026,
+		"poster": "/pyok1kZJCfyuFapYXzHcy7BLlQa.jpg",
+		"votes": 1852,
+		"tmdb": {
+			"type": "movie",
+			"id": 1236153
+		},
+		"imdb": "tt31050594",
+		"appearances": [
+			{
+				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
+				"role": "review"
+			},
+			{
+				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Timur Bekmambetov",
+				"slug": "timur-bekmambetov"
+			}
+		],
+		"runtime": 100,
+		"genres": [
+			"Science Fiction",
+			"Thriller",
+			"Crime",
+			"Mystery"
+		],
+		"overview": "In the near future, a detective stands on trial accused of murdering his wife. He has ninety minutes to prove his innocence to the advanced AI Judge he once championed, before it determines his fate."
+	},
+	{
+		"slug": "videoheaven",
+		"title": "Videoheaven",
+		"year": 2025,
+		"poster": "/n5CziKEE050jWJF2OsF8v9IDYuh.jpg",
+		"votes": 4,
+		"tmdb": {
+			"type": "movie",
+			"id": 1387976
+		},
+		"imdb": "tt35649428",
+		"appearances": [
+			{
+				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Alex Ross Perry",
+				"slug": "alex-ross-perry"
+			}
+		],
+		"runtime": 172,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Since the 1980s, the video shop has been a desperately necessary space for film culture. In Videoheaven, Alex Ross Perry tells the story of the neighbourhood video shop to consider wider, changing social histories, using appropriated footage from the high and lowbrow."
+	},
+	{
 		"slug": "rad",
 		"title": "Rad",
 		"year": 1986,
@@ -1528,6 +4056,138 @@
 			"Adventure"
 		],
 		"overview": "Science teacher Ryland Grace wakes up on a spaceship light years from home with no recollection of who he is or how he got there. As his memory returns, he begins to uncover his mission: solve the riddle of the mysterious substance causing the sun to die out. He must call on his scientific knowledge and unorthodox ideas to save everything on Earth from extinction."
+	},
+	{
+		"slug": "hamnet",
+		"title": "Hamnet",
+		"year": 2025,
+		"poster": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+		"votes": 1797,
+		"tmdb": {
+			"type": "movie",
+			"id": 858024
+		},
+		"imdb": "tt14905854",
+		"appearances": [
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "review"
+			},
+			{
+				"id": "1026",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Chloé Zhao",
+				"slug": "chloe-zhao"
+			}
+		],
+		"runtime": 125,
+		"genres": [
+			"Drama",
+			"Romance"
+		],
+		"overview": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet."
+	},
+	{
+		"slug": "louis-theroux-inside-the-manosphere",
+		"title": "Louis Theroux: Inside the Manosphere",
+		"year": 2026,
+		"poster": "/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
+		"votes": 173,
+		"tmdb": {
+			"type": "movie",
+			"id": 1633264
+		},
+		"imdb": "tt39792948",
+		"appearances": [
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "review"
+			},
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Adrian Choa",
+				"slug": "adrian-choa"
+			}
+		],
+		"runtime": 92,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "With rare access and no holds barred, the acclaimed documentarian investigates a growing ultra-masculine network and its controversial influencers."
+	},
+	{
+		"slug": "the-secret-agent",
+		"title": "The Secret Agent",
+		"year": 2025,
+		"poster": "/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
+		"votes": 975,
+		"tmdb": {
+			"type": "movie",
+			"id": 1220564
+		},
+		"imdb": "tt27847051",
+		"appearances": [
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "review"
+			},
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Kleber Mendonça Filho",
+				"slug": "kleber-mendonca-filho"
+			}
+		],
+		"runtime": 161,
+		"genres": [
+			"Thriller",
+			"Drama",
+			"Crime"
+		],
+		"overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting."
+	},
+	{
+		"slug": "train-dreams",
+		"title": "Train Dreams",
+		"year": 2025,
+		"poster": "/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
+		"votes": 1286,
+		"tmdb": {
+			"type": "movie",
+			"id": 1241983
+		},
+		"imdb": "tt29768334",
+		"appearances": [
+			{
+				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Clint Bentley",
+				"slug": "clint-bentley"
+			}
+		],
+		"runtime": 102,
+		"genres": [
+			"Drama",
+			"Western"
+		],
+		"overview": "A logger leads a life of quiet grace as he experiences love and loss during an era of monumental change in early 20th-century America."
 	},
 	{
 		"slug": "highlander",
@@ -1622,6 +4282,140 @@
 			"Drama"
 		],
 		"overview": "A petty criminal fakes insanity to serve his sentence in a mental ward rather than prison. He soon finds himself as a leader to the other patients—and an enemy to the cruel, domineering nurse who runs the ward."
+	},
+	{
+		"slug": "primate",
+		"title": "Primate",
+		"year": 2026,
+		"poster": "/rKleYiEj4pFqxedTRWfujLooi84.jpg",
+		"votes": 986,
+		"tmdb": {
+			"type": "movie",
+			"id": 1315303
+		},
+		"imdb": "tt33028778",
+		"appearances": [
+			{
+				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
+				"role": "review"
+			},
+			{
+				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Johannes Roberts",
+				"slug": "johannes-roberts"
+			}
+		],
+		"runtime": 89,
+		"genres": [
+			"Horror",
+			"Thriller"
+		],
+		"overview": "College student Lucy and her friends spend their vacation at her family's home in Hawaii, which includes her pet chimpanzee, Ben. However, when Ben contracts rabies after being bitten by a rabid animal, the group must fight for their lives in order to avoid the now-violent chimp."
+	},
+	{
+		"slug": "in-the-blink-of-an-eye",
+		"title": "In the Blink of an Eye",
+		"year": 2026,
+		"poster": "/4vWqIdoBavo1htxmxlScDniOS9C.jpg",
+		"votes": 188,
+		"tmdb": {
+			"type": "movie",
+			"id": 1032892
+		},
+		"imdb": "tt6341826",
+		"appearances": [
+			{
+				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Andrew Stanton",
+				"slug": "andrew-stanton"
+			}
+		],
+		"runtime": 94,
+		"genres": [
+			"Science Fiction",
+			"Drama"
+		],
+		"overview": "Three storylines, spanning thousands of years, intersect and reflect on hope, connection, and the circle of life."
+	},
+	{
+		"slug": "the-bride",
+		"title": "The Bride!",
+		"year": 2026,
+		"poster": "/lV8YHwGkYZsm6EfIqnhaSz2avKt.jpg",
+		"votes": 726,
+		"tmdb": {
+			"type": "movie",
+			"id": 1159831
+		},
+		"imdb": "tt30851137",
+		"appearances": [
+			{
+				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
+				"role": "review"
+			},
+			{
+				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Maggie Gyllenhaal",
+				"slug": "maggie-gyllenhaal"
+			}
+		],
+		"runtime": 127,
+		"genres": [
+			"Science Fiction",
+			"Horror",
+			"Fantasy"
+		],
+		"overview": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
+	},
+	{
+		"slug": "wuthering-heights",
+		"title": "“Wuthering Heights”",
+		"year": 2026,
+		"poster": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
+		"votes": 1467,
+		"tmdb": {
+			"type": "movie",
+			"id": 1316092
+		},
+		"imdb": "tt32897959",
+		"appearances": [
+			{
+				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
+				"role": "review"
+			},
+			{
+				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Emerald Fennell",
+				"slug": "emerald-fennell"
+			}
+		],
+		"runtime": 136,
+		"genres": [
+			"Romance",
+			"Drama",
+			"History"
+		],
+		"overview": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
 	},
 	{
 		"slug": "the-goonies",
@@ -32857,6 +35651,123 @@
 		"overview": "One morning in an ordinary town, five people are shot dead in a seemingly random attack. All evidence points to a single suspect: an ex-military sniper who is quickly brought into custody. The interrogation yields one written note: 'Get Jack Reacher!'. Reacher, an enigmatic ex-Army investigator, believes the authorities have the right man but agrees to help the sniper's defense attorney. However, the more Reacher delves into the case, the less clear-cut it appears. So begins an extraordinary chase for the truth, pitting Jack Reacher against an unexpected enemy, with a skill for violence and a secret to keep."
 	},
 	{
+		"slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
+		"title": "The Lord of the Rings: The Fellowship of the Ring",
+		"year": 2001,
+		"poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+		"votes": 28992,
+		"tmdb": {
+			"type": "movie",
+			"id": 120
+		},
+		"imdb": "tt0120737",
+		"appearances": [
+			{
+				"id": "premium-the-lord-of-the-rings-trilogy",
+				"role": "review"
+			},
+			{
+				"id": "326",
+				"role": "watched"
+			},
+			{
+				"id": "249",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Peter Jackson",
+				"slug": "peter-jackson"
+			}
+		],
+		"runtime": 179,
+		"genres": [
+			"Adventure",
+			"Fantasy",
+			"Action"
+		],
+		"overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed."
+	},
+	{
+		"slug": "the-lord-of-the-rings-the-two-towers",
+		"title": "The Lord of the Rings: The Two Towers",
+		"year": 2002,
+		"poster": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+		"votes": 25087,
+		"tmdb": {
+			"type": "movie",
+			"id": 121
+		},
+		"imdb": "tt0167261",
+		"appearances": [
+			{
+				"id": "premium-the-lord-of-the-rings-trilogy",
+				"role": "review"
+			},
+			{
+				"id": "326",
+				"role": "watched"
+			},
+			{
+				"id": "249",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Peter Jackson",
+				"slug": "peter-jackson"
+			}
+		],
+		"runtime": 179,
+		"genres": [
+			"Adventure",
+			"Fantasy",
+			"Action"
+		],
+		"overview": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers--Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor."
+	},
+	{
+		"slug": "the-lord-of-the-rings-the-return-of-the-king",
+		"title": "The Lord of the Rings: The Return of the King",
+		"year": 2003,
+		"poster": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+		"votes": 27938,
+		"tmdb": {
+			"type": "movie",
+			"id": 122
+		},
+		"imdb": "tt0167260",
+		"appearances": [
+			{
+				"id": "premium-the-lord-of-the-rings-trilogy",
+				"role": "review"
+			},
+			{
+				"id": "326",
+				"role": "watched"
+			},
+			{
+				"id": "249",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Peter Jackson",
+				"slug": "peter-jackson"
+			}
+		],
+		"runtime": 201,
+		"genres": [
+			"Adventure",
+			"Fantasy",
+			"Action"
+		],
+		"overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
+	},
+	{
 		"slug": "the-hobbit-an-unexpected-journey",
 		"title": "The Hobbit: An Unexpected Journey",
 		"year": 2012,
@@ -38215,6 +41126,10 @@
 		},
 		"imdb": "tt1285016",
 		"appearances": [
+			{
+				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
+				"role": "watched"
+			},
 			{
 				"id": "304",
 				"role": "watched"
@@ -50281,96 +53196,6 @@
 		"overview": "While Ron Burgundy's rivalry with Veronica Corningstone escalates quickly, a group of unprofessional thieves better known as 'The Alarm Clock' try to make the truth known, whatever that may mean..."
 	},
 	{
-		"slug": "ebenezer",
-		"title": "Ebenezer",
-		"year": 2026,
-		"poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
-		"votes": 120,
-		"tmdb": {
-			"type": "movie",
-			"id": 1567605
-		},
-		"imdb": "tt38773219",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Ti West",
-				"slug": "ti-west"
-			}
-		],
-		"runtime": 115,
-		"genres": [
-			"Fantasy",
-			"Comedy"
-		],
-		"overview": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness."
-	},
-	{
-		"slug": "godzilla-minus-zero",
-		"title": "Godzilla Minus Zero",
-		"year": 2026,
-		"poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
-		"votes": 267,
-		"tmdb": {
-			"type": "movie",
-			"id": 1381071
-		},
-		"imdb": "tt34384661",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Takashi Yamazaki",
-				"slug": "takashi-yamazaki"
-			}
-		],
-		"runtime": 135,
-		"genres": [
-			"Science Fiction",
-			"Horror",
-			"Action"
-		],
-		"overview": "War reduced Japan to zero, and Godzilla plunged it into minus. Two years have passed since then, and the country has faced agonizing struggles to achieve recovery and finally reclaim its daily life. Just as humanity managed to cling to a hard-won peace, a new threat strikes, crushing hope in an instant. There is no third time. Everything ends here."
-	},
-	{
-		"slug": "ali-g-who-iz-i",
-		"title": "Ali G: Who Iz I?",
-		"year": 2026,
-		"poster": "/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
-		"votes": 206,
-		"tmdb": {
-			"type": "movie",
-			"id": 1727734
-		},
-		"imdb": "tt43655467",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Sacha Baron Cohen",
-				"slug": "sacha-baron-cohen"
-			}
-		],
-		"runtime": 89,
-		"genres": [
-			"Comedy"
-		],
-		"overview": "After twenty years spent \"chillin', tokin' and bonin'\", Ali G is shocked to discover that his long-term girlfriend, Julie, is 8 months pregnant. Faced with an extra mouth to feed, he gets off his batty and heads to America to reclaim his former glory… but soon encounters adversaries who will ultimately threaten his and his child's very existence."
-	},
-	{
 		"slug": "the-hogan-family",
 		"title": "The Hogan Family",
 		"year": 1986,
@@ -50426,37 +53251,6 @@
 		"overview": "A boy takes in a stray dog, later finding out that it's an ultra-intelligent runaway from a genetic research lab. Unbeknownst to him, the dog is being stalked by another escaped creature that's not quite so friendly."
 	},
 	{
-		"slug": "wild-horse-nine",
-		"title": "Wild Horse Nine",
-		"year": 2026,
-		"poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
-		"votes": 265,
-		"tmdb": {
-			"type": "movie",
-			"id": 891621
-		},
-		"imdb": "tt15799564",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Martin McDonagh",
-				"slug": "martin-mcdonagh"
-			}
-		],
-		"runtime": 117,
-		"genres": [
-			"Comedy",
-			"Crime",
-			"Thriller"
-		],
-		"overview": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone’s trip to this remote paradise sideways."
-	},
-	{
 		"slug": "the-uninvited",
 		"title": "The Uninvited",
 		"year": 2009,
@@ -50488,85 +53282,6 @@
 			"Horror"
 		],
 		"overview": "Anna returns home after spending time in a psychiatric facility following her mother's tragic death and discovers that her mother's former nurse, Rachel, has moved into their house and become engaged to her father. Soon after she learns this shocking news, Anna is visited by her mother's ghost, who warns her that Rachel has evil intentions."
-	},
-	{
-		"slug": "sctv-the-greatest-show-youve-never-heard-of",
-		"title": "SCTV: The Greatest Show You’ve Never Heard Of",
-		"year": 2026,
-		"poster": "/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg",
-		"votes": 7,
-		"tmdb": {
-			"type": "movie",
-			"id": 1756307
-		},
-		"imdb": "tt44825373",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jason Hehir",
-				"slug": "jason-hehir"
-			}
-		],
-		"runtime": 88,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "Second City Television cast members reunite in this documentary for a funny and heartfelt celebration of how a scrappy Canadian sketch show made comedy history."
-	},
-	{
-		"slug": "jackass-best-and-last",
-		"title": "Jackass: Best and Last",
-		"year": 2026,
-		"poster": "/tfgccePxnswMqhmtxafliLlcCVR.jpg",
-		"votes": 302,
-		"tmdb": {
-			"type": "movie",
-			"id": 1612018
-		},
-		"imdb": "tt39316472",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			},
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jeff Tremaine",
-				"slug": "jeff-tremaine"
-			}
-		],
-		"runtime": 92,
-		"genres": [
-			"Action",
-			"Comedy",
-			"Documentary"
-		],
-		"overview": "The fifth and final installment to Jackass franchise where the crew go on one last insane crusade."
-	},
-	{
-		"slug": "the-end-of-oak-st",
-		"title": "The End of Oak St",
-		"year": null,
-		"poster": null,
-		"votes": 0,
-		"tmdb": null,
-		"imdb": null,
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		]
 	},
 	{
 		"slug": "love-is-blind",
@@ -50625,35 +53340,6 @@
 		"overview": "Nick and Vanessa Lachey host this social experiment where single men and women look for love and get engaged, all before meeting in person."
 	},
 	{
-		"slug": "musk",
-		"title": "Musk",
-		"year": 2026,
-		"poster": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
-		"votes": 42,
-		"tmdb": {
-			"type": "movie",
-			"id": 1096228
-		},
-		"imdb": "tt27041231",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Alex Gibney",
-				"slug": "alex-gibney"
-			}
-		],
-		"runtime": 238,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "An incisive look behind the legend of Elon Musk, the world's most heralded \"inventor-entrepreneur\" who has enormous influence on the world in which we all live."
-	},
-	{
 		"slug": "the-king-of-queens",
 		"title": "The King of Queens",
 		"year": 1998,
@@ -50685,36 +53371,6 @@
 			"Comedy"
 		],
 		"overview": "Life’s good for deliveryman Doug Heffernan, until his newly widowed father-in-law, Arthur, moves in with him and his wife Carrie. Doug is no longer the king of his domain, and instead of having a big screen television in his recently renovated basement, he now has a crazy old man."
-	},
-	{
-		"slug": "misty-green",
-		"title": "Misty Green",
-		"year": 2026,
-		"poster": "/j8NF67FguTCH8tGu7Du6n8DMcSt.jpg",
-		"votes": 10,
-		"tmdb": {
-			"type": "movie",
-			"id": 1381221
-		},
-		"imdb": "tt34385184",
-		"appearances": [
-			{
-				"id": "2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Chris Rock",
-				"slug": "chris-rock"
-			}
-		],
-		"runtime": 103,
-		"genres": [
-			"Drama",
-			"Comedy"
-		],
-		"overview": "Years after her Hollywood breakthrough, a talented actress whose career has stalled fights for her second act."
 	},
 	{
 		"slug": "microwave-massacre",
@@ -50753,172 +53409,6 @@
 			"Horror"
 		],
 		"overview": "Construction worker Donald is having a hard time getting anything good to eat since his wife has decided to only cook gourmet foods. That and her constant harping causes him to snap, so he whacks her. Somewhere in the confusion he comes up with a new use for the microwave oven, and begins to eat much better. Soon he's experimenting with different recipes. And different meats."
-	},
-	{
-		"slug": "digger",
-		"title": "Digger",
-		"year": 2026,
-		"poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
-		"votes": 468,
-		"tmdb": {
-			"type": "movie",
-			"id": 1248832
-		},
-		"imdb": "tt31450459",
-		"appearances": [
-			{
-				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Alejandro G. Iñárritu",
-				"slug": "alejandro-g-inarritu"
-			}
-		],
-		"runtime": 129,
-		"genres": [
-			"Comedy",
-			"Drama"
-		],
-		"overview": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything."
-	},
-	{
-		"slug": "evil-dead-burn",
-		"title": "Evil Dead Burn",
-		"year": 2026,
-		"poster": "/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
-		"votes": 1825,
-		"tmdb": {
-			"type": "movie",
-			"id": 1212763
-		},
-		"imdb": "tt31170389",
-		"appearances": [
-			{
-				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Sébastien Vaniček",
-				"slug": "sebastien-vanicek"
-			}
-		],
-		"runtime": 110,
-		"genres": [
-			"Horror"
-		],
-		"overview": "After her husband's abrupt death, Alice seeks solace with his remaining family — descendants of a leading researcher on demonic possession. As her in-laws transform one by one into creatures that feed on fear, she comes to discover that the vows she took in life survive even in death."
-	},
-	{
-		"slug": "the-social-network-the-social-reckoning",
-		"title": "The Social Network, The Social Reckoning",
-		"year": null,
-		"poster": null,
-		"votes": 0,
-		"tmdb": null,
-		"imdb": null,
-		"appearances": [
-			{
-				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
-				"role": "watched"
-			}
-		]
-	},
-	{
-		"slug": "onslaught",
-		"title": "Onslaught",
-		"year": 2026,
-		"poster": "/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
-		"votes": 128,
-		"tmdb": {
-			"type": "movie",
-			"id": 1284046
-		},
-		"imdb": "tt32268691",
-		"appearances": [
-			{
-				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Adam Wingard",
-				"slug": "adam-wingard"
-			}
-		],
-		"runtime": 92,
-		"genres": [
-			"Action",
-			"Horror",
-			"Thriller"
-		],
-		"overview": "When a rogue squad of genetically engineered super soldiers break loose in the desert, a badass Army sniper must unleash hell to protect her young daughter."
-	},
-	{
-		"slug": "norm-the-tale-of-norm-macdonald",
-		"title": "Norm: The Tale of Norm MacDonald",
-		"year": 2026,
-		"poster": "/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
-		"votes": 13,
-		"tmdb": {
-			"type": "movie",
-			"id": 1620918
-		},
-		"imdb": "tt44822485",
-		"appearances": [
-			{
-				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Judd Apatow",
-				"slug": "judd-apatow"
-			}
-		],
-		"runtime": 127,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "Go down a wormhole in this documentary on master of deadpan humor Norm Macdonald, whose life and career were uncompromising yet full of contradictions."
-	},
-	{
-		"slug": "animals",
-		"title": "Animals",
-		"year": 2026,
-		"poster": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
-		"votes": 608,
-		"tmdb": {
-			"type": "movie",
-			"id": 1236045
-		},
-		"imdb": "tt31049299",
-		"appearances": [
-			{
-				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Ben Affleck",
-				"slug": "ben-affleck"
-			}
-		],
-		"runtime": 106,
-		"genres": [
-			"Thriller",
-			"Drama",
-			"Action",
-			"Crime"
-		],
-		"overview": "When the son of an L.A. mayoral candidate is kidnapped, he and his wife have a few hours to come up with the ransom payment. With most of their money spent on his political campaign, they have to get their hands dirty and expose a side of their lives they never intended to see the light of day."
 	},
 	{
 		"slug": "sleepaway-camp",
@@ -50979,65 +53469,6 @@
 			"Thriller"
 		],
 		"overview": "A single mom is raped by an invisible force. Her psychiatrist believes the experience stems from childhood trauma, while she knows something supernatural is at play."
-	},
-	{
-		"slug": "primetime",
-		"title": "Primetime",
-		"year": 2026,
-		"poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
-		"votes": 72,
-		"tmdb": {
-			"type": "movie",
-			"id": 1375441
-		},
-		"imdb": "tt34206385",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Lance Oppenheim",
-				"slug": "lance-oppenheim"
-			}
-		],
-		"runtime": 110,
-		"genres": [
-			"Drama",
-			"Thriller"
-		],
-		"overview": "In 2006, To Catch a Predator host Chris Hansen sets out to make television history. When a high stakes operation goes fatally wrong, his veneered dream of fame curdles into a nightmare of performative justice."
-	},
-	{
-		"slug": "the-python-hunt",
-		"title": "The Python Hunt",
-		"year": 2026,
-		"poster": "/vDk4hXklfneXGazpyW1RXTnyG4h.jpg",
-		"votes": 3,
-		"tmdb": {
-			"type": "movie",
-			"id": 1421979
-		},
-		"imdb": "tt35514288",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Xander Robin",
-				"slug": "xander-robin"
-			}
-		],
-		"runtime": 91,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "Every year, the Florida government invites the general public to compete in an invasive python removal contest in the Everglades. For ten nights, an eclectic group of hunters confront the dangerous terrain, nocturnal creatures and their own desires."
 	},
 	{
 		"slug": "ren-faire",
@@ -51144,101 +53575,6 @@
 		]
 	},
 	{
-		"slug": "everest-the-other-side",
-		"title": "Everest: The Other Side",
-		"year": 2026,
-		"poster": "/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
-		"votes": 0,
-		"tmdb": {
-			"type": "movie",
-			"id": 1603262
-		},
-		"imdb": "tt37542585",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jimmy Chin",
-				"slug": "jimmy-chin"
-			},
-			{
-				"name": "Elizabeth Chai Vasarhelyi",
-				"slug": "elizabeth-chai-vasarhelyi"
-			}
-		],
-		"runtime": 115,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "An intimate portrait of two people bound by love, ambition, and the pursuit of the impossible. Elite ski mountaineers Jim Morrison and Hilaree Nelson fell deeply in love while reaching the pinnacle of their sport. Their drive sharpened into a shared dream: to climb and ski the direct North Face of Mount Everest—the most difficult and dangerous climb on the mountain and the most coveted ski line on Earth—something only a handful have ever achieved, and no one has successfully skied down."
-	},
-	{
-		"slug": "rogue-trooper",
-		"title": "Rogue Trooper",
-		"year": 2026,
-		"poster": "/dckqO4JsRUCDEwUU5syW6v67WEc.jpg",
-		"votes": 1,
-		"tmdb": {
-			"type": "movie",
-			"id": 536097
-		},
-		"imdb": "tt8707622",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Duncan Jones",
-				"slug": "duncan-jones"
-			}
-		],
-		"runtime": 123,
-		"genres": [
-			"Science Fiction",
-			"Action",
-			"Animation",
-			"Adventure"
-		],
-		"overview": "Rogue is a \"Genetic Infantryman\", a genetically-engineered, blue-skinned, manufactured super soldier who, alongside his three comrades, is searching for the Traitor General. His comrades are with him in the form of biochips—onto which a G.I.'s entire personality is downloaded at the time of death for later retrieval—and are named Gunnar (mounted on Rogue's rifle), Bagman (on his backpack) and Helm (on his helmet). Rogue is designed to be immune to almost all known toxins, can submerge in strong acid unaffected, and is able to withstand a vacuum on his bare skin."
-	},
-	{
-		"slug": "the-weight",
-		"title": "The Weight",
-		"year": 2026,
-		"poster": "/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
-		"votes": 34,
-		"tmdb": {
-			"type": "movie",
-			"id": 1433583
-		},
-		"imdb": "tt10794054",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Padraic McKinley",
-				"slug": "padraic-mckinley"
-			}
-		],
-		"runtime": 112,
-		"genres": [
-			"Drama",
-			"Thriller"
-		],
-		"overview": "When Samuel is torn from his daughter and sent to a brutal prison, Warden Clancy offers him a high-stakes proposition: smuggle gold out of a remote mine with a dangerous crew of prisoners and he’ll win his freedom."
-	},
-	{
 		"slug": "of-unknown-origin",
 		"title": "Of Unknown Origin",
 		"year": 1983,
@@ -51266,69 +53602,6 @@
 			"Horror"
 		],
 		"overview": "A man who recently completed rebuilding a townhouse becomes obsessed with a rat infestation until it becomes an interspecies duel."
-	},
-	{
-		"slug": "life-hack",
-		"title": "Life Hack",
-		"year": 2026,
-		"poster": "/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg",
-		"votes": 26,
-		"tmdb": {
-			"type": "movie",
-			"id": 1285669
-		},
-		"imdb": "tt32135632",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Ronan Corrigan",
-				"slug": "ronan-corrigan"
-			}
-		],
-		"runtime": 97,
-		"genres": [
-			"Crime",
-			"Thriller"
-		],
-		"overview": "A thrill-seeking gang of teen hackers must pull off their riskiest heist yet when a woman blackmails them into targeting her crypto-billionaire father."
-	},
-	{
-		"slug": "teenage-wasteland",
-		"title": "Teenage Wasteland",
-		"year": 2025,
-		"poster": "/vRZ9gMr02HJFn3EOKNcXzP2vD54.jpg",
-		"votes": 6,
-		"tmdb": {
-			"type": "movie",
-			"id": 1400383
-		},
-		"imdb": "tt34966955",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Amanda McBaine",
-				"slug": "amanda-mcbaine"
-			},
-			{
-				"name": "Jesse Moss",
-				"slug": "jesse-moss"
-			}
-		],
-		"runtime": 110,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "Inspired by an unconventional teacher, a group of teenagers in upstate New York in the early 1990s make a student film and uncover a vast conspiracy that is poisoning their community. Thirty years later, they revisit their film and confront the legacy of this transformative experience."
 	},
 	{
 		"slug": "the-inventor-out-for-blood-in-silicon-valley",
@@ -51362,40 +53635,6 @@
 			"Documentary"
 		],
 		"overview": "With a magical new invention that promised to revolutionize blood testing, Elizabeth Holmes became the world’s youngest self-made billionaire, heralded as the next Steve Jobs. Then, overnight, her 10-billion-dollar company dissolved. The rise and fall of Theranos is a window into the psychology of fraud."
-	},
-	{
-		"slug": "tony",
-		"title": "Tony",
-		"year": 2026,
-		"poster": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
-		"votes": 107,
-		"tmdb": {
-			"type": "movie",
-			"id": 1329016
-		},
-		"imdb": "tt33095251",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			},
-			{
-				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Matt Johnson",
-				"slug": "matt-johnson"
-			}
-		],
-		"runtime": 107,
-		"genres": [
-			"Drama",
-			"Comedy"
-		],
-		"overview": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life."
 	},
 	{
 		"slug": "jackie-brown",
@@ -51477,53 +53716,6 @@
 			"Fantasy"
 		],
 		"overview": "After the lord of darkness decides he will not cede his throne to any of his three sons, the two most powerful of them escape to Earth to create a kingdom for themselves. This action closes the portal filtering sinful souls to Hell and causes Satan to wither away. He must send his most weak but beloved son, Little Nicky, to Earth to return his brothers to Hell."
-	},
-	{
-		"slug": "supergirl",
-		"title": "Supergirl",
-		"year": 2015,
-		"poster": "/90mSQajf4STPROA6H7Hh8OvyWdK.jpg",
-		"votes": 4487,
-		"tmdb": {
-			"type": "tv",
-			"id": 62688
-		},
-		"imdb": "tt4016454",
-		"appearances": [
-			{
-				"id": "2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-",
-				"role": "watched"
-			},
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			},
-			{
-				"id": "premium-the-superman-franchise",
-				"role": "premium"
-			}
-		],
-		"directors": [
-			{
-				"name": "Greg Berlanti",
-				"slug": "greg-berlanti"
-			},
-			{
-				"name": "Andrew Kreisberg",
-				"slug": "andrew-kreisberg"
-			},
-			{
-				"name": "Ali Adler",
-				"slug": "ali-adler"
-			}
-		],
-		"runtime": 42,
-		"genres": [
-			"Drama",
-			"Sci-Fi & Fantasy",
-			"Action & Adventure"
-		],
-		"overview": "Twenty-four-year-old Kara Zor-El, who was taken in by the Danvers family when she was 13 after being sent away from Krypton, must learn to embrace her powers after previously hiding them. The Danvers teach her to be careful with her powers, until she has to reveal them during an unexpected disaster, setting her on her journey of heroism."
 	},
 	{
 		"slug": "executive-decision",
@@ -51654,37 +53846,6 @@
 		"overview": "When Robin meets the lovely Jamika he thinks he's in heaven. But when he meets her friend Bebe's children, whom she is looking after, he knows he's in hell."
 	},
 	{
-		"slug": "teenage-sex-and-death-at-camp-miasma",
-		"title": "Teenage Sex and Death at Camp Miasma",
-		"year": 2026,
-		"poster": "/6Q6Zo6GNXMLP600OJSh6MhW21um.jpg",
-		"votes": 203,
-		"tmdb": {
-			"type": "movie",
-			"id": 1240889
-		},
-		"imdb": "tt35298123",
-		"appearances": [
-			{
-				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jane Schoenbrun",
-				"slug": "jane-schoenbrun"
-			}
-		],
-		"runtime": 112,
-		"genres": [
-			"Comedy",
-			"Horror",
-			"Romance"
-		],
-		"overview": "An ambitious director sets out to revive a faded slasher franchise, but her meeting with the film’s reclusive original star spirals into a terrifying maze of obsession, fear, and blood-soaked delusion."
-	},
-	{
 		"slug": "suddenly-susan",
 		"title": "Suddenly Susan",
 		"year": 1996,
@@ -51743,67 +53904,6 @@
 		"overview": "Rising pop star Mima Kirigoe quits singing to pursue a career as an actress. After she takes up a role on a popular detective show, her handlers and collaborators begin turning up murdered. Harboring feelings of guilt and haunted by visions of her former self, Mima's reality and fantasy meld into a frenzied paranoia."
 	},
 	{
-		"slug": "coyote-vs-acme",
-		"title": "Coyote vs Acme",
-		"year": 2026,
-		"poster": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
-		"votes": 545,
-		"tmdb": {
-			"type": "movie",
-			"id": 1204680
-		},
-		"imdb": "tt1756855",
-		"appearances": [
-			{
-				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Dave Green",
-				"slug": "dave-green"
-			}
-		],
-		"runtime": 103,
-		"genres": [
-			"Comedy",
-			"Adventure",
-			"Family"
-		],
-		"overview": "After Acme products fail him one too many times in his dogged pursuit of the Roadrunner, Wile E. Coyote decides to hire a billboard lawyer to sue the Acme Corporation."
-	},
-	{
-		"slug": "is-god-is",
-		"title": "Is God Is",
-		"year": 2026,
-		"poster": "/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
-		"votes": 138,
-		"tmdb": {
-			"type": "movie",
-			"id": 1380316
-		},
-		"imdb": "tt34379307",
-		"appearances": [
-			{
-				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Aleshea Harris",
-				"slug": "aleshea-harris"
-			}
-		],
-		"runtime": 100,
-		"genres": [
-			"Drama",
-			"Thriller"
-		],
-		"overview": "Two sisters embark on an epic quest for revenge, confronting a charged family history that pushes them to extraordinary lengths."
-	},
-	{
 		"slug": "frankenhooker",
 		"title": "Frankenhooker",
 		"year": 1990,
@@ -51839,101 +53939,6 @@
 		"overview": "A medical school dropout loses his fiancée in a tragic lawnmower incident and decides to bring her back to life. Unfortunately, he was only able to save her head, so he goes to the red light district in the city and lures prostitutes into a hotel room so he can collect body parts to reassemble her."
 	},
 	{
-		"slug": "the-dog-stars",
-		"title": "The Dog Stars",
-		"year": 2026,
-		"poster": "/A7i16oDi03qrKep5pBfuTWNUTb.jpg",
-		"votes": 294,
-		"tmdb": {
-			"type": "movie",
-			"id": 1384216
-		},
-		"imdb": "tt21285562",
-		"appearances": [
-			{
-				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Ridley Scott",
-				"slug": "ridley-scott"
-			}
-		],
-		"runtime": 119,
-		"genres": [
-			"Drama",
-			"Thriller",
-			"Adventure"
-		],
-		"overview": "After the world's population has been ravaged by a pandemic, a man lives a lonesome existence in a Colorado airplane hangar with his dog and a dour gunman he has befriended. When a mysterious transmission comes through on the radio while he’s flying his old Cessna, it sparks a hunt for the provenance of the sound."
-	},
-	{
-		"slug": "it-ends",
-		"title": "It Ends",
-		"year": 2026,
-		"poster": "/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
-		"votes": 51,
-		"tmdb": {
-			"type": "movie",
-			"id": 1422011
-		},
-		"imdb": "tt35519455",
-		"appearances": [
-			{
-				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Alexander Ullom",
-				"slug": "alexander-ullom"
-			}
-		],
-		"runtime": 89,
-		"genres": [
-			"Horror",
-			"Mystery"
-		],
-		"overview": "A group of recent grads head out on a late night drive for grub, hoping to enjoy one final hangout before their paths diverge. Instead, they accidentally turn onto a never-ending, two-lane hellscape surrounded by untold horrors and cosmic forces beyond their understanding. Cramped together inside a Jeep Cherokee and with the miles stretching infinitely ahead, they face a choice: embrace their new existence or fight to escape it."
-	},
-	{
-		"slug": "2-big-to-rig",
-		"title": "2 Big To Rig",
-		"year": 2026,
-		"poster": "/6h8iogSv0SUnFWa89Q2IGH4cEaB.jpg",
-		"votes": 4,
-		"tmdb": {
-			"type": "movie",
-			"id": 1693400
-		},
-		"imdb": "tt43683692",
-		"appearances": [
-			{
-				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jim Parsons",
-				"slug": "jim-parsons"
-			},
-			{
-				"name": "Amir Chamdin",
-				"slug": "amir-chamdin"
-			}
-		],
-		"runtime": 115,
-		"genres": [
-			"Music",
-			"Documentary"
-		],
-		"overview": "Captured live over the course of GHOST’s two sold-out shows in Mexico City last year, 2 BIG TO RIG is the definitive document of the band's unforgettable SKELETOUR WORLD TOUR, presented in IMAX® in select locations.  Featuring the only pro-shot footage of Papa V Perpetua and his band of Nameless Ghouls from the phone-free SKELETOUR, 2 BIG TO RIG immerses the audience in the GHOST live ritual, including exclusive behind-the-scenes and backstage access."
-	},
-	{
 		"slug": "gold-and-greed-the-hunt-for-fenns-treasure",
 		"title": "Gold & Greed: The Hunt for Fenn's Treasure",
 		"year": 2025,
@@ -51955,72 +53960,6 @@
 			"Action & Adventure"
 		],
 		"overview": "An eccentric man named Forrest Fenn sets off a real-life treasure hunt when he hides a chest of gold in the Rockies — and leaves clues in a cryptic poem."
-	},
-	{
-		"slug": "spider-man-brand-new-day",
-		"title": "Spider-Man: Brand New Day",
-		"year": 2026,
-		"poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
-		"votes": 2922,
-		"tmdb": {
-			"type": "movie",
-			"id": 969681
-		},
-		"imdb": "tt22084616",
-		"appearances": [
-			{
-				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Destin Daniel Cretton",
-				"slug": "destin-daniel-cretton"
-			}
-		],
-		"runtime": 145,
-		"genres": [
-			"Science Fiction",
-			"Action",
-			"Adventure"
-		],
-		"overview": "Fighting crime full-time as Spider-Man in a world that doesn't remember him—and the pressure of seeing his old friends move on without him—sparks a change in Peter Parker he may not have the power to control. But that transformation might also be the only thing that can stop a shocking new threat to the city and those he loves - a powerful villain no one can even see."
-	},
-	{
-		"slug": "the-invite",
-		"title": "The Invite",
-		"year": 2026,
-		"poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
-		"votes": 663,
-		"tmdb": {
-			"type": "movie",
-			"id": 950028
-		},
-		"imdb": "tt14173636",
-		"appearances": [
-			{
-				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
-				"role": "watched"
-			},
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Olivia Wilde",
-				"slug": "olivia-wilde"
-			}
-		],
-		"runtime": 107,
-		"genres": [
-			"Comedy",
-			"Drama",
-			"Romance"
-		],
-		"overview": "Joe and Angela's marriage is on thin ice. When they invite their enigmatic upstairs neighbors for a dinner party, the night spirals into unexpected places. Have they reignited the spark or lit the match that burns it all down?"
 	},
 	{
 		"slug": "chairman-of-the-board",
@@ -52052,128 +53991,6 @@
 		"overview": "Surfer Edison isn't able to make ends meet with his inventions or his lifestyle. But then he meets billionaire Armand McMillian, who takes a shine to the young bum — so much so that he leaves his invention company to him upon his death. Unfortunately, Armand's nephew, Bradford, only gets a surfboard. While Edison manages to run the company successfully, with the help of pretty Natalie, Bradford conspires to take him down."
 	},
 	{
-		"slug": "the-wrong-girls",
-		"title": "The Wrong Girls",
-		"year": 2026,
-		"poster": "/iEJshwO6g4WKTP4HJgCHRTJMWEd.jpg",
-		"votes": 30,
-		"tmdb": {
-			"type": "movie",
-			"id": 1226699
-		},
-		"imdb": "tt35060353",
-		"appearances": [
-			{
-				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Dylan Meyer",
-				"slug": "dylan-meyer"
-			}
-		],
-		"runtime": 99,
-		"genres": [
-			"Comedy",
-			"Crime",
-			"Science Fiction"
-		],
-		"overview": "Two codependent best friends living paycheck to paycheck and bong rip to bong rip get caught in a case of mistaken identity that throws their lives into chaos."
-	},
-	{
-		"slug": "the-end-of-oak-street",
-		"title": "The End of Oak Street",
-		"year": 2026,
-		"poster": "/fYXqpgPmHMphSF2W30GbTeJVIa5.jpg",
-		"votes": 1648,
-		"tmdb": {
-			"type": "movie",
-			"id": 1101383
-		},
-		"imdb": "tt27165187",
-		"appearances": [
-			{
-				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "David Robert Mitchell",
-				"slug": "david-robert-mitchell"
-			}
-		],
-		"runtime": 100,
-		"genres": [
-			"Science Fiction",
-			"Mystery",
-			"Thriller"
-		],
-		"overview": "After a mysterious cosmic event rips Oak Street from suburbia and transports their neighborhood to someplace unknown, the Platt family soon discovers that their very survival depends on them sticking together as they navigate their now unrecognizable surroundings."
-	},
-	{
-		"slug": "the-last-house",
-		"title": "The Last House",
-		"year": 2026,
-		"poster": "/6JU7E8Vv2M11egkctWVOScxWR75.jpg",
-		"votes": 1412,
-		"tmdb": {
-			"type": "movie",
-			"id": 1284041
-		},
-		"imdb": "tt32268156",
-		"appearances": [
-			{
-				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Louis Leterrier",
-				"slug": "louis-leterrier"
-			}
-		],
-		"runtime": 110,
-		"genres": [
-			"Horror",
-			"Science Fiction"
-		],
-		"overview": "A family suddenly sealed inside their home must work together to survive against dwindling resources and the ominous threat keeping them trapped."
-	},
-	{
-		"slug": "one-night-only",
-		"title": "One Night Only",
-		"year": 2026,
-		"poster": "/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
-		"votes": 159,
-		"tmdb": {
-			"type": "movie",
-			"id": 1433367
-		},
-		"imdb": "tt37853455",
-		"appearances": [
-			{
-				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Will Gluck",
-				"slug": "will-gluck"
-			}
-		],
-		"runtime": 103,
-		"genres": [
-			"Romance",
-			"Comedy"
-		],
-		"overview": "Two love-starved strangers crash into each other on the one night of the year when single people are allowed to have sex."
-	},
-	{
 		"slug": "last-summer",
 		"title": "Last Summer",
 		"year": 2023,
@@ -52201,35 +54018,6 @@
 			"Drama"
 		],
 		"overview": "One summer, a French teenager who has been living with his mother in the city moves in with his estranged father’s family in the countryside, where he clashes with his stepmother."
-	},
-	{
-		"slug": "cookie-queens",
-		"title": "Cookie Queens",
-		"year": 2026,
-		"poster": "/3OgOZ7TAV2sbn6J0yDAR4itAY6r.jpg",
-		"votes": 1,
-		"tmdb": {
-			"type": "movie",
-			"id": 1596318
-		},
-		"imdb": "tt38503564",
-		"appearances": [
-			{
-				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Alysa Nahmias",
-				"slug": "alysa-nahmias"
-			}
-		],
-		"runtime": 91,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "A celebration of girlhood and the complexities that come with it, Cookie Queens is a coming-of-age story about the joys, pressures, and tensions woven into one of America’s most cherished rituals: Girl Scout Cookie season."
 	},
 	{
 		"slug": "super-troopers",
@@ -52420,271 +54208,6 @@
 		"overview": "An imperial guard and his three traitorous childhood friends ordered to hunt him down get accidentally buried and kept frozen in time. 400 years later, they are defrosted continuing the battle they left behind."
 	},
 	{
-		"slug": "her-private-hell",
-		"title": "Her Private Hell",
-		"year": 2026,
-		"poster": "/aD2z0Q6OXOibLDZTYG13joyKd4a.jpg",
-		"votes": 66,
-		"tmdb": {
-			"type": "movie",
-			"id": 1469342
-		},
-		"imdb": "tt36629665",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Nicolas Winding Refn",
-				"slug": "nicolas-winding-refn"
-			}
-		],
-		"runtime": 110,
-		"genres": [
-			"Thriller",
-			"Horror"
-		],
-		"overview": "When a mysterious mist engulfs a futuristic metropolis, unleashing a deadly and elusive entity, a troubled young woman searches for her father. Her quest collides with an American GI on a harrowing odyssey to rescue his daughter from Hell."
-	},
-	{
-		"slug": "tuner",
-		"title": "Tuner",
-		"year": 2026,
-		"poster": "/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
-		"votes": 486,
-		"tmdb": {
-			"type": "movie",
-			"id": 1340206
-		},
-		"imdb": "tt33296751",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Daniel Roher",
-				"slug": "daniel-roher"
-			}
-		],
-		"runtime": 108,
-		"genres": [
-			"Crime",
-			"Drama",
-			"Thriller"
-		],
-		"overview": "A gifted piano tuner's meticulous skills for tuning pianos lead him to discover an unexpected aptitude for cracking safes, turning his life upside down."
-	},
-	{
-		"slug": "the-dink",
-		"title": "The Dink",
-		"year": 2026,
-		"poster": "/8dq7vaUkXPqwqKxBFW4qJNBWeop.jpg",
-		"votes": 145,
-		"tmdb": {
-			"type": "movie",
-			"id": 1361774
-		},
-		"imdb": "tt33499146",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Josh Greenbaum",
-				"slug": "josh-greenbaum"
-			}
-		],
-		"runtime": 103,
-		"genres": [
-			"Comedy"
-		],
-		"overview": "Desperate to save a struggling country club and earn his father's respect, a washed-up tennis pro is compelled to break a sacred vow and do the unthinkable: play pickleball."
-	},
-	{
-		"slug": "backrooms",
-		"title": "Backrooms",
-		"year": 2026,
-		"poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
-		"votes": 3470,
-		"tmdb": {
-			"type": "movie",
-			"id": 1083381
-		},
-		"imdb": "tt26657236",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			},
-			{
-				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Kane Parsons",
-				"slug": "kane-parsons"
-			}
-		],
-		"runtime": 111,
-		"genres": [
-			"Horror",
-			"Mystery",
-			"Science Fiction"
-		],
-		"overview": "A strange doorway appears in the basement of a furniture showroom."
-	},
-	{
-		"slug": "the-breadwinner",
-		"title": "The Breadwinner",
-		"year": 2017,
-		"poster": "/2d6qmkJz9AWqmk9wBWtd2uFX89t.jpg",
-		"votes": 957,
-		"tmdb": {
-			"type": "movie",
-			"id": 435129
-		},
-		"imdb": "tt3901826",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Nora Twomey",
-				"slug": "nora-twomey"
-			}
-		],
-		"runtime": 94,
-		"genres": [
-			"Animation",
-			"War",
-			"Drama"
-		],
-		"overview": "A headstrong young girl in Afghanistan, ruled by the Taliban, disguises herself as a boy in order to provide for her family."
-	},
-	{
-		"slug": "the-christophers",
-		"title": "The Christophers",
-		"year": 2026,
-		"poster": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
-		"votes": 79,
-		"tmdb": {
-			"type": "movie",
-			"id": 1400357
-		},
-		"imdb": "tt34966562",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Steven Soderbergh",
-				"slug": "steven-soderbergh"
-			}
-		],
-		"runtime": 100,
-		"genres": [
-			"Comedy",
-			"Drama",
-			"Crime"
-		],
-		"overview": "The estranged children of a once-famous artist hire a forger to complete his unfinished works so they can be \"discovered\" and sold after his death."
-	},
-	{
-		"slug": "masters-of-the-universe",
-		"title": "Masters of the Universe",
-		"year": 2026,
-		"poster": "/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
-		"votes": 2178,
-		"tmdb": {
-			"type": "movie",
-			"id": 454639
-		},
-		"imdb": "tt0427340",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			},
-			{
-				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
-				"role": "watched"
-			},
-			{
-				"id": "premium-80s-toys-franchise-films",
-				"role": "premium"
-			},
-			{
-				"id": "223",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Travis Knight",
-				"slug": "travis-knight"
-			}
-		],
-		"runtime": 141,
-		"genres": [
-			"Action",
-			"Fantasy",
-			"Science Fiction"
-		],
-		"overview": "After being separated for 15 years, the Sword of Power leads Prince Adam back to Eternia, where he discovers his home shattered under the fiendish rule of Skeletor. To save his family and his world, Adam must join forces with his closest allies, Teela and Duncan/Man-At-Arms, and embrace his true destiny as He-Man — the most powerful man in the universe."
-	},
-	{
-		"slug": "dead-mans-wire",
-		"title": "Dead Man’s Wire",
-		"year": 2026,
-		"poster": "/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
-		"votes": 226,
-		"tmdb": {
-			"type": "movie",
-			"id": 1263012
-		},
-		"imdb": "tt15181326",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			},
-			{
-				"id": "1026",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Gus Van Sant",
-				"slug": "gus-van-sant"
-			}
-		],
-		"runtime": 106,
-		"genres": [
-			"Crime",
-			"Drama",
-			"Thriller"
-		],
-		"overview": "In 1977, former real estate developer Tony Kiritsis puts a dead man's switch on himself and the mortgage banker who did him wrong, demanding $5 million and a personal apology."
-	},
-	{
 		"slug": "lee",
 		"title": "Lee",
 		"year": 2024,
@@ -52714,40 +54237,6 @@
 			"War"
 		],
 		"overview": "The true story of photographer Elizabeth \"Lee\" Miller, a fashion model who became an acclaimed war correspondent for Vogue magazine during World War II."
-	},
-	{
-		"slug": "sorry-baby",
-		"title": "Sorry, Baby",
-		"year": 2025,
-		"poster": "/n8wZEQen5hDNRGzm4fY4sxWe5xe.jpg",
-		"votes": 355,
-		"tmdb": {
-			"type": "movie",
-			"id": 1205515
-		},
-		"imdb": "tt32843349",
-		"appearances": [
-			{
-				"id": "2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and",
-				"role": "watched"
-			},
-			{
-				"id": "1020",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Eva Victor",
-				"slug": "eva-victor"
-			}
-		],
-		"runtime": 103,
-		"genres": [
-			"Drama",
-			"Comedy"
-		],
-		"overview": "Agnes feels stuck. Unlike her best friend, Lydie, who’s moved to New York and is now expecting a baby, Agnes still lives in the New England house they once shared as graduate students, now working as a professor at her alma mater. A ‘bad thing’ happened to Agnes a few years ago and, since then, despite her best efforts, life hasn’t gotten back on track."
 	},
 	{
 		"slug": "the-hawk",
@@ -52824,99 +54313,6 @@
 		"overview": "The mayor of a New England town resolves to turn it into the next tourist hot spot, despite local warnings that it's cursed."
 	},
 	{
-		"slug": "obsession",
-		"title": "Obsession",
-		"year": 2026,
-		"poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
-		"votes": 5788,
-		"tmdb": {
-			"type": "movie",
-			"id": 1339713
-		},
-		"imdb": "tt37287335",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Curry Barker",
-				"slug": "curry-barker"
-			}
-		],
-		"runtime": 109,
-		"genres": [
-			"Horror",
-			"Thriller"
-		],
-		"overview": "After breaking the mysterious \"One Wish Willow\" to win his crush's heart, a hopeless romantic finds himself getting exactly what he asked for but soon discovers that some desires come at a dark, sinister price."
-	},
-	{
-		"slug": "the-drama",
-		"title": "The Drama",
-		"year": 2026,
-		"poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
-		"votes": 1865,
-		"tmdb": {
-			"type": "movie",
-			"id": 1325734
-		},
-		"imdb": "tt33071426",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Kristoffer Borgli",
-				"slug": "kristoffer-borgli"
-			}
-		],
-		"runtime": 105,
-		"genres": [
-			"Romance",
-			"Comedy",
-			"Drama"
-		],
-		"overview": "A happily engaged couple is put to the test when an unexpected turn sends their wedding week off the rails."
-	},
-	{
-		"slug": "toy-story-5",
-		"title": "Toy Story 5",
-		"year": 2026,
-		"poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
-		"votes": 2384,
-		"tmdb": {
-			"type": "movie",
-			"id": 1084244
-		},
-		"imdb": "tt29355505",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Andrew Stanton",
-				"slug": "andrew-stanton"
-			}
-		],
-		"runtime": 102,
-		"genres": [
-			"Animation",
-			"Family",
-			"Comedy",
-			"Adventure"
-		],
-		"overview": "When Bonnie receives a Lilypad tablet as a gift and becomes obsessed, Buzz, Woody, Jessie and the rest of the gang's jobs become exponentially harder when they have to go head to head with the all-new threat to playtime."
-	},
-	{
 		"slug": "rumble-in-the-bronx",
 		"title": "Rumble in the Bronx",
 		"year": 1995,
@@ -52953,223 +54349,6 @@
 		"overview": "Keong comes from Hong Kong to visit New York for his uncle's wedding. His uncle runs a market in the Bronx and Keong offers to help out while Uncle is on his honeymoon. During his stay in the Bronx, Keong befriends a neighbor kid and beats up some neighborhood thugs who cause problems at the market. One of those petty thugs in the local gang stumbles into a criminal situation way over his head."
 	},
 	{
-		"slug": "hoppers",
-		"title": "Hoppers",
-		"year": 2026,
-		"poster": "/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
-		"votes": 2376,
-		"tmdb": {
-			"type": "movie",
-			"id": 1327819
-		},
-		"imdb": "tt26443616",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			},
-			{
-				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Daniel Chong",
-				"slug": "daniel-chong"
-			}
-		],
-		"runtime": 104,
-		"genres": [
-			"Animation",
-			"Adventure",
-			"Comedy",
-			"Family",
-			"Science Fiction"
-		],
-		"overview": "Scientists have discovered how to 'hop' human consciousness into lifelike robotic animals, allowing people to communicate with animals as animals. Animal lover Mabel seizes an opportunity to use the technology, uncovering mysteries within the animal world beyond anything she could have imagined."
-	},
-	{
-		"slug": "i-love-boosters",
-		"title": "I Love Boosters",
-		"year": 2026,
-		"poster": "/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
-		"votes": 111,
-		"tmdb": {
-			"type": "movie",
-			"id": 1227877
-		},
-		"imdb": "tt30827810",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Boots Riley",
-				"slug": "boots-riley"
-			}
-		],
-		"runtime": 113,
-		"genres": [
-			"Comedy",
-			"Science Fiction",
-			"Crime"
-		],
-		"overview": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price — what they call 'fashion-forward philanthropy'."
-	},
-	{
-		"slug": "drivers-ed",
-		"title": "Driver's Ed",
-		"year": 2026,
-		"poster": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
-		"votes": 95,
-		"tmdb": {
-			"type": "movie",
-			"id": 1398050
-		},
-		"imdb": "tt9308022",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Bobby Farrelly",
-				"slug": "bobby-farrelly"
-			}
-		],
-		"runtime": 102,
-		"genres": [
-			"Comedy"
-		],
-		"overview": "A group of teens hit the road in a stolen driver's ed car, racing against time to help a lovesick high school senior track down his college-freshman girlfriend and win her back."
-	},
-	{
-		"slug": "over-your-dead-body",
-		"title": "Over Your Dead Body",
-		"year": 2026,
-		"poster": "/kZCauMzAt9eMAhLMopCqnFw1Q5k.jpg",
-		"votes": 617,
-		"tmdb": {
-			"type": "movie",
-			"id": 1390300
-		},
-		"imdb": "tt34685692",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jorma Taccone",
-				"slug": "jorma-taccone"
-			}
-		],
-		"runtime": 105,
-		"genres": [
-			"Action",
-			"Comedy",
-			"Thriller"
-		],
-		"overview": "A dysfunctional couple head to a remote cabin to \"reconnect\", but each has secret intentions to kill the other."
-	},
-	{
-		"slug": "little-brother",
-		"title": "Little Brother",
-		"year": 2026,
-		"poster": "/hIJpXb7Xaje2mebN9ylsS7blQzP.jpg",
-		"votes": 374,
-		"tmdb": {
-			"type": "movie",
-			"id": 1397385
-		},
-		"imdb": "tt34888871",
-		"appearances": [
-			{
-				"id": "2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Matt Spicer",
-				"slug": "matt-spicer"
-			}
-		],
-		"runtime": 102,
-		"genres": [
-			"Comedy"
-		],
-		"overview": "A tightly wound realtor's picture-perfect life gets an extreme makeover when his lovably chaotic \"little brother\" suddenly reappears."
-	},
-	{
-		"slug": "hokum",
-		"title": "Hokum",
-		"year": 2026,
-		"poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
-		"votes": 896,
-		"tmdb": {
-			"type": "movie",
-			"id": 1430077
-		},
-		"imdb": "tt35672862",
-		"appearances": [
-			{
-				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Damian McCarthy",
-				"slug": "damian-mccarthy"
-			}
-		],
-		"runtime": 108,
-		"genres": [
-			"Horror",
-			"Thriller"
-		],
-		"overview": "When novelist Ohm Bauman retreats to a remote inn to scatter his parents' ashes, he is consumed by tales of a witch haunting the honeymoon suite. Disturbing visions and a shocking disappearance forces him to confront dark corners of his past."
-	},
-	{
-		"slug": "leviticus",
-		"title": "Leviticus",
-		"year": 2026,
-		"poster": "/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
-		"votes": 531,
-		"tmdb": {
-			"type": "movie",
-			"id": 1564614
-		},
-		"imdb": "tt39143902",
-		"appearances": [
-			{
-				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Adrian Chiarella",
-				"slug": "adrian-chiarella"
-			}
-		],
-		"runtime": 88,
-		"genres": [
-			"Horror",
-			"Romance"
-		],
-		"overview": "Two teenage boys must escape a violent entity that takes the form of the person they desire most:  each other."
-	},
-	{
 		"slug": "hairspray",
 		"title": "Hairspray",
 		"year": 2007,
@@ -53199,51 +54378,6 @@
 			"Drama"
 		],
 		"overview": "Pleasantly plump teenager Tracy Turnblad auditions to be on Baltimore's most popular dance show - The Corny Collins Show - and lands a prime spot. Through her newfound fame, she becomes determined to help her friends and end the racial segregation that has been a staple of the show."
-	},
-	{
-		"slug": "sirat",
-		"title": "Sirat",
-		"year": 2025,
-		"poster": "/bzBtsLi17rK4G6kDvOXfUZfAhca.jpg",
-		"votes": 771,
-		"tmdb": {
-			"type": "movie",
-			"id": 1151272
-		},
-		"imdb": "tt32298285",
-		"appearances": [
-			{
-				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Óliver Laxe",
-				"slug": "oliver-laxe"
-			}
-		],
-		"runtime": 115,
-		"genres": [
-			"Drama",
-			"Thriller"
-		],
-		"overview": "A man and his son arrive at a rave lost in the mountains of Morocco. They are looking for Marina, their daughter and sister, who disappeared months ago at another rave. Driven by fate, they decide to follow a group of ravers in search of one last party, in hopes Marina will be there."
-	},
-	{
-		"slug": "age-of-disclosure",
-		"title": "Age of Disclosure",
-		"year": null,
-		"poster": null,
-		"votes": 0,
-		"tmdb": null,
-		"imdb": null,
-		"appearances": [
-			{
-				"id": "2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni",
-				"role": "watched"
-			}
-		]
 	},
 	{
 		"slug": "something-evil",
@@ -53306,21 +54440,6 @@
 		"overview": "Los Angeles teenager Ritchie Valens becomes an overnight rock 'n' roll success in 1958, thanks to a love ballad called \"Donna\" that he wrote for his girlfriend. But as his star rises, Valens has conflicts with his jealous brother, Bob, and becomes haunted by a recurring nightmare of a plane crash just as he begins his first national tour alongside Buddy Holly."
 	},
 	{
-		"slug": "mario-galaxy-or-whatever-its-called",
-		"title": "Mario Galaxy or Whatever It's Called",
-		"year": null,
-		"poster": null,
-		"votes": 0,
-		"tmdb": null,
-		"imdb": null,
-		"appearances": [
-			{
-				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
-				"role": "watched"
-			}
-		]
-	},
-	{
 		"slug": "flowers-in-the-attic",
 		"title": "Flowers in the Attic",
 		"year": 2014,
@@ -53381,69 +54500,6 @@
 		"overview": "A group of high school students navigate love and friendships in a world of drugs, sex, trauma, and social media."
 	},
 	{
-		"slug": "the-ai-doc-or-how-i-became-an-apocaloptimist",
-		"title": "The AI Doc: Or How I Became an Apocaloptimist",
-		"year": 2026,
-		"poster": "/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
-		"votes": 32,
-		"tmdb": {
-			"type": "movie",
-			"id": 1596335
-		},
-		"imdb": "tt39150120",
-		"appearances": [
-			{
-				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Daniel Roher",
-				"slug": "daniel-roher"
-			},
-			{
-				"name": "Charlie Tyrell",
-				"slug": "charlie-tyrell"
-			}
-		],
-		"runtime": 105,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "A father-to-be tries to figure out what is happening with all this AI insanity, and explores the most powerful technology humanity has ever created... and what's at stake if we get it wrong."
-	},
-	{
-		"slug": "the-sheep-detective",
-		"title": "The Sheep Detective",
-		"year": null,
-		"poster": null,
-		"votes": 0,
-		"tmdb": null,
-		"imdb": null,
-		"appearances": [
-			{
-				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
-				"role": "watched"
-			}
-		]
-	},
-	{
-		"slug": "super-mario-galaxy-movie",
-		"title": "Super Mario Galaxy Movie",
-		"year": null,
-		"poster": null,
-		"votes": 0,
-		"tmdb": null,
-		"imdb": null,
-		"appearances": [
-			{
-				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
-				"role": "watched"
-			}
-		]
-	},
-	{
 		"slug": "singles",
 		"title": "Singles",
 		"year": 1992,
@@ -53477,71 +54533,6 @@
 			"Drama"
 		],
 		"overview": "A group of young adults in their twenties, who share an apartment in the city of Seattle, ponder on love and face all the challenges of adulthood."
-	},
-	{
-		"slug": "the-crash",
-		"title": "The Crash",
-		"year": 2026,
-		"poster": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
-		"votes": 187,
-		"tmdb": {
-			"type": "movie",
-			"id": 1662317
-		},
-		"imdb": "tt40792117",
-		"appearances": [
-			{
-				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Gareth Johnson",
-				"slug": "gareth-johnson"
-			}
-		],
-		"runtime": 95,
-		"genres": [
-			"Documentary",
-			"Crime"
-		],
-		"overview": "A teen slams her car into a building, killing her boyfriend and his friend. What seems like a tragic accident becomes a murder case."
-	},
-	{
-		"slug": "anaconda",
-		"title": "Anaconda",
-		"year": 1997,
-		"poster": "/33NysOnLpLZY0ewHTcfpalzAsRG.jpg",
-		"votes": 2909,
-		"tmdb": {
-			"type": "movie",
-			"id": 9360
-		},
-		"imdb": "tt0118615",
-		"appearances": [
-			{
-				"id": "2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-",
-				"role": "watched"
-			},
-			{
-				"id": "1022",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Luis Llosa",
-				"slug": "luis-llosa"
-			}
-		],
-		"runtime": 90,
-		"genres": [
-			"Adventure",
-			"Horror",
-			"Thriller"
-		],
-		"overview": "A 'National Geographic' film crew is taken hostage by an insane hunter, who takes them along on his quest to capture the world's largest — and deadliest — snake."
 	},
 	{
 		"slug": "domestic-disturbance",
@@ -53670,66 +54661,6 @@
 		"overview": "A laundry-folding machine has been possessed by a demon, causing it to develop homicidal tendencies."
 	},
 	{
-		"slug": "scream-7",
-		"title": "Scream 7",
-		"year": 2026,
-		"poster": "/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
-		"votes": 1309,
-		"tmdb": {
-			"type": "movie",
-			"id": 1159559
-		},
-		"imdb": "tt27047903",
-		"appearances": [
-			{
-				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Kevin Williamson",
-				"slug": "kevin-williamson"
-			}
-		],
-		"runtime": 114,
-		"genres": [
-			"Horror",
-			"Mystery",
-			"Crime"
-		],
-		"overview": "When a new Ghostface killer emerges in the quiet town where Sidney Prescott has built a new life, her darkest fears are realized as her daughter becomes the next target. Determined to protect her family, Sidney must face the horrors of her past to put an end to the bloodshed once and for all."
-	},
-	{
-		"slug": "busboys",
-		"title": "Busboys",
-		"year": 2026,
-		"poster": "/z7aBU98usPaaFymldN6IcYRsHZr.jpg",
-		"votes": 24,
-		"tmdb": {
-			"type": "movie",
-			"id": 1391074
-		},
-		"imdb": "tt34705112",
-		"appearances": [
-			{
-				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jonah Feingold",
-				"slug": "jonah-feingold"
-			}
-		],
-		"runtime": 93,
-		"genres": [
-			"Comedy"
-		],
-		"overview": "A pair of idiot friends believe that if they become waiters, all of their problems will be solved. They aren't entirely wrong, but they aren't entirely right."
-	},
-	{
 		"slug": "innerspace",
 		"title": "Innerspace",
 		"year": 1987,
@@ -53769,96 +54700,6 @@
 		"overview": "Test pilot Tuck Pendleton volunteers to test a special vessel for a miniaturization experiment. Accidentally injected into a neurotic hypochondriac, Jack Putter, Tuck must convince Jack to find his ex-girlfriend, Lydia Maxwell, to help him extract Tuck and his ship and re-enlarge them before his oxygen runs out."
 	},
 	{
-		"slug": "apex",
-		"title": "Apex",
-		"year": 2026,
-		"poster": "/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
-		"votes": 1951,
-		"tmdb": {
-			"type": "movie",
-			"id": 1318447
-		},
-		"imdb": "tt16431404",
-		"appearances": [
-			{
-				"id": "2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Baltasar Kormákur",
-				"slug": "baltasar-kormakur"
-			}
-		],
-		"runtime": 96,
-		"genres": [
-			"Action",
-			"Thriller"
-		],
-		"overview": "A grieving woman pushing her limits on a solo adventure in the Australian wild is ensnared in a twisted game with a cunning killer who thinks she's prey."
-	},
-	{
-		"slug": "thrash",
-		"title": "Thrash",
-		"year": 2026,
-		"poster": "/adk8weka3O5648g3de4z3y4aE7G.jpg",
-		"votes": 832,
-		"tmdb": {
-			"type": "movie",
-			"id": 1290417
-		},
-		"imdb": "tt32362890",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Tommy Wirkola",
-				"slug": "tommy-wirkola"
-			}
-		],
-		"runtime": 84,
-		"genres": [
-			"Thriller",
-			"Horror"
-		],
-		"overview": "When a catastrophic hurricane slams a coastal town, stranded residents must survive rapidly rising waters swarming with ravenous sharks."
-	},
-	{
-		"slug": "crime-101",
-		"title": "Crime 101",
-		"year": 2026,
-		"poster": "/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
-		"votes": 1380,
-		"tmdb": {
-			"type": "movie",
-			"id": 1171145
-		},
-		"imdb": "tt32430579",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Bart Layton",
-				"slug": "bart-layton"
-			}
-		],
-		"runtime": 141,
-		"genres": [
-			"Crime",
-			"Thriller"
-		],
-		"overview": "When an elusive thief whose high-stakes heists unfold along the iconic 101 freeway in Los Angeles eyes the score of a lifetime, with hopes of this being his final job, his path collides with a disillusioned insurance broker who is facing her own crossroads. Determined to crack the case, a relentless detective closes in on the operation, raising the stakes even higher."
-	},
-	{
 		"slug": "throw-momma-from-the-train",
 		"title": "Throw Momma from the Train",
 		"year": 1987,
@@ -53890,66 +54731,6 @@
 		"overview": "Larry Donner, an author with a cruel ex-wife, teaches a writing workshop in which one of his students, Owen, is fed up with his domineering mother. When Owen watches a Hitchcock classic that seems to mirror his own life, he decides to put the movie's plot into action and offers to kill Larry's ex-wife, if Larry promises to murder his mom. Before Larry gets a chance to react to the plan, it seems that Owen has already set things in motion."
 	},
 	{
-		"slug": "balls-up",
-		"title": "Balls Up",
-		"year": 2026,
-		"poster": "/xwvJ3WzdJ1OCuDoY8LAxBUlQyig.jpg",
-		"votes": 335,
-		"tmdb": {
-			"type": "movie",
-			"id": 1084577
-		},
-		"imdb": "tt26735622",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Peter Farrelly",
-				"slug": "peter-farrelly"
-			}
-		],
-		"runtime": 104,
-		"genres": [
-			"Comedy",
-			"Action",
-			"Adventure"
-		],
-		"overview": "Two marketing executives go \"balls out\" and pitch a bold full‑coverage condom sponsorship with the World Cup. After their drunken celebration in Brazil sparks a global scandal, they must outrun furious fans, criminals, and power-hungry officials to salvage their careers and make it home alive."
-	},
-	{
-		"slug": "roommates",
-		"title": "Roommates",
-		"year": 2026,
-		"poster": "/eW1s6omXIfVkTlmKVe9y9Dwwt4u.jpg",
-		"votes": 169,
-		"tmdb": {
-			"type": "movie",
-			"id": 1511057
-		},
-		"imdb": "tt37540875",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Chandler Levack",
-				"slug": "chandler-levack"
-			}
-		],
-		"runtime": 108,
-		"genres": [
-			"Comedy"
-		],
-		"overview": "When shy college freshman Devon asks cool-girl Celeste to be her roommate, a blossoming friendship quickly spirals into a war of passive aggression."
-	},
-	{
 		"slug": "outbreak",
 		"title": "Outbreak",
 		"year": 1995,
@@ -53979,100 +54760,6 @@
 			"Thriller"
 		],
 		"overview": "A deadly airborne virus finds its way into the USA and starts killing off people at an epidemic rate. Col. Sam Daniels' job is to stop the virus spreading from a small town, which must be quarantined, and to prevent an over reaction by the White House."
-	},
-	{
-		"slug": "obex",
-		"title": "OBEX",
-		"year": 2026,
-		"poster": "/989voQxc9qAJKuBaoBHngqnpLsD.jpg",
-		"votes": 24,
-		"tmdb": {
-			"type": "movie",
-			"id": 1212461
-		},
-		"imdb": "tt29544916",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Albert Birney",
-				"slug": "albert-birney"
-			}
-		],
-		"runtime": 91,
-		"genres": [
-			"Fantasy",
-			"Adventure",
-			"Horror"
-		],
-		"overview": "Conor Marsh lives a secluded life with his dog, Sandy, until one day he begins playing OBEX, a new, state-of-the-art computer game. When Sandy goes missing, the line between reality and game blurs and Conor must venture into the strange world of OBEX to bring her home."
-	},
-	{
-		"slug": "outcome",
-		"title": "Outcome",
-		"year": 2026,
-		"poster": "/kSzcpfbTy2pXHGvrVU2WhQTo6oU.jpg",
-		"votes": 257,
-		"tmdb": {
-			"type": "movie",
-			"id": 1049471
-		},
-		"imdb": "tt23724682",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Jonah Hill",
-				"slug": "jonah-hill"
-			}
-		],
-		"runtime": 84,
-		"genres": [
-			"Comedy",
-			"Drama"
-		],
-		"overview": "Reef Hawk, Hollywood's poster child since age six, is not okay. When he learns about an extortion plot tied to a mysterious video, Reef preemptively sets out on a redemption tour to make amends, confront his demons, and avoid getting canceled."
-	},
-	{
-		"slug": "the-alabama-solution",
-		"title": "The Alabama Solution",
-		"year": 2025,
-		"poster": "/gultnK0rYs4xLLYhxQ9ZnvPfVAn.jpg",
-		"votes": 78,
-		"tmdb": {
-			"type": "movie",
-			"id": 1413805
-		},
-		"imdb": "tt35307139",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Andrew Jarecki",
-				"slug": "andrew-jarecki"
-			},
-			{
-				"name": "Charlotte Kaufman",
-				"slug": "charlotte-kaufman"
-			}
-		],
-		"runtime": 117,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "Incarcerated men defy the odds to expose a cover-up in one of America’s deadliest prison systems."
 	},
 	{
 		"slug": "the-fear-of-13",
@@ -54120,36 +54807,6 @@
 		]
 	},
 	{
-		"slug": "ella-mccay",
-		"title": "Ella McCay",
-		"year": 2025,
-		"poster": "/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
-		"votes": 145,
-		"tmdb": {
-			"type": "movie",
-			"id": 1206008
-		},
-		"imdb": "tt30096221",
-		"appearances": [
-			{
-				"id": "2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "James L. Brooks",
-				"slug": "james-l-brooks"
-			}
-		],
-		"runtime": 115,
-		"genres": [
-			"Comedy",
-			"Drama"
-		],
-		"overview": "An idealistic young politician juggles familial issues and a challenging work life while preparing to take over the job of her mentor, the state’s longtime incumbent governor."
-	},
-	{
 		"slug": "trust-me-the-false-prophet",
 		"title": "Trust Me The False Prophet",
 		"year": 2026,
@@ -54171,100 +54828,6 @@
 			"Crime"
 		],
 		"overview": "In this true-crime documentary, a cult expert and filmmaker infiltrate a polygamist sect to expose a self-proclaimed prophet and bring him to justice."
-	},
-	{
-		"slug": "exit-8",
-		"title": "Exit 8",
-		"year": 2025,
-		"poster": "/nQXYTvm6AY4WmtcPskroqC7Skh.jpg",
-		"votes": 816,
-		"tmdb": {
-			"type": "movie",
-			"id": 1408208
-		},
-		"imdb": "tt35222590",
-		"appearances": [
-			{
-				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Genki Kawamura",
-				"slug": "genki-kawamura"
-			}
-		],
-		"runtime": 95,
-		"genres": [
-			"Mystery",
-			"Thriller",
-			"Horror"
-		],
-		"overview": "A man trapped in an endless sterile subway passageway sets out to find Exit 8. The rules of his quest are simple: do not overlook anything out of the ordinary. If you discover an anomaly, turn back immediately. If you don’t, carry on. Then leave from Exit 8. But even a single oversight will send him back to the beginning. Will he ever reach his goal and escape this infinite corridor?"
-	},
-	{
-		"slug": "mercy",
-		"title": "Mercy",
-		"year": 2026,
-		"poster": "/pyok1kZJCfyuFapYXzHcy7BLlQa.jpg",
-		"votes": 1723,
-		"tmdb": {
-			"type": "movie",
-			"id": 1236153
-		},
-		"imdb": "tt31050594",
-		"appearances": [
-			{
-				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Timur Bekmambetov",
-				"slug": "timur-bekmambetov"
-			}
-		],
-		"runtime": 100,
-		"genres": [
-			"Science Fiction",
-			"Thriller",
-			"Crime",
-			"Mystery"
-		],
-		"overview": "In the near future, a detective stands on trial accused of murdering his wife. He has ninety minutes to prove his innocence to the advanced AI Judge he once championed, before it determines his fate."
-	},
-	{
-		"slug": "mike-and-nick-and-nick-and-alice",
-		"title": "Mike & Nick & Nick & Alice",
-		"year": 2026,
-		"poster": "/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
-		"votes": 462,
-		"tmdb": {
-			"type": "movie",
-			"id": 1115544
-		},
-		"imdb": "tt27552099",
-		"appearances": [
-			{
-				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "BenDavid Grabinski",
-				"slug": "bendavid-grabinski"
-			}
-		],
-		"runtime": 107,
-		"genres": [
-			"Comedy",
-			"Science Fiction",
-			"Action"
-		],
-		"overview": "Two gangsters and the woman they love try to survive the most dangerous night of their lives. As if that wasn’t enough, there’s one wild ingredient added to the mix: a time machine."
 	},
 	{
 		"slug": "blue-city",
@@ -54296,35 +54859,6 @@
 			"Crime"
 		],
 		"overview": "Returning to the small Florida town where he grew up, Billy Turner learns that his father has been killed. With little help from the police, Billy will take matters into his own hands and go up against a ruthless local mob boss in a desperate search to find the killer."
-	},
-	{
-		"slug": "videoheaven",
-		"title": "Videoheaven",
-		"year": 2025,
-		"poster": "/n5CziKEE050jWJF2OsF8v9IDYuh.jpg",
-		"votes": 3,
-		"tmdb": {
-			"type": "movie",
-			"id": 1387976
-		},
-		"imdb": "tt35649428",
-		"appearances": [
-			{
-				"id": "2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Alex Ross Perry",
-				"slug": "alex-ross-perry"
-			}
-		],
-		"runtime": 172,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "Since the 1980s, the video shop has been a desperately necessary space for film culture. In Videoheaven, Alex Ross Perry tells the story of the neighbourhood video shop to consider wider, changing social histories, using appropriated footage from the high and lowbrow."
 	},
 	{
 		"slug": "office-killer",
@@ -54557,66 +55091,6 @@
 		]
 	},
 	{
-		"slug": "louis-theroux-inside-the-manosphere",
-		"title": "Louis Theroux: Inside the Manosphere",
-		"year": 2026,
-		"poster": "/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
-		"votes": 152,
-		"tmdb": {
-			"type": "movie",
-			"id": 1633264
-		},
-		"imdb": "tt39792948",
-		"appearances": [
-			{
-				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Adrian Choa",
-				"slug": "adrian-choa"
-			}
-		],
-		"runtime": 92,
-		"genres": [
-			"Documentary"
-		],
-		"overview": "With rare access and no holds barred, the acclaimed documentarian investigates a growing ultra-masculine network and its controversial influencers."
-	},
-	{
-		"slug": "the-secret-agent",
-		"title": "The Secret Agent",
-		"year": 2025,
-		"poster": "/rZqolYhxMEe6TZZTjSmFw9crDTD.jpg",
-		"votes": 878,
-		"tmdb": {
-			"type": "movie",
-			"id": 1220564
-		},
-		"imdb": "tt27847051",
-		"appearances": [
-			{
-				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Kleber Mendonça Filho",
-				"slug": "kleber-mendonca-filho"
-			}
-		],
-		"runtime": 161,
-		"genres": [
-			"Thriller",
-			"Drama",
-			"Crime"
-		],
-		"overview": "Brazil, 1977. Marcelo, a technology expert in his early 40s, is on the run. Hoping to reunite with his son, he travels to Recife during Carnival but soon realizes that the city is not the safe haven he was expecting."
-	},
-	{
 		"slug": "starfleet-academy",
 		"title": "Starfleet Academy",
 		"year": null,
@@ -54630,36 +55104,6 @@
 				"role": "watched"
 			}
 		]
-	},
-	{
-		"slug": "train-dreams",
-		"title": "Train Dreams",
-		"year": 2025,
-		"poster": "/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
-		"votes": 1191,
-		"tmdb": {
-			"type": "movie",
-			"id": 1241983
-		},
-		"imdb": "tt29768334",
-		"appearances": [
-			{
-				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Clint Bentley",
-				"slug": "clint-bentley"
-			}
-		],
-		"runtime": 102,
-		"genres": [
-			"Drama",
-			"Western"
-		],
-		"overview": "A logger leads a life of quiet grace as he experiences love and loss during an era of monumental change in early 20th-century America."
 	},
 	{
 		"slug": "a-night-in-the-life-of-jimmy-reardon",
@@ -54691,40 +55135,6 @@
 			"Comedy"
 		],
 		"overview": "A recent high school graduate is faced with two options, either go to a business school where his father wants him to go to, or get a full time job. However he decides to defy his father and go to Hawaii. Trouble is he has no money. Along the way he comes to understand his parents and eventually bonds with his father."
-	},
-	{
-		"slug": "hamnet",
-		"title": "Hamnet",
-		"year": 2025,
-		"poster": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
-		"votes": 1640,
-		"tmdb": {
-			"type": "movie",
-			"id": 858024
-		},
-		"imdb": "tt14905854",
-		"appearances": [
-			{
-				"id": "2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-",
-				"role": "watched"
-			},
-			{
-				"id": "1026",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Chloé Zhao",
-				"slug": "chloe-zhao"
-			}
-		],
-		"runtime": 125,
-		"genres": [
-			"Drama",
-			"Romance"
-		],
-		"overview": "The powerful story of love and loss that inspired the creation of Shakespeare's timeless masterpiece, Hamlet."
 	},
 	{
 		"slug": "dust-bunny",
@@ -54761,98 +55171,6 @@
 		"overview": "Ten-year-old Aurora asks her hitman neighbor to kill the monster under her bed that she claims ate her family. To protect her, he must battle an onslaught of assassins while accepting that some monsters are real."
 	},
 	{
-		"slug": "primate",
-		"title": "Primate",
-		"year": 2026,
-		"poster": "/rKleYiEj4pFqxedTRWfujLooi84.jpg",
-		"votes": 907,
-		"tmdb": {
-			"type": "movie",
-			"id": 1315303
-		},
-		"imdb": "tt33028778",
-		"appearances": [
-			{
-				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Johannes Roberts",
-				"slug": "johannes-roberts"
-			}
-		],
-		"runtime": 89,
-		"genres": [
-			"Horror",
-			"Thriller"
-		],
-		"overview": "College student Lucy and her friends spend their vacation at her family's home in Hawaii, which includes her pet chimpanzee, Ben. However, when Ben contracts rabies after being bitten by a rabid animal, the group must fight for their lives in order to avoid the now-violent chimp."
-	},
-	{
-		"slug": "the-bride",
-		"title": "The Bride!",
-		"year": 2026,
-		"poster": "/lV8YHwGkYZsm6EfIqnhaSz2avKt.jpg",
-		"votes": 665,
-		"tmdb": {
-			"type": "movie",
-			"id": 1159831
-		},
-		"imdb": "tt30851137",
-		"appearances": [
-			{
-				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Maggie Gyllenhaal",
-				"slug": "maggie-gyllenhaal"
-			}
-		],
-		"runtime": 127,
-		"genres": [
-			"Science Fiction",
-			"Horror",
-			"Fantasy"
-		],
-		"overview": "A lonely Frankenstein travels to 1930s Chicago to ask groundbreaking scientist Dr. Euphronious to create a companion for him. The two revive a murdered young woman and The Bride is born. But what ensues is beyond what either of them imagined."
-	},
-	{
-		"slug": "wuthering-heights",
-		"title": "Wuthering Heights",
-		"year": 2026,
-		"poster": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
-		"votes": 1368,
-		"tmdb": {
-			"type": "movie",
-			"id": 1316092
-		},
-		"imdb": "tt32897959",
-		"appearances": [
-			{
-				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Emerald Fennell",
-				"slug": "emerald-fennell"
-			}
-		],
-		"runtime": 136,
-		"genres": [
-			"Romance",
-			"Drama",
-			"History"
-		],
-		"overview": "Tragedy strikes when Heathcliff falls in love with Catherine Earnshaw, a woman from a wealthy family in 18th-century England."
-	},
-	{
 		"slug": "house-party",
 		"title": "House Party",
 		"year": 1990,
@@ -54880,36 +55198,6 @@
 			"Comedy"
 		],
 		"overview": "Young Kid has been invited to a party at his friend Play's house. But after a fight at school, Kid's father grounds him. None the less, Kid sneaks out when his father falls asleep. But Kid doesn't know that three of the thugs at school have decided to give him a lesson in behavior."
-	},
-	{
-		"slug": "in-the-blink-of-an-eye",
-		"title": "In the Blink of an Eye",
-		"year": 2026,
-		"poster": "/4vWqIdoBavo1htxmxlScDniOS9C.jpg",
-		"votes": 172,
-		"tmdb": {
-			"type": "movie",
-			"id": 1032892
-		},
-		"imdb": "tt6341826",
-		"appearances": [
-			{
-				"id": "2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Andrew Stanton",
-				"slug": "andrew-stanton"
-			}
-		],
-		"runtime": 94,
-		"genres": [
-			"Science Fiction",
-			"Drama"
-		],
-		"overview": "Three storylines, spanning thousands of years, intersect and reflect on hope, connection, and the circle of life."
 	},
 	{
 		"slug": "so-unreal",
@@ -170760,6 +171048,38 @@
 		"overview": "With global superpowers engaged in an increasingly hostile arms race, Superman leads a crusade to rid the world of nuclear weapons. But Lex Luthor, recently sprung from jail, is declaring war on the Man of Steel and his quest to save the planet. Using a strand of Superman's hair, Luthor synthesizes a powerful ally known as Nuclear Man and ignites an epic battle spanning Earth and space."
 	},
 	{
+		"slug": "supergirl-1984",
+		"title": "Supergirl",
+		"year": 1984,
+		"poster": "/o49a2RDChZkry84LomEORCPDWfk.jpg",
+		"votes": 748,
+		"tmdb": {
+			"type": "movie",
+			"id": 9651
+		},
+		"imdb": "tt0088206",
+		"appearances": [
+			{
+				"id": "premium-the-superman-franchise",
+				"role": "premium"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jeannot Szwarc",
+				"slug": "jeannot-szwarc"
+			}
+		],
+		"runtime": 124,
+		"genres": [
+			"Adventure",
+			"Fantasy",
+			"Action",
+			"Science Fiction"
+		],
+		"overview": "After losing a powerful orb, Kara, Superman's cousin, comes to Earth to retrieve it and instead finds herself up against a wicked witch."
+	},
+	{
 		"slug": "crossfire-hurricane",
 		"title": "Crossfire Hurricane",
 		"year": 2012,
@@ -176374,123 +176694,6 @@
 			"Documentary"
 		],
 		"overview": "Revered sushi chef Jiro Ono strives for perfection in his work, while his eldest son, Yoshikazu, has trouble living up to his father's legacy."
-	},
-	{
-		"slug": "the-lord-of-the-rings-the-fellowship-of-the-ring",
-		"title": "The Lord of the Rings: The Fellowship of the Ring",
-		"year": 2001,
-		"poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
-		"votes": 28502,
-		"tmdb": {
-			"type": "movie",
-			"id": 120
-		},
-		"imdb": "tt0120737",
-		"appearances": [
-			{
-				"id": "premium-the-lord-of-the-rings-trilogy",
-				"role": "premium"
-			},
-			{
-				"id": "326",
-				"role": "watched"
-			},
-			{
-				"id": "249",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Peter Jackson",
-				"slug": "peter-jackson"
-			}
-		],
-		"runtime": 179,
-		"genres": [
-			"Adventure",
-			"Fantasy",
-			"Action"
-		],
-		"overview": "Young hobbit Frodo Baggins, after inheriting a mysterious ring from his uncle Bilbo, must leave his home in order to keep it from falling into the hands of its evil creator. Along the way, a fellowship is formed to protect the ringbearer and make sure that the ring arrives at its final destination: Mt. Doom, the only place where it can be destroyed."
-	},
-	{
-		"slug": "the-lord-of-the-rings-the-two-towers",
-		"title": "The Lord of the Rings: The Two Towers",
-		"year": 2002,
-		"poster": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
-		"votes": 24693,
-		"tmdb": {
-			"type": "movie",
-			"id": 121
-		},
-		"imdb": "tt0167261",
-		"appearances": [
-			{
-				"id": "premium-the-lord-of-the-rings-trilogy",
-				"role": "premium"
-			},
-			{
-				"id": "326",
-				"role": "watched"
-			},
-			{
-				"id": "249",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Peter Jackson",
-				"slug": "peter-jackson"
-			}
-		],
-		"runtime": 179,
-		"genres": [
-			"Adventure",
-			"Fantasy",
-			"Action"
-		],
-		"overview": "Frodo Baggins and the other members of the Fellowship continue on their sacred quest to destroy the One Ring--but on separate paths. Their destinies lie at two towers--Orthanc Tower in Isengard, where the corrupt wizard Saruman awaits, and Sauron's fortress at Barad-dur, deep within the dark lands of Mordor."
-	},
-	{
-		"slug": "the-lord-of-the-rings-the-return-of-the-king",
-		"title": "The Lord of the Rings: The Return of the King",
-		"year": 2003,
-		"poster": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
-		"votes": 27510,
-		"tmdb": {
-			"type": "movie",
-			"id": 122
-		},
-		"imdb": "tt0167260",
-		"appearances": [
-			{
-				"id": "premium-the-lord-of-the-rings-trilogy",
-				"role": "premium"
-			},
-			{
-				"id": "326",
-				"role": "watched"
-			},
-			{
-				"id": "249",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Peter Jackson",
-				"slug": "peter-jackson"
-			}
-		],
-		"runtime": 201,
-		"genres": [
-			"Adventure",
-			"Fantasy",
-			"Action"
-		],
-		"overview": "As armies mass for a final battle that will decide the fate of the world--and powerful, ancient forces of Light and Dark compete to determine the outcome--one member of the Fellowship of the Ring is revealed as the noble heir to the throne of the Kings of Men. Yet, the sole hope for triumph over evil lies with a brave hobbit, Frodo, who, accompanied by his loyal friend Sam and the hideous, wretched Gollum, ventures deep into the very dark heart of Mordor on his seemingly impossible quest to destroy the Ring of Power.​"
 	},
 	{
 		"slug": "uncle-buck",

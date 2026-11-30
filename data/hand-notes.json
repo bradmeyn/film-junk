@@ -1,6 +1,13 @@
 {
 	"_readme": "Episode details noted by hand from the audio, for things the official guides don't have. Key: the episode id (from its URL, /episodes/<id>/). Fields, all optional: \"hero\", the listener given the hero shout-out; \"reviews\", each a film's full title (and release year for premiums, as on TMDB) with each host's score written as said: \"3.5/4\", \"6/5\"; \"mentioned\", other films discussed, as \"Title (Year)\". A bare number is out of 5 unless another host's rating names the scale. build-data adds the reviews, or fills in the ratings of a review the guides already list.",
 
+	"1073": {
+		"hero": "Biting You in the Eye",
+		"reviews": [
+			{"title": "The Color of Money", "ratings": {"Frank": "5", "Jay": "4", "Sean": "4"}}
+		]
+	},
+
 	"1072": {
 		"hero": "Trice",
 		"reviews": [
@@ -39,10 +46,169 @@
 		]
 	},
 
+	"2026-11-19-what-we-watched-ebenezer-godzilla-minus-zero-ali-g-who-iz-i-": {
+		"reviews": [
+			{"title": "Ebenezer", "ratings": {"Frank": "2.5"}},
+			{"title": "Wild Horse Nine", "ratings": {"Frank": "4"}},
+			{"title": "Ali G: Who Iz I?", "ratings": {"Frank": "3", "Sean": "2"}},
+			{"title": "SCTV: The Greatest Show You’ve Never Heard Of", "ratings": {"Frank": "2.5", "Sean": "3"}},
+			{"title": "Jackass: Best and Last", "ratings": {"Frank": "3", "Sean": "2.5"}},
+			{"title": "The End of Oak St", "ratings": {"Frank": "3", "Sean": "3"}},
+			{"title": "Musk", "ratings": {"Sean": "4"}},
+			{"title": "Godzilla Minus Zero", "ratings": {"Sean": "3.5"}},
+			{"title": "Misty Green", "ratings": {"Sean": "4"}}
+		]
+	},
+
+	"2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and": {
+		"reviews": [
+			{"title": "Digger", "ratings": {"Frank": "3"}},
+			{"title": "Evil Dead Burn", "ratings": {"Sean": "2"}},
+			{"title": "Onslaught", "ratings": {"Sean": "3"}},
+			{"title": "Norm: The Tale of Norm MacDonald", "ratings": {"Frank": "3"}},
+			{"title": "Animals", "ratings": {"Frank": "3.5", "Sean": "2.5"}},
+			{"title": "The Social Reckoning", "ratings": {"Frank": "2"}}
+		]
+	},
+
 	"2026-10-01-what-we-watched-resident-evil-primetime-the-python-hunt-and-": {
 		"notes": "Frank bumps Resident Evil from 4.5 to 5 during the episode.",
 		"reviews": [
-			{"title": "Resident Evil", "year": 2026, "ratings": {"Frank": "5", "Jay": "5"}}
+			{"title": "Resident Evil", "year": 2026, "ratings": {"Frank": "5", "Jay": "5", "Sean": "4.5"}},
+			{"title": "Primetime", "ratings": {"Frank": "4", "Sean": "4"}},
+			{"title": "Everest: The Other Side", "ratings": {"Sean": "4.5"}},
+			{"title": "Rogue Trooper", "ratings": {"Sean": "2.5"}},
+			{"title": "The Weight", "ratings": {"Frank": "3.5"}},
+			{"title": "Life Hack", "ratings": {"Sean": "3"}},
+			{"title": "The Python Hunt", "ratings": {"Frank": "5", "Sean": "4.5"}},
+			{"title": "Teenage Wasteland", "ratings": {"Sean": "4"}},
+			{"title": "Tony", "ratings": {"Sean": "4"}},
+			{"title": "Supergirl", "year": 2026, "ratings": {"Sean": "2"}}
+		]
+	},
+
+	"2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia": {
+		"reviews": [
+			{"title": "Teenage Sex and Death at Camp Miasma", "ratings": {"Frank": "4"}},
+			{"title": "The Dog Stars", "ratings": {"Frank": "3.5"}},
+			{"title": "It Ends", "ratings": {"Frank": "3.5"}},
+			{"title": "2 Big To Rig", "ratings": {"Frank": "3"}},
+			{"title": "Is God Is", "ratings": {"Sean": "4.5"}},
+			{"title": "Coyote vs Acme", "ratings": {"Sean": "3.5", "Frank": "3.5"}},
+			{"title": "Teenage Sex and Death at Camp Miasma", "ratings": {"Sean": "4.5"}},
+			{"title": "It Ends", "ratings": {"Sean": "3.5"}},
+			{"title": "Tony", "ratings": {"Frank": "4.5"}}
+		]
+	},
+
+	"2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman": {
+		"reviews": [
+			{"title": "The Invite", "ratings": {"Sean": "4"}},
+			{"title": "The Last House", "ratings": {"Sean": "1.5"}},
+			{"title": "The Wrong Girls", "ratings": {"Sean": "2", "Frank": "1.5"}},
+			{"title": "Cookie Queens", "ratings": {"Sean": "4"}},
+			{"title": "Spider-Man: Brand New Day", "ratings": {"Sean": "3.5", "Frank": "3.5"}},
+			{"title": "The End of Oak Street", "ratings": {"Frank": "3"}},
+			{"title": "One Night Only", "ratings": {"Frank": "1.5"}}
+		]
+	},
+
+	"2026-08-05-what-we-watched-the-invite-iceman-her-private-hell-tuner-and": {
+		"reviews": [
+			{"title": "Her Private Hell", "ratings": {"Sean": "1.5"}},
+			{"title": "Tuner", "ratings": {"Sean": "4"}},
+			{"title": "The Christophers", "ratings": {"Sean": "4.5"}},
+			{"title": "Sorry, Baby", "ratings": {"Sean": "4.5"}},
+			{"title": "Dead Man’s Wire", "ratings": {"Sean": "4"}},
+			{"title": "Masters of the Universe", "ratings": {"Frank": "3.5"}},
+			{"title": "The Breadwinner", "year": 2026, "ratings": {"Frank": "4"}},
+			{"title": "The Dink", "ratings": {"Frank": "3.5"}},
+			{"title": "The Invite", "ratings": {"Frank": "3.5"}}
+		]
+	},
+
+	"2026-07-11-what-we-watched-obsession-the-drama-toy-story-5-and-more": {
+		"reviews": [
+			{"title": "The Drama", "ratings": {"Sean": "4", "Frank": "4"}},
+			{"title": "Toy Story 5", "ratings": {"Sean": "3.5", "Frank": "4"}},
+			{"title": "Obsession", "ratings": {"Sean": "4", "Frank": "3.5"}},
+			{"title": "I Love Boosters", "ratings": {"Sean": "5"}},
+			{"title": "Jackass Best and Last", "ratings": {"Sean": "2.5", "Frank": "3"}},
+			{"title": "Hoppers", "ratings": {"Sean": "3.5"}},
+			{"title": "Driver's Ed", "ratings": {"Frank": "3.5"}},
+			{"title": "Over Your Dead Body", "ratings": {"Frank": "3"}},
+			{"title": "Supergirl", "ratings": {"Frank": "2.5"}},
+			{"title": "Little Brother", "ratings": {"Frank": "2.5"}}
+		]
+	},
+
+	"2026-06-28-what-we-watched-hokum-leviticus-hairspray-masters-of-the-uni": {
+		"reviews": [
+			{"title": "Hokum", "ratings": {"Sean": "3", "Frank": "3"}},
+			{"title": "Sirat", "ratings": {"Sean": "4"}},
+			{"title": "Leviticus", "ratings": {"Sean": "3.5", "Frank": "2.5"}},
+			{"title": "The Age of Disclosure", "ratings": {"Sean": "3"}},
+			{"title": "Masters of the Universe", "ratings": {"Sean": "2"}}
+		]
+	},
+
+	"2026-06-05-what-we-watched-backrooms-la-bamba-mario-galaxy-or-whatever-": {
+		"reviews": [
+			{"title": "Backrooms", "ratings": {"Sean": "4", "Frank": "3.5"}},
+			{"title": "The Super Mario Galaxy Movie", "ratings": {"Sean": "2", "Frank": "2.5"}},
+			{"title": "Anaconda", "year": 2025, "ratings": {"Sean": "2.5"}},
+			{"title": "The AI Doc: Or How I Became an Apocaloptimist", "ratings": {"Sean": "3"}},
+			{"title": "The Crash", "ratings": {"Frank": "3"}},
+			{"title": "The Sheep Detectives", "ratings": {"Frank": "3"}}
+		]
+	},
+
+	"2026-05-07-what-we-watched-scream-7-busboys-innerspace-apex": {
+		"reviews": [
+			{"title": "Scream 7", "ratings": {"Sean": "2", "Frank": "2"}},
+			{"title": "Apex", "ratings": {"Sean": "3"}},
+			{"title": "Busboys", "ratings": {"Frank": "2"}}
+		]
+	},
+
+	"2026-04-23-what-we-watched-thrash-crime-101-throw-momma-from-the-train": {
+		"reviews": [
+			{"title": "Crime 101", "ratings": {"Sean": "3.5", "Frank": "3"}},
+			{"title": "The Alabama Solution", "ratings": {"Sean": "4.5"}},
+			{"title": "OBEX", "ratings": {"Sean": "2.5"}},
+			{"title": "Thrash", "ratings": {"Sean": "2.5", "Frank": "2.5"}},
+			{"title": "Roommates", "ratings": {"Frank": "3.5"}},
+			{"title": "Balls Up", "ratings": {"Frank": "3.5"}},
+			{"title": "Ella McCay", "ratings": {"Frank": "3.5"}},
+			{"title": "Outcome", "ratings": {"Frank": "1"}}
+		]
+	},
+
+	"2026-04-08-what-we-watched-exit-8-mercy-mike-and-nick-and-nick-and-alic": {
+		"reviews": [
+			{"title": "Exit 8", "ratings": {"Sean": "3.5", "Frank": "3.5"}},
+			{"title": "Mike & Nick & Nick & Alice", "ratings": {"Sean": "3", "Frank": "2"}},
+			{"title": "Mercy", "ratings": {"Sean": "1.5", "Frank": "1"}},
+			{"title": "Videoheaven", "ratings": {"Sean": "3"}}
+		]
+	},
+
+	"2026-03-30-what-we-watched-louis-theroux-inside-the-manosphere-hoppers-": {
+		"reviews": [
+			{"title": "Hamnet", "ratings": {"Sean": "4"}},
+			{"title": "Louis Theroux: Inside the Manosphere", "ratings": {"Sean": "4", "Frank": "3"}},
+			{"title": "The Secret Agent", "ratings": {"Sean": "4.5", "Frank": "3.5"}},
+			{"title": "Train Dreams", "ratings": {"Sean": "3.5"}},
+			{"title": "Hoppers", "ratings": {"Frank": "3"}}
+		]
+	},
+
+	"2026-03-12-what-we-watched-primate-the-bride-wuthering-heights-and-more": {
+		"reviews": [
+			{"title": "Primate", "ratings": {"Sean": "3", "Frank": "3"}},
+			{"title": "In the Blink of an Eye", "ratings": {"Sean": "2"}},
+			{"title": "The Bride!", "ratings": {"Frank": "1"}},
+			{"title": "Wuthering Heights", "ratings": {"Frank": "3"}}
 		]
 	},
 
@@ -319,6 +485,14 @@
 			{"title": "Star Trek IV: The Voyage Home", "year": 1986, "ratings": {"Sean": "4/4", "Frank": "3.5/4", "Jay": "4/4", "Reed": "3.5/4"}},
 			{"title": "Star Trek V: The Final Frontier", "year": 1989, "ratings": {"Sean": "1.5/4", "Frank": "2.5/4", "Jay": "1.5/4", "Reed": "3.5/4"}},
 			{"title": "Star Trek VI: The Undiscovered Country", "year": 1991, "ratings": {"Sean": "3.5/4", "Frank": "3.5/4", "Jay": "4/4", "Reed": "3.5/4"}}
+		]
+	},
+
+	"premium-the-lord-of-the-rings-trilogy": {
+		"reviews": [
+			{"title": "The Lord of the Rings: The Fellowship of the Ring", "year": 2001, "ratings": {"Sean": "4/4", "Frank": "4/4", "Jay": "4/4", "Greg": "4/4"}},
+			{"title": "The Lord of the Rings: The Two Towers", "year": 2002, "ratings": {"Sean": "4/4", "Frank": "3.5/4", "Jay": "3.5/4", "Greg": "3.5/4"}},
+			{"title": "The Lord of the Rings: The Return of the King", "year": 2003, "ratings": {"Sean": "3.5/4", "Frank": "3.5/4", "Jay": "4/4", "Greg": "4/4"}}
 		]
 	}
 }

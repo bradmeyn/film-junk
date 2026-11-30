@@ -68304,5 +68304,833 @@
 		"poster": "/j8NF67FguTCH8tGu7Du6n8DMcSt.jpg",
 		"votes": 10,
 		"imdb": "tt34385184"
+	},
+	"the lord of the rings: the two towers|2002|": {
+		"type": "movie",
+		"id": 121,
+		"title": "The Lord of the Rings: The Two Towers",
+		"year": 2002,
+		"poster": "/5VTN0pR8gcqV3EPUHHfMGnJYN9L.jpg",
+		"votes": 25087,
+		"imdb": "tt0167261"
+	},
+	"the lord of the rings: the return of the king|2003|": {
+		"type": "movie",
+		"id": 122,
+		"title": "The Lord of the Rings: The Return of the King",
+		"year": 2003,
+		"poster": "/rCzpDGLbOoPwLjy3OAm5NUPOTrC.jpg",
+		"votes": 27938,
+		"imdb": "tt0167260"
+	},
+	"the lord of the rings: the fellowship of the ring|2001|": {
+		"type": "movie",
+		"id": 120,
+		"title": "The Lord of the Rings: The Fellowship of the Ring",
+		"year": 2001,
+		"poster": "/6oom5QYQ2yQTMJIbnvbkBL9cHo6.jpg",
+		"votes": 28992,
+		"imdb": "tt0120737"
+	},
+	"ebenezer||2026": {
+		"type": "movie",
+		"id": 1567605,
+		"title": "Ebenezer",
+		"year": 2026,
+		"poster": "/6H2N59jJW1hZEzn2ZdrMvJw5vNI.jpg",
+		"votes": 225,
+		"imdb": "tt38773219"
+	},
+	"ali g: who iz i?||2026": {
+		"type": "movie",
+		"id": 1727734,
+		"title": "Ali G: Who Iz I?",
+		"year": 2026,
+		"poster": "/uTyVxPeWX8Ai30IQoyDDQONNcq.jpg",
+		"votes": 226,
+		"imdb": "tt43655467"
+	},
+	"jackass: best and last||2026": {
+		"type": "movie",
+		"id": 1612018,
+		"title": "Jackass: Best and Last",
+		"year": 2026,
+		"poster": "/tfgccePxnswMqhmtxafliLlcCVR.jpg",
+		"votes": 307,
+		"imdb": "tt39316472"
+	},
+	"sctv: the greatest show you’ve never heard of||2026": {
+		"type": "movie",
+		"id": 1756307,
+		"title": "SCTV: The Greatest Show You've Never Heard Of",
+		"year": 2026,
+		"poster": "/vBqVyTpzv5RzHSsQdu8ECxAqSvd.jpg",
+		"votes": 10,
+		"imdb": "tt44825373"
+	},
+	"wild horse nine||2026": {
+		"type": "movie",
+		"id": 891621,
+		"title": "Wild Horse Nine",
+		"year": 2026,
+		"poster": "/dNJFRtVg3xLQ7dbNIQ55cmmIniD.jpg",
+		"votes": 346,
+		"imdb": "tt15799564"
+	},
+	"musk||2026": {
+		"type": "movie",
+		"id": 1096228,
+		"title": "Musk",
+		"year": 2026,
+		"poster": "/kTOeFV92c3QHJ3bEkT660P7BcWN.jpg",
+		"votes": 46,
+		"imdb": "tt27041231"
+	},
+	"the end of oak st||2026": {
+		"type": "movie",
+		"id": 1101383,
+		"title": "The End of Oak Street",
+		"year": 2026,
+		"poster": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+		"votes": 2621,
+		"imdb": "tt27165187"
+	},
+	"digger||2026": {
+		"type": "movie",
+		"id": 1248832,
+		"title": "Digger",
+		"year": 2026,
+		"poster": "/1ATXKrIPJyKNwnJ6lcG088Sa6zi.jpg",
+		"votes": 542,
+		"imdb": "tt31450459"
+	},
+	"norm: the tale of norm macdonald||2026": {
+		"type": "movie",
+		"id": 1620918,
+		"title": "Norm: The Tale of Norm Macdonald",
+		"year": 2026,
+		"poster": "/sQw3m4hl1xyoT9zr7shnNCHDKI3.jpg",
+		"votes": 18,
+		"imdb": "tt44822485"
+	},
+	"misty green||2026": {
+		"type": "movie",
+		"id": 1381221,
+		"title": "Misty Green",
+		"year": 2026,
+		"poster": "/dUFtfnSfUK5IUfC5XMlMEY36EAp.jpg",
+		"votes": 12,
+		"imdb": "tt34385184"
+	},
+	"onslaught||2026": {
+		"type": "movie",
+		"id": 1284046,
+		"title": "Onslaught",
+		"year": 2026,
+		"poster": "/eAs7G3yFaULpfwfVdGvPo5HmFJS.jpg",
+		"votes": 176,
+		"imdb": "tt32268691"
+	},
+	"godzilla minus zero||2026": {
+		"type": "movie",
+		"id": 1381071,
+		"title": "Godzilla Minus Zero",
+		"year": 2026,
+		"poster": "/hSmIJluOJmTWvJs4d7kHRxjc8s8.jpg",
+		"votes": 323,
+		"imdb": "tt34384661"
+	},
+	"evil dead burn||2026": {
+		"type": "movie",
+		"id": 1212763,
+		"title": "Evil Dead Burn",
+		"year": 2026,
+		"poster": "/uRxrNXQWkHoENm3nwVOZDYSCx2F.jpg",
+		"votes": 1992,
+		"imdb": "tt31170389"
+	},
+	"the weight||2026": {
+		"type": "movie",
+		"id": 1433583,
+		"title": "The Weight",
+		"year": 2026,
+		"poster": "/8i5iZV50CoEtmDCFM7RSxCkpE8h.jpg",
+		"votes": 139,
+		"imdb": "tt10794054"
+	},
+	"rogue trooper||2026": {
+		"type": "movie",
+		"id": 536097,
+		"title": "Rogue Trooper",
+		"year": 2026,
+		"poster": "/dckqO4JsRUCDEwUU5syW6v67WEc.jpg",
+		"votes": 1,
+		"imdb": "tt8707622"
+	},
+	"primetime||2026": {
+		"type": "movie",
+		"id": 1375441,
+		"title": "Primetime",
+		"year": 2026,
+		"poster": "/lmrulvLbmaejTix1YaMxo1oGhH1.jpg",
+		"votes": 518,
+		"imdb": "tt34206385"
+	},
+	"life hack||2026": {
+		"type": "movie",
+		"id": 1285669,
+		"title": "LifeHack",
+		"year": 2026,
+		"poster": "/ab8uFG6L3gKnog7ntrUdgo28hzK.jpg",
+		"votes": 32,
+		"imdb": "tt32135632"
+	},
+	"everest: the other side||2026": {
+		"type": "movie",
+		"id": 1603262,
+		"title": "Everest: The Other Side",
+		"year": 2026,
+		"poster": "/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+		"votes": 5,
+		"imdb": "tt38691481"
+	},
+	"animals||2026": {
+		"type": "movie",
+		"id": 1236045,
+		"title": "Animals",
+		"year": 2026,
+		"poster": "/iISM36voS1E8gX9BM0DVK0kgi3E.jpg",
+		"votes": 793,
+		"imdb": "tt31049299"
+	},
+	"the dog stars||2026": {
+		"type": "movie",
+		"id": 1384216,
+		"title": "The Dog Stars",
+		"year": 2026,
+		"poster": "/5O616X9vmRzQdB68PHzBewPittd.jpg",
+		"votes": 1088,
+		"imdb": "tt21285562"
+	},
+	"tony||2026": {
+		"type": "movie",
+		"id": 1329016,
+		"title": "Tony",
+		"year": 2026,
+		"poster": "/uwZF5guNR5EnXkjIVTk4UPTVGiS.jpg",
+		"votes": 244,
+		"imdb": "tt33095251"
+	},
+	"teenage sex and death at camp miasma||2026": {
+		"type": "movie",
+		"id": 1240889,
+		"title": "Teenage Sex and Death at Camp Miasma",
+		"year": 2026,
+		"poster": "/jcGvB76v8p1sqYXXkBetWASV0uM.jpg",
+		"votes": 416,
+		"imdb": "tt35298123"
+	},
+	"the python hunt||2026": {
+		"type": "movie",
+		"id": 1421979,
+		"title": "The Python Hunt",
+		"year": 2026,
+		"poster": "/vDk4hXklfneXGazpyW1RXTnyG4h.jpg",
+		"votes": 5,
+		"imdb": "tt35514288"
+	},
+	"supergirl|2026|": {
+		"type": "movie",
+		"id": 1081003,
+		"title": "Supergirl",
+		"year": 2026,
+		"poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+		"votes": 2773,
+		"imdb": "tt8814476"
+	},
+	"teenage wasteland||2026": {
+		"type": "movie",
+		"id": 1400383,
+		"title": "Teenage Wasteland",
+		"year": 2025,
+		"poster": "/vRZ9gMr02HJFn3EOKNcXzP2vD54.jpg",
+		"votes": 7,
+		"imdb": "tt34966955"
+	},
+	"it ends||2026": {
+		"type": "movie",
+		"id": 1422011,
+		"title": "It Ends",
+		"year": 2026,
+		"poster": "/6dfAGvZWbJnzWfSZ8gxFj63BNAH.jpg",
+		"votes": 137,
+		"imdb": "tt35519455"
+	},
+	"2 big to rig||2026": {
+		"type": "movie",
+		"id": 1693400,
+		"title": "2 Big to Rig",
+		"year": 2026,
+		"poster": "/6h8iogSv0SUnFWa89Q2IGH4cEaB.jpg",
+		"votes": 7,
+		"imdb": "tt43683692"
+	},
+	"coyote vs acme||2026": {
+		"type": "movie",
+		"id": 1204680,
+		"title": "Coyote vs. Acme",
+		"year": 2026,
+		"poster": "/kYDCl2y0VPvhT5eYWbMRInPoB03.jpg",
+		"votes": 1590,
+		"imdb": "tt1756855"
+	},
+	"the social reckoning||2026": {
+		"type": "movie",
+		"id": 1281331,
+		"title": "The Social Reckoning",
+		"year": 2026,
+		"poster": "/vWbEuI3LuFOGYZIxESLAmwFwtvr.jpg",
+		"votes": 219,
+		"imdb": "tt37510326"
+	},
+	"the invite||2026": {
+		"type": "movie",
+		"id": 950028,
+		"title": "The Invite",
+		"year": 2026,
+		"poster": "/b7Dr8Chzse8VagexAporUu2RtLx.jpg",
+		"votes": 1022,
+		"imdb": "tt14173636"
+	},
+	"the wrong girls||2026": {
+		"type": "movie",
+		"id": 1226699,
+		"title": "The Wrong Girls",
+		"year": 2026,
+		"poster": "/iEJshwO6g4WKTP4HJgCHRTJMWEd.jpg",
+		"votes": 39,
+		"imdb": "tt35060353"
+	},
+	"is god is||2026": {
+		"type": "movie",
+		"id": 1380316,
+		"title": "Is God Is",
+		"year": 2026,
+		"poster": "/rCYQGHdoz7qwYsb6wXETJfUfDLX.jpg",
+		"votes": 161,
+		"imdb": "tt34379307"
+	},
+	"the last house||2026": {
+		"type": "movie",
+		"id": 1284041,
+		"title": "The Last House",
+		"year": 2026,
+		"poster": "/wVvLthGKtnBVq1Cov86h8iB1SeQ.jpg",
+		"votes": 1614,
+		"imdb": "tt32268156"
+	},
+	"the end of oak street||2026": {
+		"type": "movie",
+		"id": 1101383,
+		"title": "The End of Oak Street",
+		"year": 2026,
+		"poster": "/7DmtuAK5gYGlMFA45Oxkl1bEpIC.jpg",
+		"votes": 2623,
+		"imdb": "tt27165187"
+	},
+	"cookie queens||2026": {
+		"type": "movie",
+		"id": 1596318,
+		"title": "Cookie Queens",
+		"year": 2026,
+		"poster": "/3OgOZ7TAV2sbn6J0yDAR4itAY6r.jpg",
+		"votes": 2,
+		"imdb": "tt38503564"
+	},
+	"spider-man: brand new day||2026": {
+		"type": "movie",
+		"id": 969681,
+		"title": "Spider-Man: Brand New Day",
+		"year": 2026,
+		"poster": "/bjiS5ipwxb9JFy3XRRN4OAilSeX.jpg",
+		"votes": 7205,
+		"imdb": "tt22084616"
+	},
+	"one night only||2026": {
+		"type": "movie",
+		"id": 1433367,
+		"title": "One Night Only",
+		"year": 2026,
+		"poster": "/f1v8IcYcQggeq1N0unoMJMrzTd9.jpg",
+		"votes": 288,
+		"imdb": "tt37853455"
+	},
+	"tuner||2026": {
+		"type": "movie",
+		"id": 1340206,
+		"title": "Tuner",
+		"year": 2026,
+		"poster": "/5OvA3i9wZs5jHu0DCrfmXlzAM67.jpg",
+		"votes": 715,
+		"imdb": "tt33296751"
+	},
+	"her private hell||2026": {
+		"type": "movie",
+		"id": 1469342,
+		"title": "Her Private Hell",
+		"year": 2026,
+		"poster": "/aD2z0Q6OXOibLDZTYG13joyKd4a.jpg",
+		"votes": 124,
+		"imdb": "tt36629665"
+	},
+	"masters of the universe||2026": {
+		"type": "movie",
+		"id": 454639,
+		"title": "Masters of the Universe",
+		"year": 2026,
+		"poster": "/oRuyGUHdoaQxWP3SDfafGkStxTC.jpg",
+		"votes": 2390,
+		"imdb": "tt0427340"
+	},
+	"the christophers||2026": {
+		"type": "movie",
+		"id": 1400357,
+		"title": "The Christophers",
+		"year": 2026,
+		"poster": "/s6oUrGMNl8hVh7fn0O8oF2rHwrM.jpg",
+		"votes": 91,
+		"imdb": "tt34966562"
+	},
+	"the breadwinner|2026|": {
+		"type": "movie",
+		"id": 1440050,
+		"title": "The Breadwinner",
+		"year": 2026,
+		"poster": "/4apG9Xk6HQvV48JKEjSUeiebju7.jpg",
+		"votes": 143,
+		"imdb": "tt34459219"
+	},
+	"the dink||2026": {
+		"type": "movie",
+		"id": 1361774,
+		"title": "The Dink",
+		"year": 2026,
+		"poster": "/8dq7vaUkXPqwqKxBFW4qJNBWeop.jpg",
+		"votes": 174,
+		"imdb": "tt33499146"
+	},
+	"dead man’s wire||2026": {
+		"type": "movie",
+		"id": 1263012,
+		"title": "Dead Man's Wire",
+		"year": 2026,
+		"poster": "/dgSoeebklY0IGKWbp36r9FwRXlv.jpg",
+		"votes": 277,
+		"imdb": "tt15181326"
+	},
+	"the drama||2026": {
+		"type": "movie",
+		"id": 1325734,
+		"title": "The Drama",
+		"year": 2026,
+		"poster": "/rnIOUhzwJDfgQakx8EjoNyItKgs.jpg",
+		"votes": 2138,
+		"imdb": "tt33071426"
+	},
+	"toy story 5||2026": {
+		"type": "movie",
+		"id": 1084244,
+		"title": "Toy Story 5",
+		"year": 2026,
+		"poster": "/sfQtVlIHljToOwYjhe21KPGzZWK.jpg",
+		"votes": 2937,
+		"imdb": "tt29355505"
+	},
+	"sorry, baby||2026": {
+		"type": "movie",
+		"id": 1205515,
+		"title": "Sorry, Baby",
+		"year": 2025,
+		"poster": "/n8wZEQen5hDNRGzm4fY4sxWe5xe.jpg",
+		"votes": 395,
+		"imdb": "tt32843349"
+	},
+	"obsession||2026": {
+		"type": "movie",
+		"id": 1339713,
+		"title": "Obsession",
+		"year": 2026,
+		"poster": "/bRwnj8WEKBCvmfeUNOukJPwB43K.jpg",
+		"votes": 6798,
+		"imdb": "tt37287335"
+	},
+	"i love boosters||2026": {
+		"type": "movie",
+		"id": 1227877,
+		"title": "I Love Boosters",
+		"year": 2026,
+		"poster": "/4pNKIUFy7tkZiBx0rnSmG9ysRy.jpg",
+		"votes": 139,
+		"imdb": "tt30827810"
+	},
+	"supergirl||2026": {
+		"type": "movie",
+		"id": 1081003,
+		"title": "Supergirl",
+		"year": 2026,
+		"poster": "/uhzRnTW4DM13UQBvZP3eVNzQTuz.jpg",
+		"votes": 2773,
+		"imdb": "tt8814476"
+	},
+	"hoppers||2026": {
+		"type": "movie",
+		"id": 1327819,
+		"title": "Hoppers",
+		"year": 2026,
+		"poster": "/xjtWQ2CL1mpmMNwuU5HeS4Iuwuu.jpg",
+		"votes": 2559,
+		"imdb": "tt26443616"
+	},
+	"driver's ed||2026": {
+		"type": "movie",
+		"id": 1398050,
+		"title": "Driver's Ed",
+		"year": 2026,
+		"poster": "/hHbzSzjJnmcq02l2razSScBEVBf.jpg",
+		"votes": 107,
+		"imdb": "tt9308022"
+	},
+	"hokum||2026": {
+		"type": "movie",
+		"id": 1430077,
+		"title": "Hokum",
+		"year": 2026,
+		"poster": "/x6rHcQFiYcczLQPrmxXPAicm54E.jpg",
+		"votes": 1104,
+		"imdb": "tt35672862"
+	},
+	"leviticus||2026": {
+		"type": "movie",
+		"id": 1564614,
+		"title": "Leviticus",
+		"year": 2026,
+		"poster": "/gnAsZvBygplNpp8PtjoTEYv3VPB.jpg",
+		"votes": 676,
+		"imdb": "tt39143902"
+	},
+	"jackass best and last||2026": {
+		"type": "movie",
+		"id": 1612018,
+		"title": "Jackass: Best and Last",
+		"year": 2026,
+		"poster": "/tfgccePxnswMqhmtxafliLlcCVR.jpg",
+		"votes": 306,
+		"imdb": "tt39316472"
+	},
+	"backrooms||2026": {
+		"type": "movie",
+		"id": 1083381,
+		"title": "Backrooms",
+		"year": 2026,
+		"poster": "/rhGx6E3qRNMgj3i5su2oukNHwIQ.jpg",
+		"votes": 4215,
+		"imdb": "tt26657236"
+	},
+	"sirat||2026": {
+		"type": "movie",
+		"id": 1151272,
+		"title": "Sirāt",
+		"year": 2025,
+		"poster": "/bzBtsLi17rK4G6kDvOXfUZfAhca.jpg",
+		"votes": 824,
+		"imdb": "tt32298285"
+	},
+	"the super mario galaxy movie||2026": {
+		"type": "movie",
+		"id": 1226863,
+		"title": "The Super Mario Galaxy Movie",
+		"year": 2026,
+		"poster": "/eJGWx219ZcEMVQJhAgMiqo8tYY.jpg",
+		"votes": 4015,
+		"imdb": "tt28650488"
+	},
+	"the age of disclosure||2026": {
+		"type": "movie",
+		"id": 1422166,
+		"title": "The Age of Disclosure",
+		"year": 2025,
+		"poster": "/rVTGlKuJUeqgmznxhlpKDKClili.jpg",
+		"votes": 80,
+		"imdb": "tt35520315"
+	},
+	"anaconda|2025|": {
+		"type": "movie",
+		"id": 1234731,
+		"title": "Anaconda",
+		"year": 2025,
+		"poster": "/hBxN6dwrANN1ic3a4G9x6JZcR3C.jpg",
+		"votes": 1564,
+		"imdb": "tt33244668"
+	},
+	"the ai doc: or how i became an apocaloptimist||2026": {
+		"type": "movie",
+		"id": 1596335,
+		"title": "The AI Doc: Or How I Became an Apocaloptimist",
+		"year": 2026,
+		"poster": "/A610QT1gWjhJ1dJrXP9qMm4JMLr.jpg",
+		"votes": 45,
+		"imdb": "tt39150120"
+	},
+	"the crash||2026": {
+		"type": "movie",
+		"id": 1662317,
+		"title": "The Crash",
+		"year": 2026,
+		"poster": "/veskdPx4YUTmkrFrTs6zRJ8VV4E.jpg",
+		"votes": 203,
+		"imdb": "tt40792117"
+	},
+	"over your dead body||2026": {
+		"type": "movie",
+		"id": 1390300,
+		"title": "Over Your Dead Body",
+		"year": 2026,
+		"poster": "/kZCauMzAt9eMAhLMopCqnFw1Q5k.jpg",
+		"votes": 711,
+		"imdb": "tt34685692"
+	},
+	"little brother||2026": {
+		"type": "movie",
+		"id": 1397385,
+		"title": "Little Brother",
+		"year": 2026,
+		"poster": "/hIJpXb7Xaje2mebN9ylsS7blQzP.jpg",
+		"votes": 403,
+		"imdb": "tt34888871"
+	},
+	"the sheep detectives||2026": {
+		"type": "movie",
+		"id": 1301421,
+		"title": "The Sheep Detectives",
+		"year": 2026,
+		"poster": "/iKy5460GdsoknM8ppmGlJbKxAKa.jpg",
+		"votes": 1968,
+		"imdb": "tt32565993"
+	},
+	"apex||2026": {
+		"type": "movie",
+		"id": 1318447,
+		"title": "Apex",
+		"year": 2026,
+		"poster": "/eTp7gSPkSF3Aw79mNx1NkBP1PZT.jpg",
+		"votes": 2090,
+		"imdb": "tt16431404"
+	},
+	"scream 7||2026": {
+		"type": "movie",
+		"id": 1159559,
+		"title": "Scream 7",
+		"year": 2026,
+		"poster": "/jjyuk0edLiW8vOSnlfwWCCLpbh5.jpg",
+		"votes": 1460,
+		"imdb": "tt27047903"
+	},
+	"crime 101||2026": {
+		"type": "movie",
+		"id": 1171145,
+		"title": "Crime 101",
+		"year": 2026,
+		"poster": "/tVvpFIoteRHNnoZMhdnwIVwJpCA.jpg",
+		"votes": 1511,
+		"imdb": "tt32430579"
+	},
+	"busboys||2026": {
+		"type": "movie",
+		"id": 1391074,
+		"title": "Busboys",
+		"year": 2026,
+		"poster": "/1mwbQcpjKQfJGBdtEXVgtWENUnH.jpg",
+		"votes": 26,
+		"imdb": "tt34705112"
+	},
+	"thrash||2026": {
+		"type": "movie",
+		"id": 1290417,
+		"title": "Thrash",
+		"year": 2026,
+		"poster": "/adk8weka3O5648g3de4z3y4aE7G.jpg",
+		"votes": 888,
+		"imdb": "tt32362890"
+	},
+	"obex||2026": {
+		"type": "movie",
+		"id": 1212461,
+		"title": "Obex",
+		"year": 2026,
+		"poster": "/989voQxc9qAJKuBaoBHngqnpLsD.jpg",
+		"votes": 24,
+		"imdb": "tt29544916"
+	},
+	"balls up||2026": {
+		"type": "movie",
+		"id": 1084577,
+		"title": "Balls Up",
+		"year": 2026,
+		"poster": "/xwvJ3WzdJ1OCuDoY8LAxBUlQyig.jpg",
+		"votes": 369,
+		"imdb": "tt26735622"
+	},
+	"roommates||2026": {
+		"type": "movie",
+		"id": 1511057,
+		"title": "Roommates",
+		"year": 2026,
+		"poster": "/eW1s6omXIfVkTlmKVe9y9Dwwt4u.jpg",
+		"votes": 188,
+		"imdb": "tt37540875"
+	},
+	"the alabama solution||2026": {
+		"type": "movie",
+		"id": 1413805,
+		"title": "The Alabama Solution",
+		"year": 2025,
+		"poster": "/gultnK0rYs4xLLYhxQ9ZnvPfVAn.jpg",
+		"votes": 85,
+		"imdb": "tt35307139"
+	},
+	"outcome||2026": {
+		"type": "movie",
+		"id": 1049471,
+		"title": "Outcome",
+		"year": 2026,
+		"poster": "/kSzcpfbTy2pXHGvrVU2WhQTo6oU.jpg",
+		"votes": 279,
+		"imdb": "tt23724682"
+	},
+	"mercy||2026": {
+		"type": "movie",
+		"id": 1236153,
+		"title": "Mercy",
+		"year": 2026,
+		"poster": "/pyok1kZJCfyuFapYXzHcy7BLlQa.jpg",
+		"votes": 1852,
+		"imdb": "tt31050594"
+	},
+	"ella mccay||2026": {
+		"type": "movie",
+		"id": 1206008,
+		"title": "Ella McCay",
+		"year": 2025,
+		"poster": "/iQCtK477yqp6xnHHrQG2P0lXoow.jpg",
+		"votes": 157,
+		"imdb": "tt30096221"
+	},
+	"mike & nick & nick & alice||2026": {
+		"type": "movie",
+		"id": 1115544,
+		"title": "Mike & Nick & Nick & Alice",
+		"year": 2026,
+		"poster": "/7F0jc75HrSkLVcvOXR2FXAIwuEv.jpg",
+		"votes": 512,
+		"imdb": "tt27552099"
+	},
+	"exit 8||2026": {
+		"type": "movie",
+		"id": 1408208,
+		"title": "Exit 8",
+		"year": 2025,
+		"poster": "/nQXYTvm6AY4WmtcPskroqC7Skh.jpg",
+		"votes": 942,
+		"imdb": "tt35222590"
+	},
+	"louis theroux: inside the manosphere||2026": {
+		"type": "movie",
+		"id": 1633264,
+		"title": "Louis Theroux: Inside the Manosphere",
+		"year": 2026,
+		"poster": "/ouOvRvsgF37yEx3D6ZLWyuxZFjE.jpg",
+		"votes": 173,
+		"imdb": "tt39792948"
+	},
+	"videoheaven||2026": {
+		"type": "movie",
+		"id": 1387976,
+		"title": "Videoheaven",
+		"year": 2025,
+		"poster": "/n5CziKEE050jWJF2OsF8v9IDYuh.jpg",
+		"votes": 4,
+		"imdb": "tt35649428"
+	},
+	"hamnet||2026": {
+		"type": "movie",
+		"id": 858024,
+		"title": "Hamnet",
+		"year": 2025,
+		"poster": "/vbeyOZm2bvBXcbgPD3v6o94epPX.jpg",
+		"votes": 1797,
+		"imdb": "tt14905854"
+	},
+	"primate||2026": {
+		"type": "movie",
+		"id": 1315303,
+		"title": "Primate",
+		"year": 2026,
+		"poster": "/rKleYiEj4pFqxedTRWfujLooi84.jpg",
+		"votes": 986,
+		"imdb": "tt33028778"
+	},
+	"in the blink of an eye||2026": {
+		"type": "movie",
+		"id": 1032892,
+		"title": "In the Blink of an Eye",
+		"year": 2026,
+		"poster": "/4vWqIdoBavo1htxmxlScDniOS9C.jpg",
+		"votes": 188,
+		"imdb": "tt6341826"
+	},
+	"the secret agent||2026": {
+		"type": "movie",
+		"id": 1220564,
+		"title": "The Secret Agent",
+		"year": 2025,
+		"poster": "/iLE2YOmeboeTDC7GlOp1dzh1VFo.jpg",
+		"votes": 975,
+		"imdb": "tt27847051"
+	},
+	"train dreams||2026": {
+		"type": "movie",
+		"id": 1241983,
+		"title": "Train Dreams",
+		"year": 2025,
+		"poster": "/jnaOmD9PmAkNjgVtCn17o7clOYe.jpg",
+		"votes": 1286,
+		"imdb": "tt29768334"
+	},
+	"the bride!||2026": {
+		"type": "movie",
+		"id": 1159831,
+		"title": "The Bride!",
+		"year": 2026,
+		"poster": "/lV8YHwGkYZsm6EfIqnhaSz2avKt.jpg",
+		"votes": 726,
+		"imdb": "tt30851137"
+	},
+	"wuthering heights||2026": {
+		"type": "movie",
+		"id": 1316092,
+		"title": "“Wuthering Heights”",
+		"year": 2026,
+		"poster": "/3YBce6dTh1D5oCMITXk2S5QhPt.jpg",
+		"votes": 1467,
+		"imdb": "tt32897959"
+	},
+	"m|supergirl|1984": {
+		"type": "movie",
+		"id": 9651,
+		"title": "Supergirl",
+		"year": 1984,
+		"poster": "/o49a2RDChZkry84LomEORCPDWfk.jpg",
+		"votes": 748,
+		"imdb": "tt0088206"
 	}
 }
