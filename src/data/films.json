@@ -1,5 +1,35 @@
 [
 	{
+		"slug": "the-further-mis-adventures-of-cliff-booth",
+		"title": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
+		"year": 2026,
+		"poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+		"votes": 30,
+		"tmdb": {
+			"type": "movie",
+			"id": 1457866
+		},
+		"imdb": "tt36408401",
+		"appearances": [
+			{
+				"id": "1074",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "David Fincher",
+				"slug": "david-fincher"
+			}
+		],
+		"runtime": 141,
+		"genres": [
+			"Thriller",
+			"Crime"
+		],
+		"overview": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival."
+	},
+	{
 		"slug": "the-color-of-money",
 		"title": "The Color of Money",
 		"year": 1986,
@@ -14480,6 +14510,10 @@
 		},
 		"imdb": "tt7131622",
 		"appearances": [
+			{
+				"id": "1074",
+				"role": "watched"
+			},
 			{
 				"id": "1010",
 				"role": "watched"

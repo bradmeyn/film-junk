@@ -1,33 +1,48 @@
 [
 	{
-		"id": "2026-11-26-film-junk-calendar-reveal-dec-2026",
-		"kind": "bonus",
-		"show": "Film Junk",
-		"number": null,
-		"part": null,
-		"date": "2026-11-26",
-		"dateApprox": false,
-		"title": "Film Junk Calendar Reveal: Dec. 2026",
-		"reviews": [],
-		"watched": [],
-		"segments": [],
-		"music": {},
 		"notes": "",
-		"description": "What a weird assortment of films for December. Something old, something new, something 90s, and something completely unrelated to the holidays, unless you consider arm wrestling a fun, family Christmas tradition. Jay got gaslit into thinking the pic should be a Christmas movie, which he DELIVERED on, while Seanus and Franklyn decided to pop a big ol' MIDDLE FINGY to great SANTY CLAUS. BOOO HOOOOOOOOOOO. Leave your comments below and tell us how fucked this month's lineup is and how excited you are to ear-chug our \"Christmas\" content straight into your BRAIN, DUDEEEEEE.",
+		"description": "\"Let's just say I know what it's like to kill someone with a knife.\" This week on Film Junk we're getting an early look at the upcoming Netflix movie The Further Misadventures of Cliff Booth, a pseudo-sequel to Quentin Tarantino's Once Upon a Time in Hollywood. We catch up with stuntman Cliff Booth after he has parted ways with his pal Rick Dalton but is still using his talents to make ends meet. Is it a David Fincher movie written by Quentin Tarantino? A Quentin Tarantino movie directed by David Fincher? Or is this thing just A.I. slop? We know better than to get in the way of a good story... check out the latest episode of Film Junk below.",
+		"mentioned": [
+			{
+				"title": "Once Upon a Time in Hollywood",
+				"year": null,
+				"film": "once-upon-a-time-in-hollywood"
+			}
+		],
+		"segments": [],
+		"watched": [],
+		"reviews": [
+			{
+				"title": "The Further Mis-Adventures of Cliff Booth",
+				"year": 2026,
+				"ratings": [],
+				"film": "the-further-mis-adventures-of-cliff-booth"
+			}
+		],
+		"music": {},
+		"show": "Film Junk",
+		"part": null,
+		"dateApprox": false,
 		"pack": null,
+		"id": "1074",
+		"kind": "regular",
+		"number": 1074,
+		"date": "2026-11-30",
+		"title": "The Further Mis-Adventures of Cliff Booth",
 		"links": {
-			"libsyn": "https://directory.libsyn.com/episode/index/id/43902659",
-			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-reveal-176406802",
-			"apple": "https://podcasts.apple.com/us/podcast/film-junk-calendar-reveal-dec-2026/id74257105?i=1000804279135",
-			"spotify": "https://open.spotify.com/episode/0GfNZ9Zhvow7KTiTqqIB9W"
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1074-176322247",
+			"spotify": "https://open.spotify.com/episode/7GECE6ObKLBKw7pTWIMA7W"
 		}
 	},
 	{
-		"notes": "",
-		"description": "It's just a game, man. Some balls and a stick. This week on Film Junk we're hitting the road with Paul Newman and Tom Cruise for The Color of Money, another arguably underrated Martin Scorsese picture. It's time to find out whether it deserves more respect. Is The Color of Money actually a good road trip movie? What is Eddie's motivation for taking Vincent under his wing? Do any of these hustles actually work in the real world? Should The Color of Money be considered the very first legacyquel? Money won is twice as sweet as money earned... rack 'em up and download this week's episode below.",
-		"mentioned": [],
-		"segments": [],
-		"watched": [],
+		"id": "1073",
+		"kind": "regular",
+		"show": "Film Junk",
+		"number": 1073,
+		"part": null,
+		"date": "2026-11-30",
+		"dateApprox": false,
+		"title": "The Color of Money",
 		"reviews": [
 			{
 				"title": "The Color of Money",
@@ -52,21 +67,43 @@
 				"film": "the-color-of-money"
 			}
 		],
+		"watched": [],
+		"segments": [],
 		"music": {},
-		"show": "Film Junk",
-		"part": null,
-		"dateApprox": false,
+		"notes": "",
+		"description": "It's just a game, man. Some balls and a stick. This week on Film Junk we're hitting the road with Paul Newman and Tom Cruise for The Color of Money, another arguably underrated Martin Scorsese picture. It's time to find out whether it deserves more respect. Is The Color of Money actually a good road trip movie? What is Eddie's motivation for taking Vincent under his wing? Do any of these hustles actually work in the real world? Should The Color of Money be considered the very first legacyquel? Money won is twice as sweet as money earned... rack 'em up and download this week's episode below.",
 		"pack": null,
-		"id": "1073",
-		"kind": "regular",
-		"number": 1073,
-		"date": "2026-11-23",
-		"title": "The Color of Money",
 		"links": {
+			"libsyn": "https://directory.libsyn.com/episode/index/id/43856684",
 			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1073-176099730",
-			"spotify": "https://open.spotify.com/episode/3wJq0o6D1xXVyfLD0joLh6"
+			"apple": "https://podcasts.apple.com/us/podcast/the-color-of-money-1986/id74257105?i=1000804899558",
+			"spotify": "https://open.spotify.com/episode/71LENzf4bwxRhcOTbgnYTU"
 		},
+		"mentioned": [],
 		"hero": "Biting You in the Eye"
+	},
+	{
+		"id": "2026-11-26-film-junk-calendar-reveal-dec-2026",
+		"kind": "bonus",
+		"show": "Film Junk",
+		"number": null,
+		"part": null,
+		"date": "2026-11-26",
+		"dateApprox": false,
+		"title": "Film Junk Calendar Reveal: Dec. 2026",
+		"reviews": [],
+		"watched": [],
+		"segments": [],
+		"music": {},
+		"notes": "",
+		"description": "What a weird assortment of films for December. Something old, something new, something 90s, and something completely unrelated to the holidays, unless you consider arm wrestling a fun, family Christmas tradition. Jay got gaslit into thinking the pic should be a Christmas movie, which he DELIVERED on, while Seanus and Franklyn decided to pop a big ol' MIDDLE FINGY to great SANTY CLAUS. BOOO HOOOOOOOOOOO. Leave your comments below and tell us how fucked this month's lineup is and how excited you are to ear-chug our \"Christmas\" content straight into your BRAIN, DUDEEEEEE.",
+		"pack": null,
+		"links": {
+			"libsyn": "https://directory.libsyn.com/episode/index/id/43902659",
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-reveal-176406802",
+			"apple": "https://podcasts.apple.com/us/podcast/film-junk-calendar-reveal-dec-2026/id74257105?i=1000804279135",
+			"spotify": "https://open.spotify.com/episode/0GfNZ9Zhvow7KTiTqqIB9W"
+		}
 	},
 	{
 		"id": "1072",
