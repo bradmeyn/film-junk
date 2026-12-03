@@ -140,11 +140,6 @@ const blurb = latest.description.length > 420 ? latest.description.slice(0, 420)
 							{scheduleName === 'October' && <span aria-hidden="true">🎃 </span>}
 							{scheduleHeading}
 						</h2>
-						{schedule.source && (
-							<a href={schedule.source}>
-								<Icon name="instagram" /> Calendar
-							</a>
-						)}
 					</div>
 					{schedule.note && <p class="muted packs-intro">{schedule.note}</p>}
 					<ol>
