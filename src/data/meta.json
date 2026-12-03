@@ -1,5 +1,5 @@
 {
-	"builtAt": "2026-12-03T16:10:44.035Z",
+	"builtAt": "2026-12-03T19:56:28.477Z",
 	"yearNotes": {
 		"2005": [
 			"Total episodes: 47",
@@ -1031,6 +1031,49 @@
 		}
 	],
 	"schedule": [
+		{
+			"month": "2026-12",
+			"source": "https://www.patreon.com/filmjunk/posts/film-junk-reveal-176406802",
+			"note": null,
+			"items": [
+				{
+					"date": "2026-12-07",
+					"title": "The Further Mis-Adventures of Cliff Booth",
+					"year": 2026,
+					"episode": "1074",
+					"film": "the-further-mis-adventures-of-cliff-booth",
+					"poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
+					"status": "patreon"
+				},
+				{
+					"date": "2026-12-14",
+					"title": "All I Want for Christmas",
+					"year": 1991,
+					"episode": null,
+					"film": null,
+					"poster": "/3Fcyjwyg7Qjp0qUKo4HfoC7JIf.jpg",
+					"status": "upcoming"
+				},
+				{
+					"date": "2026-12-21",
+					"title": "The Shop Around the Corner",
+					"year": 1940,
+					"episode": null,
+					"film": null,
+					"poster": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
+					"status": "upcoming"
+				},
+				{
+					"date": "2026-12-28",
+					"title": "Over the Top",
+					"year": 1987,
+					"episode": null,
+					"film": null,
+					"poster": "/a926UPf4EYbHfjdzf012M5YHiQ5.jpg",
+					"status": "upcoming"
+				}
+			]
+		},
 		{
 			"month": "2026-11",
 			"source": "https://www.instagram.com/p/DfIKcSDgppm/",
