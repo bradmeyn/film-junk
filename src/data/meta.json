@@ -1,5 +1,5 @@
 {
-	"builtAt": "2026-12-03T20:01:47.659Z",
+	"builtAt": "2026-12-03T20:03:45.295Z",
 	"yearNotes": {
 		"2005": [
 			"Total episodes: 47",
@@ -232,41 +232,13 @@
 		}
 	],
 	"yearEnd": {
-		"2005": [
-			{
-				"id": "694",
-				"segments": [
-					"Top 10 Movies of 2005 Revisited"
-				]
-			}
-		],
 		"2006": [
-			{
-				"id": "698",
-				"segments": [
-					"Top 10 Movies of 2006 Revisited"
-				]
-			},
 			{
 				"id": "98",
 				"segments": []
 			}
 		],
-		"2007": [
-			{
-				"id": "704",
-				"segments": [
-					"Top 10 Movies of 2007 Revisited"
-				]
-			}
-		],
 		"2008": [
-			{
-				"id": "716",
-				"segments": [
-					"Top 10 Movies of 2008 Revisited"
-				]
-			},
 			{
 				"id": "200",
 				"segments": [

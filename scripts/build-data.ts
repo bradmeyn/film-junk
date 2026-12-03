@@ -1144,8 +1144,8 @@ const yearEnd: Meta['yearEnd'] = {};
 for (const e of all) {
 	if (e.kind === 'premium' || e.kind === 'patreon') continue;
 	const segmentLines = (e.segments ?? []).filter((s) => s.label !== 'Headlines').flatMap((s) => s.items);
-	// Not mid-year lists ("Best Movies of 2015 So Far").
-	const lines = [e.title, ...segmentLines].filter((l) => YEAR_END.test(l) && !/\bso far\b/i.test(l));
+	// Not mid-year lists ("Best Movies of 2015 So Far") or later look-backs ("Top 10 Movies of 2005 Revisited").
+	const lines = [e.title, ...segmentLines].filter((l) => YEAR_END.test(l) && !/\b(so far|revisited)\b/i.test(l));
 	if (!lines.length) continue;
 	const stated = lines.map((l) => l.match(/\b(20\d\d|19\d\d)\b/)?.[1]).find(Boolean);
 	const d = new Date(e.date);
