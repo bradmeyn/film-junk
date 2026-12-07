@@ -23,5 +23,7 @@ pnpm-debug.log*
 # jetbrains setting folder
 .idea/
 
-# raw scraped sources (re-fetched by scripts/fetch-sources.mjs)
+# raw scraped sources (re-fetched by scripts/fetch-sources.ts)
 data/raw/
+# manual Patreon export, merged into data/patreon.json by fetch-sources
+data/patreon-posts.json

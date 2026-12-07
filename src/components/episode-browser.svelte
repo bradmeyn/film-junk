@@ -2,6 +2,7 @@
 	import { onMount } from 'svelte';
 	import { closeOnBackdrop, fitFilterSheet, openFilterSheet } from '../lib/filter-sheet';
 	import { episodeTile, TILE_ICONS } from '../lib/episode-tile';
+	import { formatDate, starCounts } from '../lib/text';
 
 	export type Item = {
 		id: string;
@@ -26,17 +27,18 @@
 		['patreon', 'Patreon'],
 		['bonus', 'Bonus'],
 	] as const;
+	const DEFAULTS = { q: '', year: '', type: '', host: '', junkies: null, sort: 'newest' };
 
 	let q = $state('');
 	let year = $state('');
 	let kind = $state('');
 	let host = $state('');
 	let junkies = $state(false);
-	let sort = $state('newest');
+	let sort = $state(DEFAULTS.sort);
 	let shown = $state(PAGE);
 	let sheet: HTMLDialogElement;
 	// Filters in use, besides the search box: shown on the phone Filters button.
-	let active = $derived([year, host, kind, junkies, sort !== 'newest'].filter(Boolean).length);
+	let active = $derived([year, host, kind, junkies, sort !== DEFAULTS.sort].filter(Boolean).length);
 
 	onMount(() => fitFilterSheet(sheet));
 
@@ -48,17 +50,14 @@
 		kind = p.get('type') ?? '';
 		host = p.get('host') ?? '';
 		junkies = p.has('junkies');
-		sort = p.get('sort') ?? 'newest';
+		sort = p.get('sort') ?? DEFAULTS.sort;
 	});
 
 	function syncUrl() {
+		// junkies is a bare flag (?junkies), so it's written as an empty value and its "=" trimmed below.
+		const values = { q, year, type: kind, host, junkies: junkies ? '' : null, sort };
 		const p = new URLSearchParams();
-		if (q) p.set('q', q);
-		if (year) p.set('year', year);
-		if (kind) p.set('type', kind);
-		if (host) p.set('host', host);
-		if (junkies) p.set('junkies', '');
-		if (sort !== 'newest') p.set('sort', sort);
+		for (const [name, value] of Object.entries(values)) if (value !== DEFAULTS[name as keyof typeof DEFAULTS]) p.set(name, value!);
 		const qs = p.toString().replace(/=(?=&|$)/g, '');
 		history.replaceState(null, '', qs ? `?${qs}` : location.pathname);
 		shown = PAGE;
@@ -82,18 +81,11 @@
 	});
 
 
-	const fmt = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-	// Full, half and empty stars on the host's scale, as in stars.astro; "6 out of 5" shows a sixth.
-	const stars = (score: number, outOf: number) => {
-		const full = Math.floor(Math.min(score, outOf)) + Math.max(0, Math.floor(score - outOf));
-		const half = score % 1 >= 0.5 && score < outOf;
-		return { full, half, empty: Math.max(0, outOf - Math.floor(Math.min(score, outOf)) - (half ? 1 : 0)) };
-	};
 
 	function reset() {
 		q = year = kind = host = '';
 		junkies = false;
-		sort = 'newest';
+		sort = DEFAULTS.sort;
 		syncUrl();
 	}
 </script>
@@ -163,7 +155,7 @@
 	{#if year}
 		<a href={`/years/${year}/`}>{year} at a glance</a>
 	{/if}
-	{#if q || year || kind || host || junkies || sort !== 'newest'}
+	{#if q || year || kind || host || junkies || sort !== DEFAULTS.sort}
 		<button type="button" class="link" onclick={reset}>Clear filters</button>
 	{/if}
 </p>
@@ -191,10 +183,10 @@
 					<!-- Weekly shows: number and date as one label; other kinds get their badge. -->
 					<p class="kind">
 						{#if e.k === 'regular'}
-							<span class="label muted">{e.n ? `Episode ${e.n} · ` : ''}<time datetime={e.d}>{fmt.format(new Date(e.d + 'T00:00:00Z'))}</time></span>
+							<span class="label muted">{e.n ? `Episode ${e.n} · ` : ''}<time datetime={e.d}>{formatDate(e.d)}</time></span>
 						{:else}
 							<span class="sticker" data-kind={e.k}>{{ premium: 'Premium', patreon: 'Patreon', bonus: 'Bonus' }[e.k]}</span>
-							<time class="label muted" datetime={e.d}>{fmt.format(new Date(e.d + 'T00:00:00Z'))}</time>
+							<time class="label muted" datetime={e.d}>{formatDate(e.d)}</time>
 						{/if}
 					</p>
 					<h3><a href={`/episodes/${e.id}/`}>{e.t}</a></h3>
@@ -202,12 +194,12 @@
 						{#if film.t}<p class="film muted">{film.t}</p>{/if}
 						<ul class="ratings">
 							{#each film.s as [h, score, outOf]}
-								{@const st = stars(score, outOf)}
+								{@const st = starCounts(score, outOf)}
 								<li class:picked={h === host}>
 									<span>{h}</span>
 									<span class="stars" role="img" aria-label={`${score} out of ${outOf}`}
-										><span class="on">{'★'.repeat(st.full)}</span>{#if st.half}<span class="half">★</span>{/if}<span class="off"
-											>{'★'.repeat(st.empty)}</span
+										><span class="on">{'★'.repeat(st.on)}</span>{#if st.half}<span class="half">★</span>{/if}<span class="off"
+											>{'★'.repeat(st.off)}</span
 										></span
 									>
 								</li>

@@ -1,5 +1,4 @@
 {
-	"builtAt": "2026-12-07T01:33:51.570Z",
 	"yearNotes": {
 		"2005": [
 			"Total episodes: 47",
@@ -109,128 +108,6 @@
 			"Total episodes: 44"
 		]
 	},
-	"gumroad": [
-		{
-			"name": "Film Junk Podcast: Episodes #924-973 (2024)",
-			"from": 924,
-			"to": 973,
-			"url": "https://filmjunk.gumroad.com/l/olxpzq"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #877-923 (2023)",
-			"from": 877,
-			"to": 923,
-			"url": "https://filmjunk.gumroad.com/l/znreeq"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #830-876 (2022)",
-			"from": 830,
-			"to": 876,
-			"url": "https://filmjunk.gumroad.com/l/hjvmm"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #781-829 (2021)",
-			"from": 781,
-			"to": 829,
-			"url": "https://filmjunk.gumroad.com/l/cejlh"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #737-780 (2020)",
-			"from": 737,
-			"to": 780,
-			"url": "https://filmjunk.gumroad.com/l/arlLaC"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #690-736 (2019)",
-			"from": 690,
-			"to": 736,
-			"url": "https://filmjunk.gumroad.com/l/KQFnA"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #641-689 (2018)",
-			"from": 641,
-			"to": 689,
-			"url": "https://filmjunk.gumroad.com/l/YRnAy"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #594-640 (2017)",
-			"from": 594,
-			"to": 640,
-			"url": "https://filmjunk.gumroad.com/l/AsvhfX"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #546-593 (2016)",
-			"from": 546,
-			"to": 593,
-			"url": "https://filmjunk.gumroad.com/l/KHIJV"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #498-545 (2015)",
-			"from": 498,
-			"to": 545,
-			"url": "https://filmjunk.gumroad.com/l/oHlfG"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #448-497 (2014)",
-			"from": 448,
-			"to": 497,
-			"url": "https://filmjunk.gumroad.com/l/CVdJv"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #399-447 (2013)",
-			"from": 399,
-			"to": 447,
-			"url": "https://filmjunk.gumroad.com/l/BQoOz"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #351-398 (2012)",
-			"from": 351,
-			"to": 398,
-			"url": "https://filmjunk.gumroad.com/l/njGM"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #301-350 (2011)",
-			"from": 301,
-			"to": 350,
-			"url": "https://filmjunk.gumroad.com/l/LTKV"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #250-300 (2010)",
-			"from": 250,
-			"to": 300,
-			"url": "https://filmjunk.gumroad.com/l/lNmUx"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #201-249 (2009)",
-			"from": 201,
-			"to": 249,
-			"url": "https://filmjunk.gumroad.com/l/yfntC"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #150-200 (2008)",
-			"from": 150,
-			"to": 200,
-			"url": "https://filmjunk.gumroad.com/l/lGsrB"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes #99-149 (2007)",
-			"from": 99,
-			"to": 149,
-			"url": "https://filmjunk.gumroad.com/l/ZOQn"
-		},
-		{
-			"name": "Film Junk Podcast: Episodes 56-98 (2006)",
-			"from": 56,
-			"to": 98,
-			"url": "https://filmjunk.gumroad.com/l/DFHg"
-		},
-		{
-			"name": "Space Junk Radio: Episodes #1-55",
-			"from": 1,
-			"to": 55,
-			"url": "https://filmjunk.gumroad.com/l/HkaK"
-		}
-	],
 	"yearEnd": {
 		"2006": [
 			{
@@ -391,7 +268,6 @@
 			}
 		]
 	},
-	"yearEndLists": {},
 	"packs": [
 		{
 			"label": "2024",

@@ -14,7 +14,7 @@ const loose = (s: string) =>
 // Leftovers from timestamped chapter lists: "05-review-nosferatu", "30-spoiler-discussion-scream".
 const JUNK_PREFIX = /^\d+-(review|retro-review|other-stuff-we-watched|spoiler-discussion)-/;
 
-export function filmMatcher(current: Film[]) {
+function filmMatcher(current: Film[]) {
 	const slugs = new Set(current.map((f) => f.slug));
 	const byTmdb = new Map(current.filter((f) => f.tmdb).map((f) => [`${f.tmdb!.type}:${f.tmdb!.id}`, f.slug]));
 	const byTitle = new Map(current.map((f) => [`${f.title.toLowerCase()}|${f.year ?? ''}`, f.slug]));
@@ -48,7 +48,7 @@ export function filmMatcher(current: Film[]) {
 }
 
 // An episode is the same episode if it has the same audio link or number and date.
-export function episodeMatcher(current: Episode[]) {
+function episodeMatcher(current: Episode[]) {
 	const keys = (e: Episode) =>
 		[e.links.libsyn, e.links.patreon, e.links.bandcamp, e.number ? `${e.kind}|${e.number}|${e.date}` : null].filter(Boolean) as string[];
 	const index = new Map<string, string>();

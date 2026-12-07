@@ -5,6 +5,7 @@
 // found nothing; --recheck re-runs matches the current rules would reject: mentions of something released after
 // the episode, and reviews where a TV show of the same name might win; --keys=file.json limits it to those keys)
 import { readFileSync, writeFileSync, existsSync } from 'node:fs';
+import { fold } from '../src/lib/text.ts';
 import type { Episode, TmdbCache, TmdbDetails, TmdbDetailsCache, TmdbMatch } from '../src/lib/types.ts';
 
 const CACHE = 'data/tmdb.json';
@@ -71,10 +72,7 @@ async function api<T>(path: string, params: Record<string, string | number | nul
 }
 
 const norm = (s: string) =>
-	s
-		.normalize('NFKD')
-		.replace(/[̀-ͯ]/g, '')
-		.toLowerCase()
+	fold(s)
 		.replace(/&/g, 'and')
 		.replace(/[^a-z0-9]+/g, '');
 

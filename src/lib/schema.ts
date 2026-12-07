@@ -7,7 +7,7 @@ const abs = (site: Site, path: string) => (site ? new URL(path, site).href : und
 
 const PODCAST_IMAGE = 'https://assets.libsyn.com/images/filmjunk/FJ_PodcastArt_3000.jpg';
 
-export function podcastSeries(site: Site) {
+function podcastSeries(site: Site) {
 	return {
 		'@type': 'PodcastSeries',
 		name: 'Film Junk Podcast',

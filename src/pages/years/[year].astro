@@ -1,7 +1,7 @@
 ---
 import Layout from '../../layouts/layout.astro';
 import EpisodeRow from '../../components/episode-row.astro';
-import { episodeById, episodeHref, episodeLabel, episodes, filmHref, formatDate, meta, slugify, years, type Episode } from '../../lib/data';
+import { episodeById, episodeHref, episodeLabel, episodes, formatDate, meta, years, type Episode } from '../../lib/data';
 
 export function getStaticPaths() {
 	return years.map((year, i) => ({
@@ -22,13 +22,11 @@ interface Props {
 const { year } = Astro.params;
 const { list, newer, older } = Astro.props;
 const highlights = meta.yearNotes[year!] ?? [];
-// Year-end shows: top 10 lists and the Junkies, plus any "revisited" and mid-year best-of episodes.
+// Year-end shows: the top 10 lists and the Junkies.
 const review = (meta.yearEnd[year!] ?? [])
 	.map((r) => ({ ...r, episode: episodeById.get(r.id)! }))
 	.filter((r) => r.episode)
 	.sort((a, b) => a.episode.date.localeCompare(b.episode.date));
-const lists = meta.yearEndLists[year!];
-const hrefFor = (title: string) => filmHref(slugify(title));
 ---
 
 <Layout title={`${year} episodes`} description={`Every Film Junk Podcast episode from ${year}.`}>
@@ -44,7 +42,7 @@ const hrefFor = (title: string) => filmHref(slugify(title));
 		<p class="muted">{list.length} episodes. <a href={`/episodes/?year=${year}`}>Filter this year</a></p>
 
 		{
-			(review.length > 0 || lists) && (
+			review.length > 0 && (
 				<section class="review" aria-labelledby="review-h">
 					<h2 id="review-h">Year in review</h2>
 					<ul class="review-eps">
@@ -64,43 +62,6 @@ const hrefFor = (title: string) => filmHref(slugify(title));
 							</li>
 						))}
 					</ul>
-
-					{lists?.top10 && (
-						<>
-							<h3>Top 10 of {year}</h3>
-							<div class="top10">
-								{Object.entries(lists.top10).map(([host, titles]) => (
-									<div>
-										<h4>{host}</h4>
-										<ol>
-											{titles.map((t) => {
-												const href = hrefFor(t);
-												return <li>{href ? <a href={href}>{t}</a> : t}</li>;
-											})}
-										</ol>
-									</div>
-								))}
-							</div>
-						</>
-					)}
-
-					{lists?.junkies && (
-						<>
-							<h3>The {year} Junkies</h3>
-							<dl class="junkies">
-								{lists.junkies.map(({ award, winner }) => {
-									const href = hrefFor(winner);
-									return (
-										<div>
-											<dt>{award}</dt>
-											<dd>{href ? <a href={href}>{winner}</a> : winner}</dd>
-										</div>
-									);
-								})}
-							</dl>
-						</>
-					)}
-					{lists?.source && <p class="muted source">Lists from <a href={lists.source}>{new URL(lists.source).hostname}</a>.</p>}
 				</section>
 			)
 		}
@@ -151,11 +112,6 @@ const hrefFor = (title: string) => filmHref(slugify(title));
 		margin-bottom: 1rem;
 	}
 
-	.review h3 {
-		font-size: var(--step-2);
-		margin: 1.75rem 0 0.75rem;
-	}
-
 	.review-eps {
 		list-style: none;
 		padding: 0;
@@ -178,41 +134,6 @@ const hrefFor = (title: string) => filmHref(slugify(title));
 	.review-eps .d {
 		display: block;
 		font-size: var(--step--1);
-	}
-
-	.top10 {
-		display: grid;
-		gap: 1.5rem;
-		grid-template-columns: repeat(auto-fit, minmax(13rem, 1fr));
-	}
-
-	.top10 h4 {
-		margin: 0 0 0.4rem;
-		font-size: var(--step-1);
-	}
-
-	.top10 ol {
-		margin: 0;
-		padding-left: 1.6rem;
-		display: grid;
-		gap: 0.2rem;
-	}
-
-	.junkies {
-		display: grid;
-		grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr));
-		gap: 0.6rem 2rem;
-		margin: 0;
-	}
-
-	.junkies dt {
-		font-size: var(--step--1);
-		color: var(--muted);
-	}
-
-	.junkies dd {
-		margin: 0;
-		font-weight: 700;
 	}
 
 	h1 {

@@ -3,6 +3,7 @@
 import { readFileSync, readdirSync, writeFileSync, mkdirSync, existsSync } from 'node:fs';
 import { normalizeGuide, decode } from './lib/normalize.ts';
 import { redirectsFile, updateRedirects, type Redirects } from './lib/redirects.ts';
+import { slugify } from '../src/lib/text.ts';
 import type {
 	Episode,
 	Film,
@@ -16,7 +17,6 @@ import type {
 	TmdbDetailsCache,
 	TmdbMatch,
 	UniverseShow,
-	YearEndLists,
 } from '../src/lib/types.ts';
 
 // An episode while it's being assembled from the guides, wiki and feed.
@@ -59,33 +59,20 @@ function iso(y: string, monthIndex: number, d: string): string | null {
 	return `${y}-${String(monthIndex + 1).padStart(2, '0')}-${String(d).padStart(2, '0')}`;
 }
 
-export function slugify(s: string): string {
-	return s
-		.normalize('NFKD')
-		.replace(/[\u0300-\u036f]/g, '')
-		.toLowerCase()
-		// Letters NFKD doesn't split into a base letter and an accent: Æon Flux, Øresund.
-		.replace(/æ/g, 'ae')
-		.replace(/œ/g, 'oe')
-		.replace(/ø/g, 'o')
-		.replace(/ß/g, 'ss')
-		.replace(/ł/g, 'l')
-		.replace(/[đð]/g, 'd')
-		.replace(/þ/g, 'th')
-		.replace(/&/g, ' and ')
-		.replace(/['’]/g, '')
-		.replace(/[^a-z0-9]+/g, '-')
-		.replace(/^-+|-+$/g, '');
-}
-
 // "Leviathan (2015)" -> { title: "Leviathan", year: 2015 }
 function splitYear(title: string): { title: string; year: number | null } {
 	const m = title.match(/^(.*?)\s*\((\d{4})\)\s*$/);
 	return m ? { title: m[1].trim(), year: +m[2] } : { title: title.trim(), year: null };
 }
 
-// A mention ("what we watched") before it's linked to a film page.
+// A mention ("what we watched") or a review before it's linked to a film page.
 const mention = (title: string): Mention => ({ ...splitYear(title), film: null });
+const review = (title: string): Review => ({ ...splitYear(title), ratings: [], film: null });
+
+const dayDiff = (a: string, b: string) => Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000;
+
+// The tail of a What We Watched list: "Frasier, Lonesome Dove and much, much more!"
+const AND_MORE = /,?\s*and\s+(much,?\s+)*more[.!]*$/i;
 
 function cleanTitle(s: string): string {
 	return s
@@ -373,16 +360,15 @@ function parsePremiums(): Episode[] {
 
 	// Titles often differ between the two ("Alfred Hitcock" vs "Alfred Hitchcock", "Sylvester Stallone" vs
 	// "Sylvester Stallone Premium"), but the release dates line up, so pair leftovers released within 2 days.
-	const days = (a: string, b: string) => Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000;
 	for (const w of wiki) {
 		if (used.has(w) || !w.date) continue;
 		// Or the same day a year off with a word in common: the wiki has #90 The Godfather in 2021, Bandcamp in 2022.
 		const words = (t: string) => new Set(key(t).split('-').filter((x) => x.length > 3));
 		const shared = (t: string) => [...words(t)].some((x) => words(w.title).has(x));
-		const offByYear = (d: string) => Math.abs(days(d, w.date!) - 365) <= 2;
+		const offByYear = (d: string) => Math.abs(dayDiff(d, w.date!) - 365) <= 2;
 		const twin = premiums
-			.filter((p) => p.number === null && (days(p.date, w.date!) <= 2 || (offByYear(p.date) && shared(p.title))))
-			.sort((a, b) => days(a.date, w.date!) - days(b.date, w.date!))[0];
+			.filter((p) => p.number === null && (dayDiff(p.date, w.date!) <= 2 || (offByYear(p.date) && shared(p.title))))
+			.sort((a, b) => dayDiff(a.date, w.date!) - dayDiff(b.date, w.date!))[0];
 		if (twin) {
 			used.add(w);
 			Object.assign(twin, { number: w.number, covers: w.covers, notes: w.notes });
@@ -445,7 +431,7 @@ for (const w of wikiEpisodes.values()) {
 	if (byNumber.has(w.number) || !w.date) continue;
 	const reviews = w.featured
 		.split(/\s+\/\s+|\s+\+\s+/)
-		.map((t): Review => ({ ...splitYear(cleanTitle(t)), ratings: [], film: null }))
+		.map((t) => review(cleanTitle(t)))
 		.filter((r) => r.title && !/^episode \d+\b|^no feature(d)? review/i.test(r.title));
 	const e: Draft = { number: w.number, date: w.date, kind: 'regular', reviews, watched: [], segments: [], music: {}, guideNotes: [], source: 'wiki' };
 	guideEpisodes.push(e);
@@ -474,7 +460,7 @@ for (const item of parseFeed(read('feedburner.xml'))) {
 		date: item.date,
 		kind: isBonus ? 'bonus' : 'regular',
 		bonusTitle: isBonus ? title : undefined,
-		reviews: isBonus ? [] : title.split(/\s+\+\s+/).map((t): Review => ({ ...splitYear(t), ratings: [], film: null })),
+		reviews: isBonus ? [] : title.split(/\s+\+\s+/).map(review),
 		watched: [],
 		segments: [],
 		music: {},
@@ -502,7 +488,7 @@ const episodes = guideEpisodes.map((e): Episode => {
 	// its date for this number is off, use the wiki entry from the same date instead.
 	const byNum = e.number ? wikiEpisodes.get(e.number) : undefined;
 	const wiki =
-		byNum && byNum.date && e.date && Math.abs(Date.parse(byNum.date) - Date.parse(e.date)) > 3 * 86_400_000
+		byNum && byNum.date && e.date && dayDiff(byNum.date, e.date) > 3
 			? (wikiByDate.get(e.date) ?? null)
 			: (byNum ?? null);
 	const bonusTitle = e.bonusTitle && !/^bonus (episode|podcasts?)$/i.test(e.bonusTitle) ? e.bonusTitle : null;
@@ -583,7 +569,6 @@ for (const e of all) {
 // ---------------------------------------------------------------- per-episode platform links
 
 const readJson = <T>(path: string): T | null => (existsSync(path) ? (JSON.parse(readFileSync(path, 'utf8')) as T) : null);
-const dayDiff = (a: string, b: string) => Math.abs(Date.parse(a) - Date.parse(b)) / 86_400_000;
 const titleKey = (s: string) =>
 	slugify(
 		s
@@ -633,8 +618,7 @@ function attach(items: PlatformItem[] | null, platform: 'spotify' | 'patreon') {
 
 // ---------------------------------------------------------------- patreon
 
-// From a patron's private feed (sanitised by fetch-sources) or, failing that, the manual export.
-// Sanitised posts from a patron's feed, committed by fetch-sources (see fetchPatreonFeed).
+// Posts from a patron's feed or the manual export, sanitised and committed by fetch-sources (see fetchPatreonFeed).
 type PatreonPost = PlatformItem & { duration?: number | null; description?: string };
 const patreonPosts = readJson<PatreonPost[]>('data/patreon.json') ?? [];
 // Series whose post title names the film being discussed ("Retro Review: Poultrygeist").
@@ -692,7 +676,7 @@ function filmsInDescription(text: string | undefined): Mention[] {
 		// "What We Watched: Frasier, Lonesome Dove and The Paper" names several.
 		const watched = chapter.match(/^what we watched\s*[:\-–]\s*(.+)$/i)?.[1];
 		if (watched) {
-			for (const t of watched.replace(/,?\s*and\s+(much,?\s+)*more[.!]*$/i, '').split(/,\s*|\s+and\s+/)) add(t);
+			for (const t of watched.replace(AND_MORE, '').split(/,\s*|\s+and\s+/)) add(t);
 			continue;
 		}
 		// Segment prefixes around a title: "Review: Send Help", "Trailer Trash: The Batman".
@@ -719,7 +703,6 @@ function filmsInDescription(text: string | undefined): Mention[] {
 
 let patreonLinked = 0;
 let patreonAdded = 0;
-const patreonKey = (s: string) => titleKey(s.replace(/\s*\((patreon exclusive[^)]*|audio)\)/gi, ''));
 for (const post of patreonPosts) {
 	const c = classifyPatreon(post.title);
 	const mentioned = filmsInDescription(post.description);
@@ -758,7 +741,7 @@ for (const post of patreonPosts) {
 		if (known) link(known);
 		else {
 			// On Patreon before the free feed or the guide.
-			const reviews = c.rest.split(/\s+\+\s+/).map((t): Review => ({ ...splitYear(t), ratings: [], film: null }));
+			const reviews = c.rest.split(/\s+\+\s+/).map(review);
 			const added = add({ id: String(c.number), kind: 'regular', number: c.number, date: post.date, title: reviews.map((r) => r.title).join(' + '), reviews });
 			regularByNumber.set(c.number, added);
 		}
@@ -773,7 +756,7 @@ for (const post of patreonPosts) {
 	}
 
 	if (c.type === 'premium') {
-		const key = patreonKey(c.rest);
+		const key = titleKey(c.rest);
 		const byNumber = matchEpisode({ title: post.title, date: post.date });
 		const known = (byNumber?.kind === 'premium' ? byNumber : undefined) ?? all.find(
 			(e) => e.kind === 'premium' && (e.id.startsWith('premium-') && (titleKey(e.title) === key || (key.length > 4 && (key.includes(titleKey(e.title)) || titleKey(e.title).includes(key)))))
@@ -794,12 +777,12 @@ for (const post of patreonPosts) {
 	}
 
 	// Free bonus episodes are on Patreon too (e.g. the calendar reveals); link rather than duplicate.
-	const restKey = patreonKey(c.rest || c.series);
+	const restKey = titleKey(c.rest || c.series);
 	// "Treknobabble: Cause & Effect" can go free years after it was on Patreon; the series name keeps that match specific.
-	const fullKey = c.rest ? patreonKey(`${c.series}: ${c.rest}`) : null;
+	const fullKey = c.rest ? titleKey(`${c.series}: ${c.rest}`) : null;
 	const known =
-		all.find((e) => e.kind === 'bonus' && patreonKey(e.title) === restKey && dayDiff(e.date, post.date) <= 90) ??
-		(fullKey && SPIN_OFF.test(c.series) ? all.find((e) => e.kind === 'bonus' && patreonKey(e.title) === fullKey) : undefined) ??
+		all.find((e) => e.kind === 'bonus' && titleKey(e.title) === restKey && dayDiff(e.date, post.date) <= 90) ??
+		(fullKey && SPIN_OFF.test(c.series) ? all.find((e) => e.kind === 'bonus' && titleKey(e.title) === fullKey) : undefined) ??
 		matchEpisode({ title: c.rest || c.series, date: post.date }) ??
 		matchEpisode({ title: post.title, date: post.date });
 	if (known) {
@@ -810,7 +793,7 @@ for (const post of patreonPosts) {
 	const watched =
 		/^what we watched$/i.test(c.series) &&
 		c.rest
-			.replace(/,?\s*and\s+(much,?\s+)*more[.!]*$/i, '')
+			.replace(AND_MORE, '')
 			.split(/,\s*/)
 			.map((t) => mention(cleanTitle(t)))
 			.filter((w) => w.title);
@@ -821,7 +804,7 @@ for (const post of patreonPosts) {
 		series: c.series,
 		date: post.date,
 		title: c.rest ? `${c.series}: ${c.rest}` : c.series,
-		reviews: isFilm ? [{ ...splitYear(c.rest), ratings: [], film: null }] : [],
+		reviews: isFilm ? [review(c.rest)] : [],
 		watched: watched || [],
 		duration: post.duration,
 	});
@@ -938,8 +921,9 @@ const tmdbKey = (title: string, year: number | null, episodeYear: number) =>
 	`${title.toLowerCase()}|${year ?? ''}|${year ? '' : episodeYear}`;
 const episodeYear = (e: { date: string }) => +e.date.slice(0, 4);
 
-// A film while the index is built; `years` collects the years mentions give it.
-type WorkingFilm = Film & { years?: Set<number | null> };
+// A film while the index is built; `years` collects the years mentions give it, and `votes` (TMDB's
+// vote count) picks the pack covers. Neither is written out.
+type WorkingFilm = Film & { years?: Set<number | null>; votes?: number };
 type Identity = { base: string; title: string; year: number | null; years: Set<number>; tmdb: TmdbMatch | null };
 
 // 1. Every reviewed film gets an identity: its TMDB id when matched, else its title slug.
@@ -1218,8 +1202,8 @@ const schedule: ScheduleMonth[] = Object.entries(scheduleData)
 					dayDiff(e.date, item.date) <= 14 &&
 					(e.reviews ?? []).some((r) => titleKey(r.title) === key)
 			);
-			const review = episode?.reviews?.find((r) => titleKey(r.title) === key);
-			const film = review?.film ? films.get(review.film) : null;
+			const reviewed = episode?.reviews?.find((r) => titleKey(r.title) === key);
+			const film = reviewed?.film ? films.get(reviewed.film) : null;
 			const tm = tmdbFor({ title: item.title, year: item.year }, { date: item.date });
 			// Not Spotify: it also carries patron-only episodes, so a link there doesn't mean it's free.
 			const free = episode && (episode.links.libsyn || episode.links.apple);
@@ -1271,9 +1255,6 @@ const universe: UniverseShow[] = Object.keys(UNIVERSE_SPOTIFY).flatMap((key) => 
 	];
 });
 
-// Hand-entered lists and awards, keyed by year (see data/year-end.json).
-const yearEndLists = readJson<Record<string, YearEndLists>>('data/year-end.json') ?? {};
-
 // Pages whose slug changed since the last build redirect to their new URL (see scripts/lib/redirects.ts).
 const redirects = updateRedirects(
 	readJson<Redirects>('data/redirects.json') ?? { films: {}, episodes: {} },
@@ -1285,8 +1266,8 @@ writeFileSync('public/_redirects', redirectsFile(redirects));
 
 mkdirSync(OUT, { recursive: true });
 writeFileSync(`${OUT}/episodes.json`, JSON.stringify(all, null, '\t'));
-writeFileSync(`${OUT}/films.json`, JSON.stringify([...films.values()] satisfies Film[], null, '\t'));
-const meta: Meta = { builtAt: new Date().toISOString(), yearNotes, gumroad, yearEnd, yearEndLists, packs, schedule, universe };
+writeFileSync(`${OUT}/films.json`, JSON.stringify([...films.values()].map(({ votes, ...f }) => f) satisfies Film[], null, '\t'));
+const meta: Meta = { yearNotes, yearEnd, packs, schedule, universe };
 writeFileSync(`${OUT}/meta.json`, JSON.stringify(meta, null, '\t'));
 
 const count = (k: Episode['kind']) => all.filter((e) => e.kind === k).length;

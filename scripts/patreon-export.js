@@ -2,7 +2,8 @@
 // Patreon blocks automated requests, so run this in your own browser:
 //   1. Open https://www.patreon.com/filmjunk
 //   2. Open the developer console (Cmd+Option+J), paste this file, press Enter
-//   3. Move the downloaded patreon-posts.json into data/, then run `npm run data:build`
+//   3. Move the downloaded patreon-posts.json into data/, then run `npm run data` (fetch-sources merges
+//      it into data/patreon.json, adding only posts that aren't there yet)
 (async () => {
 	const html = document.documentElement.innerHTML;
 	const campaignId = (

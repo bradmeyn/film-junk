@@ -101,19 +101,22 @@ const fmt = (n: number) => n.toFixed(1);
 					<h2>Off the scale</h2>
 					<p class="muted note">Films {first} gave more than 5 stars.</p>
 					<ul class="posters">
-						{bonus.map((s) => (
-							<li>
-								<a href={filmHref(s.film) ?? episodeHref(s.episode)}>
-									{posterUrl(s.film && filmBySlug.get(s.film)?.poster, 'w154') ? (
-										<img src={posterUrl(filmBySlug.get(s.film!)?.poster, 'w154')} alt="" width="154" height="231" loading="lazy" />
-									) : (
-										<span class="no-poster" aria-hidden="true" />
-									)}
-									<span class="t">{s.title}</span>
-									<span class="muted d">{s.raw.score} out of 5, {s.episode.date.slice(0, 4)}</span>
-								</a>
-							</li>
-						))}
+						{bonus.map((s) => {
+							const poster = posterUrl(s.film && filmBySlug.get(s.film)?.poster, 'w154');
+							return (
+								<li>
+									<a href={filmHref(s.film) ?? episodeHref(s.episode)}>
+										{poster ? (
+											<img src={poster} alt="" width="154" height="231" loading="lazy" />
+										) : (
+											<span class="no-poster" aria-hidden="true" />
+										)}
+										<span class="t">{s.title}</span>
+										<span class="muted d">{s.raw.score} out of 5, {s.episode.date.slice(0, 4)}</span>
+									</a>
+								</li>
+							);
+						})}
 					</ul>
 				</section>
 			)

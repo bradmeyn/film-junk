@@ -2,8 +2,10 @@ import episodesJson from '../data/episodes.json';
 import filmsJson from '../data/films.json';
 import metaJson from '../data/meta.json';
 
+import { slugify } from './text';
 import type { Episode, Film, Meta, Review } from './types';
 export type * from './types';
+export { formatDate, slugify } from './text';
 
 export const episodes = episodesJson as unknown as Episode[];
 export const films = filmsJson as unknown as Film[];
@@ -75,26 +77,6 @@ export function hostHref(key: string) {
 	return host ? `/hosts/${host.slug}/` : null;
 }
 
-// Must match slugify in scripts/build-data.mjs.
-export function slugify(s: string) {
-	return s
-		.normalize('NFKD')
-		.replace(/[̀-ͯ]/g, '')
-		.toLowerCase()
-		// Letters NFKD doesn't split into a base letter and an accent: Æon Flux, Øresund.
-		.replace(/æ/g, 'ae')
-		.replace(/œ/g, 'oe')
-		.replace(/ø/g, 'o')
-		.replace(/ß/g, 'ss')
-		.replace(/ł/g, 'l')
-		.replace(/[đð]/g, 'd')
-		.replace(/þ/g, 'th')
-		.replace(/&/g, ' and ')
-		.replace(/['’]/g, '')
-		.replace(/[^a-z0-9]+/g, '-')
-		.replace(/^-+|-+$/g, '');
-}
-
 export function filmHref(slug: string | null | undefined) {
 	return slug && filmBySlug.has(slug) ? `/films/${slug}/` : null;
 }
@@ -143,11 +125,6 @@ export function episodeLabel(e: Episode) {
 	if (e.kind === 'patreon') return 'Patreon exclusive';
 	if (!e.number) return e.show ?? 'Episode';
 	return `${e.show === 'Space Junk' ? 'Space Junk' : 'Episode'} ${e.number}${e.part ? ` (part ${e.part})` : ''}`;
-}
-
-const dateFormat = new Intl.DateTimeFormat('en-US', { month: 'short', day: 'numeric', year: 'numeric', timeZone: 'UTC' });
-export function formatDate(iso: string, approx = false) {
-	return (approx ? 'c. ' : '') + dateFormat.format(new Date(iso + 'T00:00:00Z'));
 }
 
 // Average of all host ratings for an episode's reviews, normalised to 5 stars.

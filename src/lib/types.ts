@@ -59,7 +59,6 @@ export type Film = {
 	title: string;
 	year: number | null;
 	poster: string | null;
-	votes?: number; // TMDB vote count, for picking a year's biggest films
 	tmdb: TmdbRef | null;
 	imdb?: string | null; // IMDb id, e.g. tt1160419
 	directors?: { name: string; slug: string }[]; // TV: the show's creators
@@ -67,12 +66,6 @@ export type Film = {
 	genres?: string[];
 	overview?: string;
 	appearances: Appearance[];
-};
-
-export type YearEndLists = {
-	top10?: Record<string, string[]>; // each host's ranked list
-	junkies?: { award: string; winner: string }[];
-	source?: string;
 };
 
 export type Pack = {
@@ -105,11 +98,8 @@ export type ScheduleMonth = {
 };
 
 export type Meta = {
-	builtAt: string;
 	yearNotes: Record<string, string[]>;
-	gumroad: { name: string; from: number; to: number; url: string }[];
 	yearEnd: Record<string, { id: string; segments: string[] }[]>;
-	yearEndLists: Record<string, YearEndLists>;
 	packs: Pack[];
 	schedule: ScheduleMonth[];
 	universe: UniverseShow[];

@@ -12,7 +12,7 @@ export const TILE_ICONS = {
 	// Film Junk's own: a popcorn bucket with "FJ" on it (the letters are added in the markup).
 	fj: 'M5 9h14l-1.6 12H6.6zM6 9a2.5 2.5 0 0 1 2.8-3.6 3.3 3.3 0 0 1 6.4 0A2.5 2.5 0 0 1 18 9',
 };
-export type TileIcon = keyof typeof TILE_ICONS;
+type TileIcon = keyof typeof TILE_ICONS;
 
 // The series an episode belongs to, from its title: [icon, name].
 export function episodeTile(title: string, kind: Kind): [TileIcon, string] {

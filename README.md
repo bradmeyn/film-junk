@@ -25,13 +25,14 @@ Sources, in order of priority:
   link removed, then merged into the committed `data/patreon.json` (builds never need the feed itself). Weekly
   episodes and premiums get a Patreon link; everything else becomes a "Patreon exclusive" entry linking to the
   locked post. Films named in descriptions (timestamped chapters, "Title (1985)", reviewed titles) are indexed.
-  `scripts/patreon-export.js` is a manual fallback
+  Without the feed, `scripts/patreon-export.js` (run in your browser; see the file) exports the post list to
+  `data/patreon-posts.json`, and the next `npm run data` merges any new posts in, without descriptions
 
 - **TMDB** (optional): posters, the right year, and IMDb/Letterboxd links for each film. Mentioned-only films
   use exact title matches only (the most-rated when several share a title). Put `TMDB_API_KEY` (either the API key or
   the read access token) in `.env` and repo secrets. Matches are cached in `data/tmdb.json`, so only new films are
-  looked up; `node scripts/fetch-tmdb.mjs --retry` re-tries ones that found nothing. Fix bad matches in
-  `data/tmdb-overrides.json`
+  looked up; `node scripts/fetch-tmdb.ts --retry` re-tries ones that found nothing. Fix bad matches to reviewed films in
+  `data/tmdb-overrides.json`, and to films mentioned in passing in `data/mention-fixes.json`
 
 - **Monthly schedule** (manual): `data/schedule.json`, transcribed from the calendar image Film Junk posts on
   Instagram each month (Instagram needs a login, so it can't be fetched). Add the new month's four-ish items; the

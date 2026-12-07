@@ -1,6 +1,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { closeOnBackdrop, fitFilterSheet, openFilterSheet } from '../lib/filter-sheet';
+	import { fold, starCounts } from '../lib/text';
 
 	// One review of one film. Scores are normalised to 5 stars; "6 out of 5" stays above 5.
 	export type Item = {
@@ -94,20 +95,14 @@
 		return s < 2.5;
 	}
 
-	const normalize = (s: string) =>
-		s
-			.normalize('NFKD')
-			.replace(/[̀-ͯ]/g, '')
-			.toLowerCase();
-
 	let filtered = $derived.by(() => {
-		const needle = normalize(q.trim());
+		const needle = fold(q.trim());
 		const list = items.filter(
 			(i) =>
 				(!host || i.r.some((r) => r.h === host)) &&
 				(!decade || (i.y !== null && Math.floor(i.y / 10) * 10 === +decade)) &&
 				(!reviewed || i.d.startsWith(reviewed)) &&
-				(!needle || normalize(i.t).includes(needle)) &&
+				(!needle || fold(i.t).includes(needle)) &&
 				inBand(i)
 		);
 		const byDate = (a: Item, b: Item) => b.d.localeCompare(a.d);
@@ -147,12 +142,6 @@
 		syncUrl();
 	}
 
-	// Stars as on the rest of the site: full, half, then empty; 6 out of 5 shows a sixth star.
-	function stars(r: { s: number; o: number }) {
-		const full = Math.floor(Math.min(r.s, r.o));
-		const half = r.s % 1 >= 0.5 && r.s < r.o;
-		return { on: '★'.repeat(full + Math.max(0, Math.floor(r.s - r.o))), half, off: '★'.repeat(Math.max(0, r.o - full - (half ? 1 : 0))) };
-	}
 </script>
 
 <div class="filters">
@@ -240,11 +229,11 @@
 					{#if i.r.length}
 						<ul class="ratings">
 							{#each i.r as r}
-								{@const s = stars(r)}
+								{@const s = starCounts(r.s, r.o)}
 								<li class:picked={r.h === host}>
 									<span>{r.h}</span>
 									<span class="stars" role="img" aria-label={`${r.s} out of ${r.o}`}
-										><span class="on">{s.on}</span>{#if s.half}<span class="half">★</span>{/if}<span class="off">{s.off}</span></span
+										><span class="on">{'★'.repeat(s.on)}</span>{#if s.half}<span class="half">★</span>{/if}<span class="off">{'★'.repeat(s.off)}</span></span
 									>
 								</li>
 							{/each}

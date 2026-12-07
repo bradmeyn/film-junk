@@ -1,5 +1,6 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
+	import { fold } from '../lib/text';
 	import type { SearchRow as Row } from '../lib/types';
 
 	// compact: the header search. A button that opens a centred dialog (also on "/" and ⌘K / Ctrl+K).
@@ -17,10 +18,7 @@
 	let isMac = $state(true);
 
 	const normalize = (s: string) =>
-		s
-			.normalize('NFKD')
-			.replace(/[̀-ͯ]/g, '')
-			.toLowerCase()
+		fold(s)
 			.replace(/&/g, ' and ')
 			.replace(/['’]/g, '')
 			.replace(/[^a-z0-9]+/g, ' ')

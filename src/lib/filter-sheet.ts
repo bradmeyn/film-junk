@@ -1,7 +1,7 @@
 // The filter panels on the episodes and films lists. On phones, everything but the search box
 // sits in a bottom sheet (a modal <dialog>) behind a Filters button; on wider screens the same
 // dialog is left open and its controls sit in the filter row (see .sheet in global.css).
-export const PHONE = '(max-width: 40rem)';
+const PHONE = '(max-width: 40rem)';
 
 // Keeps the dialog in the right state for the screen width. Call from onMount; returns the cleanup.
 export function fitFilterSheet(sheet: HTMLDialogElement) {
