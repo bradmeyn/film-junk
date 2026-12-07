@@ -69168,5 +69168,14 @@
 		"poster": "/3Fcyjwyg7Qjp0qUKo4HfoC7JIf.jpg",
 		"votes": 132,
 		"imdb": "tt0101301"
+	},
+	"m|predators|2025": {
+		"type": "movie",
+		"id": 1400382,
+		"title": "Predators",
+		"year": 2025,
+		"poster": "/jq9BGaBpGmlrJJsFEMAVlfpLkYh.jpg",
+		"votes": 56,
+		"imdb": "tt34963732"
 	}
 }

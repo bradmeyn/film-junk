@@ -100530,5 +100530,19 @@
 			"Comedy"
 		],
 		"overview": "Siblings Ethan and Hallie O'Fallon plot to get their divorced parents back together in time for Christmas."
+	},
+	"movie:1400382": {
+		"directors": [
+			{
+				"id": 1449665,
+				"name": "David Osit"
+			}
+		],
+		"runtime": 97,
+		"genres": [
+			"Documentary",
+			"Crime"
+		],
+		"overview": "In the mid-aughts, Dateline NBC's To Catch a Predator drew millions of weekly viewers to watch sting operations: men planning to meet minors for sex would instead be confronted by polished host Chris Hansen, then by the police — all on hidden camera."
 	}
 }

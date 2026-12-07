@@ -42050,10 +42050,6 @@
 		"imdb": "tt1424381",
 		"appearances": [
 			{
-				"id": "1020",
-				"role": "watched"
-			},
-			{
 				"id": "premium-the-predator-franchise",
 				"role": "premium"
 			},
@@ -57074,6 +57070,36 @@
 			"Music"
 		],
 		"overview": "With unprecedented access, this years-in-the-making vérité documentary embeds with Corey Feldman as he mounts a surreal rock tour with a band of lingerie-clad \"angels\". The tour goes horribly awry, forcing Feldman to confront his long-held allegations about abuse in Hollywood and his own darkest secrets."
+	},
+	{
+		"slug": "predators-2025",
+		"title": "Predators",
+		"year": 2025,
+		"poster": "/jq9BGaBpGmlrJJsFEMAVlfpLkYh.jpg",
+		"votes": 56,
+		"tmdb": {
+			"type": "movie",
+			"id": 1400382
+		},
+		"imdb": "tt34963732",
+		"appearances": [
+			{
+				"id": "1020",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "David Osit",
+				"slug": "david-osit"
+			}
+		],
+		"runtime": 97,
+		"genres": [
+			"Documentary",
+			"Crime"
+		],
+		"overview": "In the mid-aughts, Dateline NBC's To Catch a Predator drew millions of weekly viewers to watch sting operations: men planning to meet minors for sex would instead be confronted by polished host Chris Hansen, then by the police — all on hidden camera."
 	},
 	{
 		"slug": "for-love-of-the-game",
