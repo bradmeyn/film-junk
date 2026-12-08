@@ -1,6 +1,72 @@
 [
 	{
 		"notes": "",
+		"description": "Most people watch the same old holiday classics every year, but we thought it was time to throw a lesser known movie into the mix. You probably haven't heard of the 1991 film All I Want for Christmas and there is a very good reason for that. It is a comedy with very few laughs and not much in the way of a story either... but don't let that discourage you from making it a new Christmas tradition! How did this movie end up being so unfunny? Did Ethan and Hallie actually have a plan (and if they did, did it make any sense)? Is Leslie Nielsen just another department store Santa or is he the real deal? Can Reed stay awake for our entire conversation? Time to feed the chickens... check out the latest episode of Film Junk below.",
+		"mentioned": [],
+		"segments": [],
+		"watched": [],
+		"reviews": [
+			{
+				"title": "All I Want For Christmas",
+				"year": 1991,
+				"ratings": [],
+				"film": "all-i-want-for-christmas"
+			}
+		],
+		"music": {},
+		"show": "Film Junk",
+		"part": null,
+		"dateApprox": false,
+		"pack": null,
+		"id": "1075",
+		"kind": "regular",
+		"number": 1075,
+		"date": "2026-12-07",
+		"title": "All I Want For Christmas",
+		"links": {
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1075-i-176781270",
+			"spotify": "https://open.spotify.com/episode/0UGZ3MWFg5hvnzlcHjIAdc"
+		}
+	},
+	{
+		"id": "1074",
+		"kind": "regular",
+		"show": "Film Junk",
+		"number": 1074,
+		"part": null,
+		"date": "2026-12-07",
+		"dateApprox": false,
+		"title": "The Further Mis-Adventures of Cliff Booth",
+		"reviews": [
+			{
+				"title": "The Further Mis-Adventures of Cliff Booth",
+				"year": 2026,
+				"ratings": [],
+				"film": "the-further-mis-adventures-of-cliff-booth"
+			}
+		],
+		"watched": [],
+		"segments": [],
+		"music": {},
+		"notes": "",
+		"description": "\"Let's just say I know what it's like to kill someone with a knife.\" This week on Film Junk we're getting an early look at the upcoming Netflix movie The Further Misadventures of Cliff Booth, a pseudo-sequel to Quentin Tarantino's Once Upon a Time in Hollywood. We catch up with stuntman Cliff Booth after he has parted ways with his pal Rick Dalton but is still using his talents to make ends meet. Is it a David Fincher movie written by Quentin Tarantino? A Quentin Tarantino movie directed by David Fincher? Or is this thing just A.I. slop? We know better than to get in the way of a good story... check out the latest episode of Film Junk below.",
+		"pack": null,
+		"links": {
+			"libsyn": "https://directory.libsyn.com/episode/index/id/43885959",
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1074-176322247",
+			"apple": "https://podcasts.apple.com/us/podcast/the-further-mis-adventures-of-cliff-booth-2026/id74257105?i=1000806216083",
+			"spotify": "https://open.spotify.com/episode/3Z0BJeGRFYQvmtq1L33PM8"
+		},
+		"mentioned": [
+			{
+				"title": "Once Upon a Time in Hollywood",
+				"year": null,
+				"film": "once-upon-a-time-in-hollywood"
+			}
+		]
+	},
+	{
+		"notes": "",
 		"description": "In the wake of Sir Patrick Stewart's passing (and the much lower-quality loser of a person, Walter Koenig, aka \"The gentleman who plays Chekov\"), we figured it was time to get together for a new Treknobabble.\nOn this episode, we discuss TNG's MASSIVE television event, The Best of Both Worlds, parts 1 & 2, in which Captain Jean-Luc Picard has a cool $200 laser glued to the side of his head. We also dig into some mildly autistic AI talk, where Reed nearly loses his cool trying to figure out what it means for an artificial intelligence to learn.\nLISTEN NOW OR BE ASS-IMULATED.",
 		"mentioned": [],
 		"segments": [],
@@ -21,41 +87,6 @@
 		"links": {
 			"patreon": "https://www.patreon.com/filmjunk/posts/treknobabble-of-176972351",
 			"spotify": "https://open.spotify.com/episode/0WeYJX0HfUJtrLFGTHDXsp"
-		}
-	},
-	{
-		"notes": "",
-		"description": "\"Let's just say I know what it's like to kill someone with a knife.\" This week on Film Junk we're getting an early look at the upcoming Netflix movie The Further Misadventures of Cliff Booth, a pseudo-sequel to Quentin Tarantino's Once Upon a Time in Hollywood. We catch up with stuntman Cliff Booth after he has parted ways with his pal Rick Dalton but is still using his talents to make ends meet. Is it a David Fincher movie written by Quentin Tarantino? A Quentin Tarantino movie directed by David Fincher? Or is this thing just A.I. slop? We know better than to get in the way of a good story... check out the latest episode of Film Junk below.",
-		"mentioned": [
-			{
-				"title": "Once Upon a Time in Hollywood",
-				"year": null,
-				"film": "once-upon-a-time-in-hollywood"
-			}
-		],
-		"segments": [],
-		"watched": [],
-		"reviews": [
-			{
-				"title": "The Further Mis-Adventures of Cliff Booth",
-				"year": 2026,
-				"ratings": [],
-				"film": "the-further-mis-adventures-of-cliff-booth"
-			}
-		],
-		"music": {},
-		"show": "Film Junk",
-		"part": null,
-		"dateApprox": false,
-		"pack": null,
-		"id": "1074",
-		"kind": "regular",
-		"number": 1074,
-		"date": "2026-11-30",
-		"title": "The Further Mis-Adventures of Cliff Booth",
-		"links": {
-			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1074-176322247",
-			"spotify": "https://open.spotify.com/episode/7GECE6ObKLBKw7pTWIMA7W"
 		}
 	},
 	{

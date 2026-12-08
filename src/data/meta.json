@@ -1,5 +1,5 @@
 {
-	"builtAt": "2026-12-06T21:34:16.894Z",
+	"builtAt": "2026-12-08T03:16:23.541Z",
 	"yearNotes": {
 		"2005": [
 			"Total episodes: 47",
@@ -991,16 +991,16 @@
 					"episode": "1074",
 					"film": "the-further-mis-adventures-of-cliff-booth",
 					"poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-					"status": "patreon"
+					"status": "out"
 				},
 				{
 					"date": "2026-12-14",
 					"title": "All I Want for Christmas",
 					"year": 1991,
-					"episode": null,
-					"film": null,
+					"episode": "1075",
+					"film": "all-i-want-for-christmas",
 					"poster": "/3Fcyjwyg7Qjp0qUKo4HfoC7JIf.jpg",
-					"status": "upcoming"
+					"status": "patreon"
 				},
 				{
 					"date": "2026-12-21",
