@@ -1,5 +1,5 @@
 {
-	"builtAt": "2026-12-14T04:43:06.727Z",
+	"builtAt": "2026-12-15T11:03:56.158Z",
 	"yearNotes": {
 		"2005": [
 			"Total episodes: 47",
@@ -1000,16 +1000,16 @@
 					"episode": "1075",
 					"film": "all-i-want-for-christmas",
 					"poster": "/3Fcyjwyg7Qjp0qUKo4HfoC7JIf.jpg",
-					"status": "patreon"
+					"status": "out"
 				},
 				{
 					"date": "2026-12-21",
 					"title": "The Shop Around the Corner",
 					"year": 1940,
-					"episode": null,
-					"film": null,
+					"episode": "1076",
+					"film": "the-shop-around-the-corner",
 					"poster": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-					"status": "upcoming"
+					"status": "patreon"
 				},
 				{
 					"date": "2026-12-28",
