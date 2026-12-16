@@ -1,5 +1,5 @@
 {
-	"builtAt": "2026-12-16T06:50:50.473Z",
+	"builtAt": "2026-12-16T21:58:38.296Z",
 	"yearNotes": {
 		"2005": [
 			"Total episodes: 47",
@@ -1169,6 +1169,11 @@
 			"art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/23/81/51/238151c4-8f05-71f8-ec23-fb7b02eb6acd/mza_6021458389695684246.jpg/600x600bb.jpg",
 			"episodes": [
 				{
+					"title": "Game Junk 292: Is Stage Tour the Rock Band Replacement We've Been Waiting for?",
+					"date": "2026-12-16",
+					"url": "https://podcasts.apple.com/us/podcast/game-junk-292-is-stage-tour-the-rock-band-replacement/id385273911?i=1000807890359"
+				},
+				{
 					"title": "Game Junk 291: The Game Awards 2026: Breaking Down All of the HUGE Announcements and Winners",
 					"date": "2026-12-11",
 					"url": "https://podcasts.apple.com/us/podcast/game-junk-291-the-game-awards-2026-breaking-down-all/id385273911?i=1000807008172"
@@ -1177,11 +1182,6 @@
 					"title": "Game Junk 290: Is Grand Theft Auto VI a Game Changer?",
 					"date": "2026-11-25",
 					"url": "https://podcasts.apple.com/us/podcast/game-junk-290-is-grand-theft-auto-vi-a-game-changer/id385273911?i=1000804037452"
-				},
-				{
-					"title": "Game Junk 289: Breaking Down The Game Awards 2026 Nominations + Junk Mail",
-					"date": "2026-11-18",
-					"url": "https://podcasts.apple.com/us/podcast/game-junk-289-breaking-down-the-game-awards-2026/id385273911?i=1000802763604"
 				}
 			]
 		},
