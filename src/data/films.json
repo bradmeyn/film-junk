@@ -746,6 +746,10 @@
 		"imdb": "tt37510326",
 		"appearances": [
 			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			},
+			{
 				"id": "2026-10-26-what-we-watched-microwave-massacre-digger-evil-dead-burn-and",
 				"role": "review"
 			}
@@ -1514,6 +1518,10 @@
 		"imdb": "tt21285562",
 		"appearances": [
 			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			},
+			{
 				"id": "2026-09-05-what-we-watched-bebes-kids-teenage-sex-and-death-at-camp-mia",
 				"role": "review"
 			}
@@ -1867,6 +1875,10 @@
 		},
 		"imdb": "tt22084616",
 		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			},
 			{
 				"id": "2026-08-19-what-we-watched-spider-man-brand-new-day-the-invite-chairman",
 				"role": "review"
@@ -53298,6 +53310,404 @@
 			"Comedy"
 		],
 		"overview": "While Ron Burgundy's rivalry with Veronica Corningstone escalates quickly, a group of unprofessional thieves better known as 'The Alarm Clock' try to make the truth known, whatever that may mean..."
+	},
+	{
+		"slug": "i-play-rocky",
+		"title": "I Play Rocky",
+		"year": 2026,
+		"poster": "/xE5tY3lppZUyG7WKKThsuYHuAHr.jpg",
+		"votes": 186,
+		"tmdb": {
+			"type": "movie",
+			"id": 1286656
+		},
+		"imdb": "tt11995650",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Peter Farrelly",
+				"slug": "peter-farrelly"
+			}
+		],
+		"runtime": 128,
+		"genres": [
+			"Drama",
+			"History"
+		],
+		"overview": "A struggling actor with a partially paralyzed face and a speech impediment writes a script that a big movie studio wants to buy, but he refuses to sell it unless he gets to play the lead. Turning down an offer of life-changing money, he instead works for pennies to get the movie made with himself in the starring role."
+	},
+	{
+		"slug": "the-christmas-martian",
+		"title": "The Christmas Martian",
+		"year": 1971,
+		"poster": "/8SWOTsRpmjQGmgPztK0IFcxDIfK.jpg",
+		"votes": 8,
+		"tmdb": {
+			"type": "movie",
+			"id": 85605
+		},
+		"imdb": "tt0067400",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Bernard Gosselin",
+				"slug": "bernard-gosselin"
+			}
+		],
+		"runtime": 65,
+		"genres": [
+			"Family",
+			"Comedy",
+			"Science Fiction"
+		],
+		"overview": "A martian comes to a small town in Quebec and becomes friends with the town children. He gives them candy to get the children into his spacecraft. This alarms the parents but he wins them over and they have a great big Christmas party."
+	},
+	{
+		"slug": "possible-love",
+		"title": "Possible Love",
+		"year": 2026,
+		"poster": "/dLz9yHeLw4x4sD0WTSNi7HuK2ke.jpg",
+		"votes": 154,
+		"tmdb": {
+			"type": "movie",
+			"id": 1483525
+		},
+		"imdb": "tt37803364",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Lee Chang-dong",
+				"slug": "lee-chang-dong"
+			}
+		],
+		"runtime": 167,
+		"genres": [
+			"Drama"
+		],
+		"overview": "A laid-off worker and his wife cross paths with a documentary filmmaker and her spouse and confront their hidden desires."
+	},
+	{
+		"slug": "bad-day",
+		"title": "Bad Day",
+		"year": 2026,
+		"poster": "/73tLeWhmuXxpLvAIkhvy94h5HQ.jpg",
+		"votes": 167,
+		"tmdb": {
+			"type": "movie",
+			"id": 1515392
+		},
+		"imdb": "tt37593192",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jake Szymanski",
+				"slug": "jake-szymanski"
+			}
+		],
+		"runtime": 103,
+		"genres": [
+			"Comedy"
+		],
+		"overview": "On one of the worst and wildest days of her life, single mom Joy fights to keep one little promise to her daughter."
+	},
+	{
+		"slug": "gta-vi",
+		"title": "GTA VI",
+		"year": null,
+		"poster": null,
+		"votes": 0,
+		"tmdb": null,
+		"imdb": null,
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		]
+	},
+	{
+		"slug": "love-and-cameras-in-america",
+		"title": "Love and Cameras in America",
+		"year": 2009,
+		"poster": "/zkM359CDmcWgU1gdh6M12P8pwll.jpg",
+		"votes": 5,
+		"tmdb": {
+			"type": "movie",
+			"id": 1006887
+		},
+		"imdb": "tt6688234",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Nathan Fielder",
+				"slug": "nathan-fielder"
+			}
+		],
+		"runtime": 101,
+		"genres": [
+			"Documentary",
+			"Comedy"
+		],
+		"overview": "What happens when a man with virtually no experience making movies and zero interest in politics is sent to make a documentary about the 2008 U.S. presidential election? Nathan Fielder is going to find out."
+	},
+	{
+		"slug": "focker-in-law",
+		"title": "Focker In-Law",
+		"year": 2026,
+		"poster": "/bZhYdECsSuCrmbfYhKAc2bgsNz.jpg",
+		"votes": 165,
+		"tmdb": {
+			"type": "movie",
+			"id": 1400336
+		},
+		"imdb": "tt34966140",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "John Hamburg",
+				"slug": "john-hamburg"
+			}
+		],
+		"runtime": 105,
+		"genres": [
+			"Comedy",
+			"Romance"
+		],
+		"overview": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party."
+	},
+	{
+		"slug": "fall-2-deadpoint",
+		"title": "Fall 2: Deadpoint",
+		"year": 2026,
+		"poster": "/fgSm5ylwiXbIHn8UbUXDjk9RRu4.jpg",
+		"votes": 975,
+		"tmdb": {
+			"type": "movie",
+			"id": 1101412
+		},
+		"imdb": "tt31192372",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Michael Spierig",
+				"slug": "michael-spierig"
+			},
+			{
+				"name": "Peter Spierig",
+				"slug": "peter-spierig"
+			}
+		],
+		"runtime": 98,
+		"genres": [
+			"Thriller"
+		],
+		"overview": "On a perilous climb across Thailand's Mount Kwan, two climbers become trapped thousands of feet above the ground, where vertigo-inducing heights, sheer exposure, and impossible odds turn every moment into a fight for survival."
+	},
+	{
+		"slug": "nuisance-bear",
+		"title": "Nuisance Bear",
+		"year": 2021,
+		"poster": "/iti2mY6SOkUdQ8se8OpfAvF6Ayg.jpg",
+		"votes": 5,
+		"tmdb": {
+			"type": "movie",
+			"id": 865342
+		},
+		"imdb": "tt15392132",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Jack Weisman",
+				"slug": "jack-weisman"
+			},
+			{
+				"name": "Gabriela Osio Vanden",
+				"slug": "gabriela-osio-vanden"
+			}
+		],
+		"runtime": 15,
+		"genres": [
+			"Documentary"
+		],
+		"overview": "Documentary study of the polar bears who draw tourists to Churchill, Manitoba."
+	},
+	{
+		"slug": "madden",
+		"title": "Madden",
+		"year": 2026,
+		"poster": "/bRa83oPFFPqaAF3wrpVWPqqfFel.jpg",
+		"votes": 114,
+		"tmdb": {
+			"type": "movie",
+			"id": 1131943
+		},
+		"imdb": "tt24818230",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "David O. Russell",
+				"slug": "david-o-russell"
+			}
+		],
+		"runtime": 110,
+		"genres": [
+			"Drama",
+			"Comedy"
+		],
+		"overview": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis—from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game."
+	},
+	{
+		"slug": "violent-night",
+		"title": "Violent Night",
+		"year": 2022,
+		"poster": "/e8CpMgdyihz9Td7amQDqubPuzfN.jpg",
+		"votes": 2787,
+		"tmdb": {
+			"type": "movie",
+			"id": 899112
+		},
+		"imdb": "tt12003946",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Tommy Wirkola",
+				"slug": "tommy-wirkola"
+			}
+		],
+		"runtime": 112,
+		"genres": [
+			"Action",
+			"Comedy"
+		],
+		"overview": "When a team of mercenaries breaks into a wealthy family compound on Christmas Eve, taking everyone inside hostage, the team isn’t prepared for a surprise combatant: Santa Claus is on the grounds, and he’s about to show why this Nick is no saint."
+	},
+	{
+		"slug": "the-trials-of-karen-read",
+		"title": "The Trials of Karen Read",
+		"year": 2026,
+		"poster": "/449rpusr7ZtAqSsLcYHXqiIJfw7.jpg",
+		"votes": 14,
+		"tmdb": {
+			"type": "tv",
+			"id": 340615
+		},
+		"imdb": "tt33004920",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"genres": [
+			"Crime",
+			"Documentary",
+			"Drama"
+		],
+		"overview": "An accident, a deadly fight or an elaborate cover-up? This true-crime series digs into the murder trials of Karen Read that sparked viral conspiracies."
+	},
+	{
+		"slug": "a-killer-story",
+		"title": "A Killer Story",
+		"year": 2026,
+		"poster": "/aq9m0ZiiNVquFFrTMeL9dCDstkJ.jpg",
+		"votes": 7,
+		"tmdb": {
+			"type": "tv",
+			"id": 332910
+		},
+		"imdb": "tt9280400",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"genres": [
+			"Documentary",
+			"Crime"
+		],
+		"overview": "Investigative journalist Joe Sexton looks into a 2002 double homicide case in Kansas after receiving thousands of emails from Eileen Umbehr, a homemaker turned citizen sleuth. Eileen and her husband Keen are convinced that Dana Chandler, the woman accused of killing her ex-husband and his girlfriend, did not commit the crime and devote their lives to fighting for Chandler's innocence."
+	},
+	{
+		"slug": "the-advent-calendar",
+		"title": "The Advent Calendar",
+		"year": 2021,
+		"poster": "/psaYUHDotafhVNAE1pZN2GkRXJY.jpg",
+		"votes": 424,
+		"tmdb": {
+			"type": "movie",
+			"id": 762079
+		},
+		"imdb": "tt12496706",
+		"appearances": [
+			{
+				"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Patrick Ridremont",
+				"slug": "patrick-ridremont"
+			}
+		],
+		"runtime": 104,
+		"genres": [
+			"Horror",
+			"Thriller",
+			"Drama"
+		],
+		"overview": "Eva, an ex-dancer, is now living in a wheelchair, unable to walk. When her friend Sophie gives her an old wooden antique advent calendar before Christmas, she realizes each window contains a surprise that triggers repercussions in real life: some of them good, but most of them bad... Now Eva will have to choose between getting rid of the calendar or walking again… even if it causes death around her."
 	},
 	{
 		"slug": "the-hogan-family",
