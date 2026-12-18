@@ -867,25 +867,25 @@
 					"episode": "1074",
 					"film": "the-further-mis-adventures-of-cliff-booth",
 					"poster": "/thX8Rs7nfgmPHfCgjoFuRovy49l.jpg",
-					"status": "patreon"
+					"status": "out"
 				},
 				{
 					"date": "2026-12-14",
 					"title": "All I Want for Christmas",
 					"year": 1991,
-					"episode": null,
-					"film": null,
+					"episode": "1075",
+					"film": "all-i-want-for-christmas",
 					"poster": "/3Fcyjwyg7Qjp0qUKo4HfoC7JIf.jpg",
-					"status": "upcoming"
+					"status": "out"
 				},
 				{
 					"date": "2026-12-21",
 					"title": "The Shop Around the Corner",
 					"year": 1940,
-					"episode": null,
-					"film": null,
+					"episode": "1076",
+					"film": "the-shop-around-the-corner",
 					"poster": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-					"status": "upcoming"
+					"status": "patreon"
 				},
 				{
 					"date": "2026-12-28",
@@ -1045,19 +1045,19 @@
 			"art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/23/81/51/238151c4-8f05-71f8-ec23-fb7b02eb6acd/mza_6021458389695684246.jpg/600x600bb.jpg",
 			"episodes": [
 				{
+					"title": "Game Junk 292: Is Stage Tour the Rock Band Replacement We've Been Waiting for?",
+					"date": "2026-12-16",
+					"url": "https://podcasts.apple.com/us/podcast/game-junk-292-is-stage-tour-the-rock-band-replacement/id385273911?i=1000807890359"
+				},
+				{
+					"title": "Game Junk 291: The Game Awards 2026: Breaking Down All of the HUGE Announcements and Winners",
+					"date": "2026-12-11",
+					"url": "https://podcasts.apple.com/us/podcast/game-junk-291-the-game-awards-2026-breaking-down-all/id385273911?i=1000807008172"
+				},
+				{
 					"title": "Game Junk 290: Is Grand Theft Auto VI a Game Changer?",
 					"date": "2026-11-25",
 					"url": "https://podcasts.apple.com/us/podcast/game-junk-290-is-grand-theft-auto-vi-a-game-changer/id385273911?i=1000804037452"
-				},
-				{
-					"title": "Game Junk 289: Breaking Down The Game Awards 2026 Nominations + Junk Mail",
-					"date": "2026-11-18",
-					"url": "https://podcasts.apple.com/us/podcast/game-junk-289-breaking-down-the-game-awards-2026/id385273911?i=1000802763604"
-				},
-				{
-					"title": "Game Junk 288: The Legend of Zelda: Ocarina of Time Remake Initial Impressions",
-					"date": "2026-11-11",
-					"url": "https://podcasts.apple.com/us/podcast/game-junk-288-the-legend-of-zelda-ocarina-of/id385273911?i=1000801264855"
 				}
 			]
 		},
@@ -1094,6 +1094,12 @@
 			"art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/0d/5c/1f/0d5c1f87-7c05-6349-72c5-301d38a5a1ae/mza_5373297653113572594.jpg/600x600bb.jpg",
 			"episodes": [
 				{
+					"title": "The Lord of the Rings: The Rings of Power - Season 3",
+					"number": 63,
+					"date": "2026-12-17",
+					"url": "https://podcasts.apple.com/us/podcast/episode-63-the-lord-of-the-rings-the-rings-of-power-season-3/id1611388164?i=1000808085644"
+				},
+				{
 					"title": "VisionQuest",
 					"number": 62,
 					"date": "2026-11-18",
@@ -1104,12 +1110,6 @@
 					"number": 61,
 					"date": "2026-10-31",
 					"url": "https://podcasts.apple.com/us/podcast/episode-61-carrie/id1611388164?i=1000798997614"
-				},
-				{
-					"title": "Lanterns",
-					"number": 60,
-					"date": "2026-10-16",
-					"url": "https://podcasts.apple.com/us/podcast/episode-60-lanterns/id1611388164?i=1000796704513"
 				}
 			]
 		}

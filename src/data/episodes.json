@@ -1,6 +1,254 @@
 [
 	{
 		"notes": "",
+		"description": "00:00 - Intro\n01:20 - I Play Rocky \n07:58 - The Christmas Martian \n20:43 - Spider-Man: Brand New Day\n26:00 - Possible Love\n28:02 - Bad Day\n35:40 - GTA VI\n41:50 - Love and Cameras in America\n43:58 - Focker In-Law\n46:47 - Fall 2: Deadpoint\n50:45 - Nuisance Bear\n57:47 - Madden\n1:02:38 - The Dog Stars\n1:04:48 - Violent Night \n1:07:02 - The Social Reckoning\n1:08:53 - The Trials of Karen Read\n1:11:50 - A Killer Story\n1:13:29 - The Advent Calendar",
+		"mentioned": [
+			{
+				"title": "I Play Rocky",
+				"year": null,
+				"film": "i-play-rocky"
+			},
+			{
+				"title": "The Christmas Martian",
+				"year": null,
+				"film": "the-christmas-martian"
+			},
+			{
+				"title": "Spider-Man: Brand New Day",
+				"year": null,
+				"film": "spider-man-brand-new-day"
+			},
+			{
+				"title": "Possible Love",
+				"year": null,
+				"film": "possible-love"
+			},
+			{
+				"title": "Bad Day",
+				"year": null,
+				"film": "bad-day"
+			},
+			{
+				"title": "GTA VI",
+				"year": null,
+				"film": "gta-vi"
+			},
+			{
+				"title": "Love and Cameras in America",
+				"year": null,
+				"film": "love-and-cameras-in-america"
+			},
+			{
+				"title": "Focker In-Law",
+				"year": null,
+				"film": "focker-in-law"
+			},
+			{
+				"title": "Fall 2: Deadpoint",
+				"year": null,
+				"film": "fall-2-deadpoint"
+			},
+			{
+				"title": "Nuisance Bear",
+				"year": null,
+				"film": "nuisance-bear"
+			},
+			{
+				"title": "Madden",
+				"year": null,
+				"film": "madden"
+			},
+			{
+				"title": "The Dog Stars",
+				"year": null,
+				"film": "the-dog-stars"
+			},
+			{
+				"title": "Violent Night",
+				"year": null,
+				"film": "violent-night"
+			},
+			{
+				"title": "The Social Reckoning",
+				"year": null,
+				"film": "the-social-reckoning"
+			},
+			{
+				"title": "The Trials of Karen Read",
+				"year": null,
+				"film": "the-trials-of-karen-read"
+			},
+			{
+				"title": "A Killer Story",
+				"year": null,
+				"film": "a-killer-story"
+			},
+			{
+				"title": "The Advent Calendar",
+				"year": null,
+				"film": "the-advent-calendar"
+			}
+		],
+		"segments": [],
+		"watched": [],
+		"reviews": [],
+		"music": {},
+		"show": "Film Junk",
+		"part": null,
+		"dateApprox": false,
+		"pack": null,
+		"id": "2026-12-17-what-we-watched-i-play-rocky-the-christmas-martian-spider-ma",
+		"kind": "patreon",
+		"number": null,
+		"series": "What We Watched",
+		"date": "2026-12-17",
+		"title": "What We Watched: I Play Rocky, The Christmas Martian, Spider-Man: Brand New Day, and MORE.",
+		"duration": 4688,
+		"links": {
+			"patreon": "https://www.patreon.com/filmjunk/posts/what-we-watched-178504598",
+			"spotify": "https://open.spotify.com/episode/3DVeBGIk5mPjgbouN9V6DX"
+		}
+	},
+	{
+		"notes": "",
+		"description": "\"There might be a lot we don't know about each other. You know, people seldom go to the trouble of scratching the surface of things to find the inner truth.\" This week on Film Junk, we are talking about an underrated holiday classic, Ernst Lubitsch's The Shop Around the Corner. It may not have the reputation of something like It's a Wonderful Life, but it does have romance, comedy, Jimmy Stewart, and a little bit of Christmas spirit as well. Is it still just as charming as ever? Does the love story in this movie work, or is there something mean-spirited about it? Is this just the movie version of Love is Blind, and is that secretly why Frank loves it? How did we end up talking about the Canadian thrash metal band Varga? Go out to the street, pull up your trousers, and check out the latest episode of Film Junk below.",
+		"mentioned": [],
+		"segments": [],
+		"watched": [],
+		"reviews": [
+			{
+				"title": "The Shop Around the Corner",
+				"year": 1940,
+				"ratings": [],
+				"film": "the-shop-around-the-corner"
+			}
+		],
+		"music": {},
+		"show": "Film Junk",
+		"part": null,
+		"dateApprox": false,
+		"pack": null,
+		"id": "1076",
+		"kind": "regular",
+		"number": 1076,
+		"date": "2026-12-14",
+		"title": "The Shop Around the Corner",
+		"links": {
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1076-177599819",
+			"spotify": "https://open.spotify.com/episode/67KzUSiScgcJlSnfb7GxCj"
+		}
+	},
+	{
+		"id": "1075",
+		"kind": "regular",
+		"show": "Film Junk",
+		"number": 1075,
+		"part": null,
+		"date": "2026-12-14",
+		"dateApprox": false,
+		"title": "All I Want for Christmas",
+		"reviews": [
+			{
+				"title": "All I Want for Christmas",
+				"year": 1991,
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 0.5,
+						"outOf": 5
+					},
+					{
+						"host": "Jay",
+						"score": 0.5,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 0.5,
+						"outOf": 5
+					}
+				],
+				"film": "all-i-want-for-christmas"
+			}
+		],
+		"watched": [],
+		"segments": [],
+		"music": {},
+		"notes": "Guest: Reed Farrington.",
+		"description": "Most people watch the same old holiday classics every year, but we thought it was time to throw a lesser known movie into the mix. You probably haven't heard of the 1991 film All I Want for Christmas and there is a very good reason for that. It is a comedy with very few laughs and not much in the way of a story either... but don't let that discourage you from making it a new Christmas tradition! How did this movie end up being so unfunny? Did Ethan and Hallie actually have a plan (and if they did, did it make any sense)? Is Leslie Nielsen just another department store Santa or is he the real deal? Can Reed stay awake for our entire conversation? Time to feed the chickens... check out the latest episode of Film Junk below.",
+		"pack": null,
+		"links": {
+			"libsyn": "https://directory.libsyn.com/episode/index/id/43934634",
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1075-i-176781270",
+			"apple": "https://podcasts.apple.com/us/podcast/all-i-want-for-christmas-1991/id74257105?i=1000807487522",
+			"spotify": "https://open.spotify.com/episode/5eQvNavapVU39bWJ7ONUUk"
+		},
+		"mentioned": [],
+		"hero": "Rodney Stefan"
+	},
+	{
+		"notes": "",
+		"description": "God rest ye merry, ladies and gentlemen, we bring tidings of comfort and joy. This month's junk mail episode is another absolute corker. I don't know what that means, but it sounds good. We finish off the hero questions from last month and get to a bunch of others as well, covering such important topics as digital movie bundles, Quebecois cinema, kettle corn, favourite breakfast foods, sequels we'd like to see and our describing each other's mind palaces. There is even a little bit of impromptu Score Bits as well. Hope it's as good for you as it was for us.",
+		"mentioned": [],
+		"segments": [],
+		"watched": [],
+		"reviews": [],
+		"music": {},
+		"show": "Film Junk",
+		"part": null,
+		"dateApprox": false,
+		"pack": null,
+		"id": "2026-12-09-junk-mail-december-2026",
+		"kind": "patreon",
+		"number": null,
+		"series": "Junk Mail",
+		"date": "2026-12-09",
+		"title": "Junk Mail: December 2026",
+		"duration": 3657,
+		"links": {
+			"patreon": "https://www.patreon.com/filmjunk/posts/junk-mail-2026-177750701",
+			"spotify": "https://open.spotify.com/episode/0tjoex40Z9AxcxpRQ33jpr"
+		}
+	},
+	{
+		"id": "1074",
+		"kind": "regular",
+		"show": "Film Junk",
+		"number": 1074,
+		"part": null,
+		"date": "2026-12-07",
+		"dateApprox": false,
+		"title": "The Further Mis-Adventures of Cliff Booth",
+		"reviews": [
+			{
+				"title": "The Further Mis-Adventures of Cliff Booth",
+				"year": 2026,
+				"ratings": [],
+				"film": "the-further-mis-adventures-of-cliff-booth"
+			}
+		],
+		"watched": [],
+		"segments": [],
+		"music": {},
+		"notes": "",
+		"description": "\"Let's just say I know what it's like to kill someone with a knife.\" This week on Film Junk we're getting an early look at the upcoming Netflix movie The Further Misadventures of Cliff Booth, a pseudo-sequel to Quentin Tarantino's Once Upon a Time in Hollywood. We catch up with stuntman Cliff Booth after he has parted ways with his pal Rick Dalton but is still using his talents to make ends meet. Is it a David Fincher movie written by Quentin Tarantino? A Quentin Tarantino movie directed by David Fincher? Or is this thing just A.I. slop? We know better than to get in the way of a good story... check out the latest episode of Film Junk below.",
+		"pack": null,
+		"links": {
+			"libsyn": "https://directory.libsyn.com/episode/index/id/43885959",
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1074-176322247",
+			"apple": "https://podcasts.apple.com/us/podcast/the-further-mis-adventures-of-cliff-booth-2026/id74257105?i=1000806216083",
+			"spotify": "https://open.spotify.com/episode/3Z0BJeGRFYQvmtq1L33PM8"
+		},
+		"mentioned": [
+			{
+				"title": "Once Upon a Time in Hollywood",
+				"year": null,
+				"film": "once-upon-a-time-in-hollywood"
+			}
+		]
+	},
+	{
+		"notes": "",
 		"description": "In the wake of Sir Patrick Stewart's passing (and the much lower-quality loser of a person, Walter Koenig, aka \"The gentleman who plays Chekov\"), we figured it was time to get together for a new Treknobabble.\nOn this episode, we discuss TNG's MASSIVE television event, The Best of Both Worlds, parts 1 & 2, in which Captain Jean-Luc Picard has a cool $200 laser glued to the side of his head. We also dig into some mildly autistic AI talk, where Reed nearly loses his cool trying to figure out what it means for an artificial intelligence to learn.\nLISTEN NOW OR BE ASS-IMULATED.",
 		"mentioned": [],
 		"segments": [],
@@ -21,41 +269,6 @@
 		"links": {
 			"patreon": "https://www.patreon.com/filmjunk/posts/treknobabble-of-176972351",
 			"spotify": "https://open.spotify.com/episode/0WeYJX0HfUJtrLFGTHDXsp"
-		}
-	},
-	{
-		"notes": "",
-		"description": "\"Let's just say I know what it's like to kill someone with a knife.\" This week on Film Junk we're getting an early look at the upcoming Netflix movie The Further Misadventures of Cliff Booth, a pseudo-sequel to Quentin Tarantino's Once Upon a Time in Hollywood. We catch up with stuntman Cliff Booth after he has parted ways with his pal Rick Dalton but is still using his talents to make ends meet. Is it a David Fincher movie written by Quentin Tarantino? A Quentin Tarantino movie directed by David Fincher? Or is this thing just A.I. slop? We know better than to get in the way of a good story... check out the latest episode of Film Junk below.",
-		"mentioned": [
-			{
-				"title": "Once Upon a Time in Hollywood",
-				"year": null,
-				"film": "once-upon-a-time-in-hollywood"
-			}
-		],
-		"segments": [],
-		"watched": [],
-		"reviews": [
-			{
-				"title": "The Further Mis-Adventures of Cliff Booth",
-				"year": 2026,
-				"ratings": [],
-				"film": "the-further-mis-adventures-of-cliff-booth"
-			}
-		],
-		"music": {},
-		"show": "Film Junk",
-		"part": null,
-		"dateApprox": false,
-		"pack": null,
-		"id": "1074",
-		"kind": "regular",
-		"number": 1074,
-		"date": "2026-11-30",
-		"title": "The Further Mis-Adventures of Cliff Booth",
-		"links": {
-			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1074-176322247",
-			"spotify": "https://open.spotify.com/episode/7GECE6ObKLBKw7pTWIMA7W"
 		}
 	},
 	{
@@ -33820,7 +34033,7 @@
 			"intro": "Phoenix - Identical",
 			"outro": "Pentangle - Let No Man Steal Your Thyme"
 		},
-		"notes": "Guest: Reed & Zak. Jay is away.",
+		"notes": "Guest: Reed Farrington & Zak. Jay is away.",
 		"description": "0:00 - Intro\n18:30 - Review: Rebecca\n52:05 - Review: On the Rocks\n1:29:15 - Other Stuff We Watched: Lost in America, Real Life, Jezebel, Black Christmas (1974), Black Christmas (2019), The Devil Rides Out, In the Heat of the Night, Black Box, Landscape No. 2, The Twilight Zone: Among the Untrodden, The Mandalorian: The Marshal\n2:21:15 - This Week on DVD, Blu-ray and VOD\n2:23:35 - Outro\n2:28:00 - Spoiler Discussion: Rebecca",
 		"pack": "2020",
 		"links": {
@@ -37641,7 +37854,7 @@
 			"intro": "Dwight Yoakam - Guitars, Cadillacs",
 			"outro": "Roger Whittaker - No Blade of Grass"
 		},
-		"notes": "Guest: Reed.",
+		"notes": "Guest: Reed Farrington.",
 		"description": "0:00 – Intro\n6:25 – Review: Terminator: Dark Fate\n42:25 – Hot Topic: Movie Review Payola: Do movie studios really pay for positive coverage?\n1:07:55 – What We Watched: Miss Americana, Picard, 6 Underground. Knock Knock, No Blade of Grass, Demon Seed, The Ultimate Warrior, What Did Jack Do?, Portrait of a Lady On Fire, The Two Popes, Missing Link, The Souvenir \n1:56:15 – Outro\n2:02:10 – Spoiler Discussion: Terminator: Dark Fate",
 		"pack": "2020",
 		"links": {
@@ -38059,7 +38272,7 @@
 			"intro": "John Williams - Battle of the Resistance",
 			"outro": "Lee Majors - Unknown Stuntman"
 		},
-		"notes": "Sean , Jay , Frank , Greg , Dax , Reed",
+		"notes": "Sean , Jay , Frank , Greg , Dax , Reed Farrington",
 		"description": "0:00 – Intro\n21:45 – Review: Star Wars: The Rise of Skywalker \n1:14:50 – Spoiler Review: Star Wars: The Rise of Skywalker \n2:24:50 – Ranking The Skywalker Saga Films\n2:34:00 – What We Watched: Watchmen, The Black Hole, The Witcher, Love N’ Dancing, Orphan Black, The Irishman, The Farewell, Klaus, I Lost My Body, Noelle, Do The Right Thing, Fargo, Lone Survivor, Saving Private Ryan, Monos, Mad Men, Boardwalk Empire, Hell on Wheels \n3:35:05 – Outro",
 		"pack": "2019",
 		"links": {
@@ -44620,7 +44833,7 @@
 			"intro": "Bobby Darin - Beyond the Sea",
 			"outro": "The Beatles - All Together Now"
 		},
-		"notes": "Jay and Frank are away. Reed broadcasts live from the Pen Centre. Who is the better guest: Reed or Zak? Guests: Reed Farrington and Zak",
+		"notes": "Jay and Frank are away. Reed Farrington broadcasts live from the Pen Centre. Who is the better guest: Reed Farrington or Zak? Guests: Reed Farrington and Zak",
 		"description": "",
 		"pack": "2018",
 		"links": {
@@ -44722,7 +44935,7 @@
 			"intro": "Lorne Balfe - Mission: Accomplished",
 			"outro": "Imagine Dragons - Friction"
 		},
-		"notes": "Guests: Dax and Reed Jay is away",
+		"notes": "Guests: Dax and Reed Farrington Jay is away",
 		"description": "",
 		"pack": "2018",
 		"links": {
@@ -45640,7 +45853,7 @@
 			"intro": "John Powell - Marauders Arrive",
 			"outro": "John Powell - Chicken in the Pot"
 		},
-		"notes": "Guests: Dax, Greg and Reed.",
+		"notes": "Guests: Dax, Greg and Reed Farrington.",
 		"description": "",
 		"pack": "2018",
 		"links": {
@@ -47698,7 +47911,7 @@
 			"intro": "John Williams - The Fathiers",
 			"outro": "Meco - R2D2 - We Wish You a Merry Christmas"
 		},
-		"notes": "Guests: Greg and Reed",
+		"notes": "Guests: Greg and Reed Farrington",
 		"description": "",
 		"pack": "2017",
 		"links": {
@@ -91212,7 +91425,7 @@
 			"intro": "Coolio - Gangsta's Paradise",
 			"outro": "David Bowie - Heroes"
 		},
-		"notes": "Guest: Reed Farrington. Reed gives his thoughts on the 'Reed Farrington Christmas Special'.",
+		"notes": "Guest: Reed Farrington. Reed Farrington gives his thoughts on the 'Reed Farrington Christmas Special'.",
 		"description": "",
 		"pack": "2011",
 		"links": {

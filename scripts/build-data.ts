@@ -911,6 +911,10 @@ for (const [id, notes] of Object.entries(handNotes)) {
 	}
 }
 
+// The wiki often names Reed by first name only; use the full name in the notes ("Reed's" and
+// "Reed 'Diablos' Farrington" stay as they are).
+for (const e of all) if (e.notes) e.notes = e.notes.replace(/\bReed\b(?! Farrington|'| ')/g, 'Reed Farrington');
+
 // TMDB matches for reviewed films, cached by scripts/fetch-tmdb.ts.
 const tmdb = readJson<TmdbCache>('data/tmdb.json') ?? {};
 const tmdbOverrides = readJson<TmdbCache>('data/tmdb-overrides.json') ?? {};
