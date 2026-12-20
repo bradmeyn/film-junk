@@ -119,7 +119,23 @@
 			{
 				"title": "The Shop Around the Corner",
 				"year": 1940,
-				"ratings": [],
+				"ratings": [
+					{
+						"host": "Frank",
+						"score": 5,
+						"outOf": 5
+					},
+					{
+						"host": "Jay",
+						"score": 4.5,
+						"outOf": 5
+					},
+					{
+						"host": "Sean",
+						"score": 4.5,
+						"outOf": 5
+					}
+				],
 				"film": "the-shop-around-the-corner"
 			}
 		],
@@ -136,7 +152,8 @@
 		"links": {
 			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1076-177599819",
 			"spotify": "https://open.spotify.com/episode/67KzUSiScgcJlSnfb7GxCj"
-		}
+		},
+		"hero": "Eric W"
 	},
 	{
 		"id": "1075",
