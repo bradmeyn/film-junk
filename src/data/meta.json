@@ -891,10 +891,10 @@
 					"date": "2026-12-28",
 					"title": "Over the Top",
 					"year": 1987,
-					"episode": null,
-					"film": null,
+					"episode": "1077",
+					"film": "over-the-top",
 					"poster": "/a926UPf4EYbHfjdzf012M5YHiQ5.jpg",
-					"status": "upcoming"
+					"status": "patreon"
 				}
 			]
 		},
