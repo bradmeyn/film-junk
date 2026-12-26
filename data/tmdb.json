@@ -69304,5 +69304,41 @@
 		"poster": "/jq9BGaBpGmlrJJsFEMAVlfpLkYh.jpg",
 		"votes": 56,
 		"imdb": "tt34963732"
+	},
+	"avengers: doomsday|2026|": {
+		"type": "movie",
+		"id": 1003596,
+		"title": "Avengers: Doomsday",
+		"year": 2026,
+		"poster": "/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+		"votes": 1367,
+		"imdb": "tt21357150"
+	},
+	"dune: part three|2026|": {
+		"type": "movie",
+		"id": 1170608,
+		"title": "Dune: Part Three",
+		"year": 2026,
+		"poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+		"votes": 762,
+		"imdb": "tt31378509"
+	},
+	"m|die hard|1988": {
+		"type": "movie",
+		"id": 562,
+		"title": "Die Hard",
+		"year": 1988,
+		"poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+		"votes": 13071,
+		"imdb": "tt0095016"
+	},
+	"m|just friends|2005": {
+		"type": "movie",
+		"id": 10033,
+		"title": "Just Friends",
+		"year": 2005,
+		"poster": "/yRVTCeuLbVOlknsII5OBJEbl9yg.jpg",
+		"votes": 1906,
+		"imdb": "tt0433400"
 	}
 }

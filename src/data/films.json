@@ -1,5 +1,69 @@
 [
 	{
+		"slug": "dune-part-three",
+		"title": "Dune: Part Three",
+		"year": 2026,
+		"poster": "/d43fvHQsIMa4kpyhKXw0haEJIvI.jpg",
+		"tmdb": {
+			"type": "movie",
+			"id": 1170608
+		},
+		"imdb": "tt31378509",
+		"appearances": [
+			{
+				"id": "2026-12-24-film-junk-podcast-bonus-episode-dune-part-three-2026",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Denis Villeneuve",
+				"slug": "denis-villeneuve"
+			}
+		],
+		"runtime": 151,
+		"genres": [
+			"Science Fiction",
+			"Drama",
+			"Action"
+		],
+		"overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
+	},
+	{
+		"slug": "avengers-doomsday",
+		"title": "Avengers: Doomsday",
+		"year": 2026,
+		"poster": "/fmcKCDdPXJkE3UbVwbmFuimqQX4.jpg",
+		"tmdb": {
+			"type": "movie",
+			"id": 1003596
+		},
+		"imdb": "tt21357150",
+		"appearances": [
+			{
+				"id": "2026-12-23-avengers-doomsday",
+				"role": "review"
+			}
+		],
+		"directors": [
+			{
+				"name": "Joe Russo",
+				"slug": "joe-russo"
+			},
+			{
+				"name": "Anthony Russo",
+				"slug": "anthony-russo"
+			}
+		],
+		"runtime": 152,
+		"genres": [
+			"Science Fiction",
+			"Action",
+			"Adventure"
+		],
+		"overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+	},
+	{
 		"slug": "over-the-top",
 		"title": "Over the Top",
 		"year": 1987,
@@ -546,20 +610,6 @@
 			"Drama"
 		],
 		"overview": "During the final weeks of a presidential race, the President is accused of sexual misconduct. To distract the public until the election, the President's adviser hires a Hollywood producer to help him stage a fake war."
-	},
-	{
-		"slug": "junk-mail-september-2026",
-		"title": "Junk Mail: September 2026",
-		"year": null,
-		"poster": null,
-		"tmdb": null,
-		"imdb": null,
-		"appearances": [
-			{
-				"id": "2026-11-02-junk-mail-september-2026",
-				"role": "review"
-			}
-		]
 	},
 	{
 		"slug": "you-can-see-everything",
@@ -51769,6 +51819,80 @@
 		"overview": "While Ron Burgundy's rivalry with Veronica Corningstone escalates quickly, a group of unprofessional thieves better known as 'The Alarm Clock' try to make the truth known, whatever that may mean..."
 	},
 	{
+		"slug": "just-friends",
+		"title": "Just Friends",
+		"year": 2005,
+		"poster": "/yRVTCeuLbVOlknsII5OBJEbl9yg.jpg",
+		"tmdb": {
+			"type": "movie",
+			"id": 10033
+		},
+		"imdb": "tt0433400",
+		"appearances": [
+			{
+				"id": "2026-12-23-avengers-doomsday",
+				"role": "watched"
+			},
+			{
+				"id": "828",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "Roger Kumble",
+				"slug": "roger-kumble"
+			}
+		],
+		"runtime": 94,
+		"genres": [
+			"Comedy",
+			"Romance"
+		],
+		"overview": "While visiting his hometown during Christmas, a man comes face-to-face with his old high school crush whom he was best friends with – a woman whose rejection of him turned him into a ferocious womanizer."
+	},
+	{
+		"slug": "die-hard",
+		"title": "Die Hard",
+		"year": 1988,
+		"poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
+		"tmdb": {
+			"type": "movie",
+			"id": 562
+		},
+		"imdb": "tt0095016",
+		"appearances": [
+			{
+				"id": "2026-12-23-avengers-doomsday",
+				"role": "watched"
+			},
+			{
+				"id": "397",
+				"role": "watched"
+			},
+			{
+				"id": "208",
+				"role": "watched"
+			},
+			{
+				"id": "178",
+				"role": "watched"
+			}
+		],
+		"directors": [
+			{
+				"name": "John McTiernan",
+				"slug": "john-mctiernan"
+			}
+		],
+		"runtime": 132,
+		"genres": [
+			"Action",
+			"Thriller"
+		],
+		"overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got."
+	},
+	{
 		"slug": "i-play-rocky",
 		"title": "I Play Rocky",
 		"year": 2026,
@@ -92605,35 +92729,6 @@
 			"Drama"
 		],
 		"overview": "After hitting rock bottom in Los Angeles, former porn star Mikey Saber returns to his hometown in Texas to stay with his estranged wife and mother-in-law. Just as tensions begin to ease, he becomes infatuated with a young doughnut shop worker named Strawberry."
-	},
-	{
-		"slug": "just-friends",
-		"title": "Just Friends",
-		"year": 2005,
-		"poster": "/lh2EUTVOcESkdEOcsjYEW6qS1U0.jpg",
-		"tmdb": {
-			"type": "movie",
-			"id": 10033
-		},
-		"imdb": "tt0433400",
-		"appearances": [
-			{
-				"id": "828",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "Roger Kumble",
-				"slug": "roger-kumble"
-			}
-		],
-		"runtime": 94,
-		"genres": [
-			"Comedy",
-			"Romance"
-		],
-		"overview": "While visiting his hometown during Christmas, a man comes face-to-face with his old high school crush whom he was best friends with – a woman whose rejection of him turned him into a ferocious womanizer."
 	},
 	{
 		"slug": "the-matrix",
@@ -171995,43 +172090,6 @@
 			"Fantasy"
 		],
 		"overview": "When Kriemhild, thirsty for revenge, marries to Etzel, king of the Huns, she invites King Gunther and his court to visit them, intending to finally take the life of the man responsible of her disgrace."
-	},
-	{
-		"slug": "die-hard",
-		"title": "Die Hard",
-		"year": 1988,
-		"poster": "/7Bjd8kfmDSOzpmhySpEhkUyK2oH.jpg",
-		"tmdb": {
-			"type": "movie",
-			"id": 562
-		},
-		"imdb": "tt0095016",
-		"appearances": [
-			{
-				"id": "397",
-				"role": "watched"
-			},
-			{
-				"id": "208",
-				"role": "watched"
-			},
-			{
-				"id": "178",
-				"role": "watched"
-			}
-		],
-		"directors": [
-			{
-				"name": "John McTiernan",
-				"slug": "john-mctiernan"
-			}
-		],
-		"runtime": 132,
-		"genres": [
-			"Action",
-			"Thriller"
-		],
-		"overview": "High above the city of L.A. a team of terrorists has seized a building, taken hostages, and declared war. One man has manages to escape... An off-duty cop hiding somewhere inside. He's alone, tired... and the only chance anyone has got."
 	},
 	{
 		"slug": "the-muppet-christmas-carol",

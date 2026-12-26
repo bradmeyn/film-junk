@@ -454,7 +454,7 @@ for (const item of parseFeed(read('feedburner.xml'))) {
 	if (item.date <= latestGuideDate && !(item.number && item.number > maxGuideNumber)) continue;
 	const numbered = item.title.match(/^Episode (\d+):\s*(.*)$/);
 	const title = numbered ? numbered[2] : item.title;
-	const isBonus = SPIN_OFF.test(title) || /calendar reveal|preview|what we watched|livestream/i.test(title);
+	const isBonus = SPIN_OFF.test(title) || /calendar reveal|preview|what we watched|livestream|junk mail/i.test(title);
 	const e: Draft = {
 		number: isBonus ? null : item.number ?? (numbered ? +numbered[1] : null),
 		date: item.date,
@@ -622,7 +622,7 @@ function attach(items: PlatformItem[] | null, platform: 'spotify' | 'patreon') {
 type PatreonPost = PlatformItem & { duration?: number | null; description?: string };
 const patreonPosts = readJson<PatreonPost[]>('data/patreon.json') ?? [];
 // Series whose post title names the film being discussed ("Retro Review: Poultrygeist").
-const SERIES_ALIASES: Record<string, string> = { 'Film Junk Tier Ranking': 'Tier Ranking', 'Film Junk Bonus Podcast': 'Bonus Podcast', 'Bonus Clip': 'Bonus Clip' };
+const SERIES_ALIASES: Record<string, string> = { 'Film Junk Tier Ranking': 'Tier Ranking', 'Film Junk Bonus Podcast': 'Bonus Podcast', 'Podcast': 'Bonus Podcast', 'Bonus Clip': 'Bonus Clip' };
 const FILM_SERIES = /^(retro review|criterionitis|bonus podcast|re-pre)$/i;
 const NOT_A_FILM = /q&a|junkies|livestream|pre-show|discussion|edition|mail|reveal|top 100|celebration|event/i;
 
@@ -833,6 +833,8 @@ for (const free of all.filter((e) => e.kind === 'regular' && !e.number && e.link
 	numbered.date = free.date;
 	all.splice(all.indexOf(free), 1);
 }
+// What's left unnumbered is a bonus review that went out on the free feed ("Avengers: Doomsday (2026)").
+for (const e of all) if (e.kind === 'regular' && !e.number) e.kind = 'bonus';
 
 keyed = all.map((e) => ({ e, key: titleKey(e.title) }));
 

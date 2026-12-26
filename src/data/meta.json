@@ -885,7 +885,7 @@
 					"episode": "1076",
 					"film": "the-shop-around-the-corner",
 					"poster": "/dZ1aEzGYRiqJwPfjS6VL7wUkHmF.jpg",
-					"status": "patreon"
+					"status": "out"
 				},
 				{
 					"date": "2026-12-28",
@@ -1094,6 +1094,12 @@
 			"art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts116/v4/0d/5c/1f/0d5c1f87-7c05-6349-72c5-301d38a5a1ae/mza_5373297653113572594.jpg/600x600bb.jpg",
 			"episodes": [
 				{
+					"title": "ALF",
+					"number": 64,
+					"date": "2026-12-25",
+					"url": "https://podcasts.apple.com/us/podcast/episode-64-alf/id1611388164?i=1000809330925"
+				},
+				{
 					"title": "The Lord of the Rings: The Rings of Power - Season 3",
 					"number": 63,
 					"date": "2026-12-17",
@@ -1104,12 +1110,6 @@
 					"number": 62,
 					"date": "2026-11-18",
 					"url": "https://podcasts.apple.com/us/podcast/episode-62-visionquest/id1611388164?i=1000802750143"
-				},
-				{
-					"title": "Carrie",
-					"number": 61,
-					"date": "2026-10-31",
-					"url": "https://podcasts.apple.com/us/podcast/episode-61-carrie/id1611388164?i=1000798997614"
 				}
 			]
 		}

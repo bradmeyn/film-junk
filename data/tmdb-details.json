@@ -100723,5 +100723,39 @@
 			"Crime"
 		],
 		"overview": "In the mid-aughts, Dateline NBC's To Catch a Predator drew millions of weekly viewers to watch sting operations: men planning to meet minors for sex would instead be confronted by polished host Chris Hansen, then by the police — all on hidden camera."
+	},
+	"movie:1003596": {
+		"directors": [
+			{
+				"id": 19272,
+				"name": "Joe Russo"
+			},
+			{
+				"id": 19271,
+				"name": "Anthony Russo"
+			}
+		],
+		"runtime": 152,
+		"genres": [
+			"Science Fiction",
+			"Action",
+			"Adventure"
+		],
+		"overview": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered."
+	},
+	"movie:1170608": {
+		"directors": [
+			{
+				"id": 137427,
+				"name": "Denis Villeneuve"
+			}
+		],
+		"runtime": 151,
+		"genres": [
+			"Science Fiction",
+			"Drama",
+			"Action"
+		],
+		"overview": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most."
 	}
 }

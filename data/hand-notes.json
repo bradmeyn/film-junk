@@ -1,6 +1,19 @@
 {
 	"_readme": "Episode details noted by hand from the audio, for things the official guides don't have. Key: the episode id (from its URL, /episodes/<id>/). Fields, all optional: \"hero\", the listener given the hero shout-out; \"reviews\", each a film's full title (and release year for premiums, as on TMDB) with each host's score written as said: \"3.5/4\", \"6/5\"; \"mentioned\", other films discussed, as \"Title (Year)\". A bare number is out of 5 unless another host's rating names the scale. build-data adds the reviews, or fills in the ratings of a review the guides already list.",
 
+	"2026-12-24-film-junk-podcast-bonus-episode-dune-part-three-2026": {
+		"reviews": [
+			{"title": "Dune: Part Three", "ratings": {"Frank": "4", "Sean": "3.5"}}
+		]
+	},
+
+	"2026-12-23-avengers-doomsday": {
+		"reviews": [
+			{"title": "Avengers: Doomsday", "ratings": {"Frank": "2.5", "Sean": "2", "Dax": "3"}}
+		],
+		"mentioned": ["Just Friends (2005)", "Die Hard (1988)"]
+	},
+
 	"1076": {
 		"hero": "Eric W",
 		"reviews": [
