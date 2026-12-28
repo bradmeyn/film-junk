@@ -1,5 +1,36 @@
 [
 	{
+		"id": "1077",
+		"kind": "regular",
+		"show": "Film Junk",
+		"number": 1077,
+		"part": null,
+		"date": "2026-12-28",
+		"dateApprox": false,
+		"title": "Over the Top",
+		"reviews": [
+			{
+				"title": "Over the Top",
+				"year": 1987,
+				"ratings": [],
+				"film": "over-the-top"
+			}
+		],
+		"watched": [],
+		"segments": [],
+		"music": {},
+		"notes": "",
+		"description": "The world meets nobody halfway. This week on Film Junk, it's time to go Over the Top with Sylvester Stallone as he takes a road trip to the World Arm Wrestling Championship in Las Vegas to win back custody of his kid. Dax joins us to discuss a childhood favourite that doesn't make a whole lot of sense as an adult. Is going \"over the top\" actually a legal move in arm wrestling? How does a 12 year old kid get to Las Vegas all by themselves? Should the audience actually be siding with Robert Loggia in this movie? Who would win in an arm wrestling showdown between the Film Junk crew? Second sucks... turn your hat backwards and check out this week's episode of Film Junk below.",
+		"pack": null,
+		"links": {
+			"libsyn": "https://directory.libsyn.com/episode/index/id/44136602",
+			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1077-178403951",
+			"apple": "https://podcasts.apple.com/us/podcast/over-the-top-1987/id74257105?i=1000809833741",
+			"spotify": "https://open.spotify.com/episode/1lyZYhSEvH4OaqrEAG4FrB"
+		},
+		"mentioned": []
+	},
+	{
 		"id": "2026-12-27-film-junk-calendar-reveal-jan-2027",
 		"kind": "bonus",
 		"show": "Film Junk",
@@ -119,35 +150,6 @@
 				"film": "die-hard"
 			}
 		]
-	},
-	{
-		"notes": "",
-		"description": "The world meets nobody halfway. This week on Film Junk, it's time to go Over the Top with Sylvester Stallone as he takes a road trip to the World Arm Wrestling Championship in Las Vegas to win back custody of his kid. Dax joins us to discuss a childhood favourite that doesn't make a whole lot of sense as an adult. Is going \"over the top\" actually a legal move in arm wrestling? How does a 12 year old kid get to Las Vegas all by themselves? Should the audience actually be siding with Robert Loggia in this movie? Who would win in an arm wrestling showdown between the Film Junk crew? Second sucks... turn your hat backwards and check out this week's episode of Film Junk below.",
-		"mentioned": [],
-		"segments": [],
-		"watched": [],
-		"reviews": [
-			{
-				"title": "Over the Top",
-				"year": 1987,
-				"ratings": [],
-				"film": "over-the-top"
-			}
-		],
-		"music": {},
-		"show": "Film Junk",
-		"part": null,
-		"dateApprox": false,
-		"pack": null,
-		"id": "1077",
-		"kind": "regular",
-		"number": 1077,
-		"date": "2026-12-21",
-		"title": "Over the Top",
-		"links": {
-			"patreon": "https://www.patreon.com/filmjunk/posts/film-junk-1077-178403951",
-			"spotify": "https://open.spotify.com/episode/0PeOiqwq9pAVAIGSqF7q7l"
-		}
 	},
 	{
 		"id": "1076",
