@@ -1068,6 +1068,12 @@
 			"art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts2/v4/74/c3/da/74c3da90-fc9f-ba92-dd9f-5173fafb7e27/mza_4499670288883459777.jpg/600x600bb.jpg",
 			"episodes": [
 				{
+					"title": "12th Annual New Year's Ball Junk Drop",
+					"number": 71,
+					"date": "2026-12-31",
+					"url": "https://podcasts.apple.com/us/podcast/episode-71-12th-annual-new-years-ball-junk-drop/id640537508?i=1000810245058"
+				},
+				{
 					"title": "NFL Season Preview 2026",
 					"number": 70,
 					"date": "2026-09-12",
@@ -1078,12 +1084,6 @@
 					"number": 69,
 					"date": "2026-05-31",
 					"url": "https://podcasts.apple.com/us/podcast/episode-69-balls-up-review/id640537508?i=1000770428140"
-				},
-				{
-					"title": "Greatest Athlete Musician Bracket",
-					"number": 68,
-					"date": "2026-03-27",
-					"url": "https://podcasts.apple.com/us/podcast/episode-68-greatest-athlete-musician-bracket/id640537508?i=1000757766948"
 				}
 			]
 		},
